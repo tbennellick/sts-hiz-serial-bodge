@@ -1,0 +1,243 @@
+(footprint "KEYSTONE_5191TR"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -2.5 -0.5 90)
+		(layer "F.SilkS")
+		(uuid "d37266a6-86cc-4ebc-a84a-3bfbb337ed1b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "KEYSTONE_5191TR"
+		(at 7.775 3.385 0)
+		(layer "F.Fab")
+		(uuid "c99c05e6-e278-442a-9b32-c9d8ad737166")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "35ade59d-e415-4ab2-8544-5466b101a895")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bc41d712-544a-46ad-bfea-b6e54c72d5d3")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "dacfbf81-c86d-4e8b-8a6d-bdc30b5a0039")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -1.25 -1.5)
+		(end -1.25 -1.07)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "513d345d-c710-41c0-9e7c-d738c2a03168")
+	)
+	(fp_line
+		(start -1.25 1.5)
+		(end -1.25 1.07)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "204fe1aa-5b04-4acb-9ef8-148abebbd80e")
+	)
+	(fp_line
+		(start -1.25 1.5)
+		(end 0 1)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "e9d26e2f-4ee0-4b29-86cc-8bffa150798a")
+	)
+	(fp_line
+		(start 0 1)
+		(end 1.25 1.5)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "e77be9a8-7669-4cf2-9a05-09217fceb502")
+	)
+	(fp_line
+		(start 1.25 -1.5)
+		(end -1.25 -1.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8047aa4d-12b5-40b3-8d25-ae13efb4df60")
+	)
+	(fp_line
+		(start 1.25 -1.07)
+		(end 1.25 -1.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "59b4d194-df04-4735-8dd0-92dbc825b656")
+	)
+	(fp_line
+		(start 1.25 1.5)
+		(end 1.25 1.07)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c65bc119-36d5-4c7a-a808-26b6a3593a27")
+	)
+	(fp_line
+		(start -1.75 -1.75)
+		(end -1.75 1.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "452c542b-f376-478a-8ad6-17f4ac476713")
+	)
+	(fp_line
+		(start -1.75 1.75)
+		(end 1.75 1.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "9307d8f2-ebea-414d-83c1-31170af8898a")
+	)
+	(fp_line
+		(start 1.75 -1.75)
+		(end -1.75 -1.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "62796aa8-3af2-4689-b83e-89a59300ccd7")
+	)
+	(fp_line
+		(start 1.75 1.75)
+		(end 1.75 -1.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c236492e-9db9-4b9d-b11a-a1b055e404e4")
+	)
+	(fp_line
+		(start -1.25 -1.5)
+		(end -1.25 1.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5e758065-7d2e-46e7-b11d-9cf6f517fe14")
+	)
+	(fp_line
+		(start -1.25 1.5)
+		(end 0 1)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "59bbb637-1cf1-496b-bced-1564bbad827e")
+	)
+	(fp_line
+		(start 0 1)
+		(end 1.25 1.5)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "7ef4d5e9-a356-466f-87a8-faa032b4290a")
+	)
+	(fp_line
+		(start 1.25 -1.5)
+		(end -1.25 -1.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4e6c4c8e-4099-4748-ad02-6de0cbbcd20e")
+	)
+	(fp_line
+		(start 1.25 1.5)
+		(end 1.25 -1.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c0875bc4-d32d-4829-acf1-df0f82b387d7")
+	)
+	(pad "1" smd rect
+		(at 0 0)
+		(size 3 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(solder_mask_margin 0.102)
+		(uuid "59181dd4-bc96-4f43-9192-2790606bf34e")
+	)
+	(model "${KIPRJMOD}/0sts-bfp.pretty/5191TR.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
+)

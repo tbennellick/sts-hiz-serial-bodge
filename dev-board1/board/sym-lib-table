@@ -1,0 +1,7 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "sts-bfp")(type "KiCad")(uri "${KIPRJMOD}/sts-bfp.kicad_sym")(options "")(descr ""))
+  (lib (name "bel_capacitor_murata")(type "KiCad")(uri "${KIPRJMOD}/../lib/bel_lib/bel_capacitor_murata.kicad_sym")(options "")(descr ""))
+  (lib (name "bel_resistor_yageo_0402")(type "KiCad")(uri "${KIPRJMOD}/../lib/bel_lib/bel_resistor_yageo_0402.kicad_sym")(options "")(descr ""))
+  (lib (name "bel_resistor_yageo_0603")(type "KiCad")(uri "${KIPRJMOD}/../lib/bel_lib/bel_resistor_yageo_0603.kicad_sym")(options "")(descr ""))
+)

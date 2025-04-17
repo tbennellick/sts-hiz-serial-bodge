@@ -1,0 +1,232 @@
+(footprint "KYOCERA_009155004251006"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -1.905 -4.445 0)
+		(layer "F.SilkS")
+		(uuid "8ab08de2-0c51-4250-9807-6a0632872f16")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "KYOCERA_009155004251006"
+		(at 9.525 3.81 0)
+		(layer "F.Fab")
+		(uuid "3cda2432-be74-4e5c-bb50-07957b086022")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b500866f-cff4-4c07-95b9-f50b81845d82")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "329fa85d-0a73-41e0-a3d9-5ddaee07146b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "dd3b4c25-eebf-47d0-950e-b5bd0deb9d5a")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -5 2.65)
+		(end -5 2.32)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d3f891f9-1e88-48c6-ad74-f897159218d1")
+	)
+	(fp_line
+		(start 5 2.32)
+		(end 5 2.65)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "85073ec4-5ea1-485b-ad0e-ba914d94efa7")
+	)
+	(fp_line
+		(start 5 2.65)
+		(end -5 2.65)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5a5e446d-f00f-4b36-94f0-ec38f49797b9")
+	)
+	(fp_circle
+		(center -5.5 0)
+		(end -5.4 0)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.SilkS")
+		(uuid "8f43c13e-a563-4627-8a0c-27b942813a69")
+	)
+	(fp_line
+		(start -5.25 -3.25)
+		(end -5.25 2.9)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "5813dd6f-ff24-479b-8afe-a3ca02287b03")
+	)
+	(fp_line
+		(start -5.25 2.9)
+		(end 5.25 2.9)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c77510eb-d3c6-4470-ad75-fca7a085fdba")
+	)
+	(fp_line
+		(start 5.25 -3.25)
+		(end -5.25 -3.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "38345537-5237-443f-b20d-70fdecf86f22")
+	)
+	(fp_line
+		(start 5.25 2.9)
+		(end 5.25 -3.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "2b540df5-ee37-47c8-9134-27370b85143a")
+	)
+	(fp_line
+		(start -5 -2.65)
+		(end 5 -2.65)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b78723a8-79a5-4690-a6b0-40d1d441024a")
+	)
+	(fp_line
+		(start -5 2.65)
+		(end -5 -2.65)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2f100466-2cb5-4e82-ae3f-cd6ac02e4ea4")
+	)
+	(fp_line
+		(start 5 -2.65)
+		(end 5 2.65)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5574bb43-fe8b-44ff-84ee-85b1dc73e3dd")
+	)
+	(fp_line
+		(start 5 2.65)
+		(end -5 2.65)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1a237084-c022-4898-bc31-208be6e16b9f")
+	)
+	(fp_circle
+		(center -5.5 0)
+		(end -5.4 0)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.Fab")
+		(uuid "63a69b9a-c4fc-41c8-8a4f-d56352bfe0f4")
+	)
+	(pad "1" smd rect
+		(at -3.75 -0.5)
+		(size 2.2 5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "78bb03a9-e3d0-4a65-a012-df6c04dc5f7f")
+	)
+	(pad "2" smd rect
+		(at -1.25 -0.5)
+		(size 2.2 5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "1b74a793-adcd-4571-bc1b-3383aa014813")
+	)
+	(pad "3" smd rect
+		(at 1.25 -0.5)
+		(size 2.2 5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "5e799af9-b629-4423-8951-ab5efe60bc3f")
+	)
+	(pad "4" smd rect
+		(at 3.75 -0.5)
+		(size 2.2 5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "b60fb293-c788-40de-85e9-8db314cce68e")
+	)
+	(model "${KIPRJMOD}/0sts-bfp.pretty/009155004251006.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
+)

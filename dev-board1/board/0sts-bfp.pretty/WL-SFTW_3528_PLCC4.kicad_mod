@@ -1,0 +1,303 @@
+(footprint "WL-SFTW_3528_PLCC4"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(descr "<B>WL-SFTW SMT Full-color TOP LED Waterclear,</B><BR><BR>Size:3528, SMT, 4pins<BR>3.5x2.8x1.9mm(LXWXH)")
+	(property "Reference" "REF**"
+		(at 0 -2.635 0)
+		(layer "F.SilkS")
+		(uuid "7205d6cc-ddfe-43e3-982b-6485bac3264a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "WL-SFTW_3528_PLCC4"
+		(at 0 2.865 0)
+		(layer "F.Fab")
+		(uuid "df02e64f-cb07-480c-a665-697af8ad1050")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a08b9002-d4d0-49bf-9263-427016ff1549")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "eee83ee7-f4e8-4bca-8bc5-3b0f1452a63f")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "96ff1026-2f81-453d-810d-d5a178135bb4")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -0.4 -1.5)
+		(end 0.4 -1.5)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0b64d4ca-2220-40d0-9bfa-2e89f534e3b7")
+	)
+	(fp_line
+		(start -0.4 1.5)
+		(end 0.4 1.5)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4dbffd10-0f7c-460b-a1fb-1e6d7771eede")
+	)
+	(fp_line
+		(start -0.3 -0.1)
+		(end -0.1 -0.3)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "8759421c-88c9-4849-9de0-083241e9dd3a")
+	)
+	(fp_line
+		(start -0.3 0.3)
+		(end -0.3 -0.1)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "9a4596a6-3b00-49bd-a038-764caa92065c")
+	)
+	(fp_line
+		(start -0.1 -0.3)
+		(end 0.5 -0.3)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "8c50a2d7-7d61-4d6f-950b-15e55bf0189f")
+	)
+	(fp_line
+		(start 0.5 -0.3)
+		(end 0.5 0.3)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "87641806-2557-40a7-8947-3ee642f8c657")
+	)
+	(fp_line
+		(start 0.5 0.3)
+		(end -0.3 0.3)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "c71a13f1-35ee-4918-a938-8d08b286f242")
+	)
+	(fp_line
+		(start -2.5 -1.7)
+		(end -2.5 1.7)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "fbdb064b-9ae1-4474-a915-c558eb5dcd20")
+	)
+	(fp_line
+		(start -2.5 1.7)
+		(end 2.5 1.7)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "bc3a031e-63ee-455d-8d03-3a7b267549f9")
+	)
+	(fp_line
+		(start 2.5 -1.7)
+		(end -2.5 -1.7)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "1b45f884-55c7-4b77-a288-00a0dd09acb8")
+	)
+	(fp_line
+		(start 2.5 1.7)
+		(end 2.5 -1.7)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "f583427e-94f1-4e86-96b9-5f5e51417809")
+	)
+	(fp_line
+		(start -1.75 -1.4)
+		(end -1 -1.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "47735779-ee8f-4919-a02a-96da6ff9f994")
+	)
+	(fp_line
+		(start -1.75 -0.65)
+		(end -1.75 -1.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "566c7056-2b07-4a84-ae32-bb6d0e2f16b0")
+	)
+	(fp_line
+		(start -1.75 -0.65)
+		(end -1 -1.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a215e382-1b2a-47bb-a0c6-d2c685818cf5")
+	)
+	(fp_line
+		(start -1.75 1.4)
+		(end -1.75 -0.65)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c5306aac-0664-4c30-8d48-759c58bf5628")
+	)
+	(fp_line
+		(start -1 -1.4)
+		(end 1.75 -1.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "bb7e7c77-8f1e-4e15-86d8-cb7a3e32cf99")
+	)
+	(fp_line
+		(start 1.75 -1.4)
+		(end 1.75 1.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f9fc6411-4531-431f-a706-8d8606e73aaf")
+	)
+	(fp_line
+		(start 1.75 1.4)
+		(end -1.75 1.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c44e8af8-0394-4879-bef7-d47f65e3ea8e")
+	)
+	(fp_text user "+"
+		(at 3 -0.7 0)
+		(layer "F.SilkS")
+		(uuid "7c8557a6-b40b-4666-b5fa-3cb3ab0f6173")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "+"
+		(at 3 -0.7 0)
+		(layer "F.Fab")
+		(uuid "39f1c897-a373-459a-821a-644a637e0662")
+		(effects
+			(font
+				(size 0.64 0.64)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at 1.55 -0.7)
+		(size 1.5 0.9)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "bbf2cc97-9f5e-474f-a75c-06f1e3731c46")
+	)
+	(pad "2" smd rect
+		(at 1.55 0.7)
+		(size 1.5 0.9)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "449b0f5d-7b73-40d6-b18c-a9f91ab58fce")
+	)
+	(pad "3" smd rect
+		(at -1.55 -0.7)
+		(size 1.5 0.9)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "bbcc7717-e4d6-4f60-a855-4ab2eb4fb2c9")
+	)
+	(pad "4" smd rect
+		(at -1.55 0.7)
+		(size 1.5 0.9)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "62b83ae9-e775-4f84-8191-50f51db7e8a0")
+	)
+	(model "${KIPRJMOD}/0sts-bfp.pretty/WL-SFTW_3528_PLCC4.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
