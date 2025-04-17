@@ -1,0 +1,612 @@
+{
+  "board": {
+    "3dviewports": [],
+    "design_settings": {
+      "defaults": {},
+      "diff_pair_dimensions": [],
+      "drc_exclusions": [],
+      "rules": {},
+      "track_widths": [],
+      "via_dimensions": []
+    },
+    "ipc2581": {
+      "dist": "",
+      "distpn": "",
+      "internal_id": "",
+      "mfg": "",
+      "mpn": ""
+    },
+    "layer_presets": [],
+    "viewports": []
+  },
+  "boards": [],
+  "cvpcb": {
+    "equivalence_files": []
+  },
+  "erc": {
+    "erc_exclusions": [],
+    "meta": {
+      "version": 0
+    },
+    "pin_map": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        2,
+        1,
+        2,
+        0,
+        0,
+        1,
+        0,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        2,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2,
+        0,
+        0,
+        2
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    ],
+    "rule_severities": {
+      "bus_definition_conflict": "error",
+      "bus_entry_needed": "error",
+      "bus_to_bus_conflict": "error",
+      "bus_to_net_conflict": "error",
+      "conflicting_netclasses": "error",
+      "different_unit_footprint": "error",
+      "different_unit_net": "error",
+      "duplicate_reference": "error",
+      "duplicate_sheet_names": "error",
+      "endpoint_off_grid": "warning",
+      "extra_units": "error",
+      "global_label_dangling": "warning",
+      "hier_label_mismatch": "error",
+      "label_dangling": "error",
+      "lib_symbol_issues": "warning",
+      "missing_bidi_pin": "warning",
+      "missing_input_pin": "warning",
+      "missing_power_pin": "error",
+      "missing_unit": "warning",
+      "multiple_net_names": "warning",
+      "net_not_bus_member": "warning",
+      "no_connect_connected": "warning",
+      "no_connect_dangling": "warning",
+      "pin_not_connected": "error",
+      "pin_not_driven": "error",
+      "pin_to_pin": "warning",
+      "power_pin_not_driven": "error",
+      "similar_labels": "warning",
+      "simulation_model_issue": "ignore",
+      "unannotated": "error",
+      "unit_value_mismatch": "error",
+      "unresolved_variable": "error",
+      "wire_dangling": "error"
+    }
+  },
+  "libraries": {
+    "pinned_footprint_libs": [],
+    "pinned_symbol_libs": []
+  },
+  "meta": {
+    "filename": "head-box.kicad_pro",
+    "version": 1
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Default",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.2,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
+      }
+    ],
+    "meta": {
+      "version": 3
+    },
+    "net_colors": null,
+    "netclass_assignments": null,
+    "netclass_patterns": []
+  },
+  "pcbnew": {
+    "last_paths": {
+      "gencad": "",
+      "idf": "",
+      "netlist": "",
+      "plot": "",
+      "pos_files": "",
+      "specctra_dsn": "",
+      "step": "",
+      "svg": "",
+      "vrml": ""
+    },
+    "page_layout_descr_file": ""
+  },
+  "schematic": {
+    "annotate_start_num": 0,
+    "bom_export_filename": "",
+    "bom_fmt_presets": [],
+    "bom_fmt_settings": {
+      "field_delimiter": ",",
+      "keep_line_breaks": false,
+      "keep_tabs": false,
+      "name": "CSV",
+      "ref_delimiter": ",",
+      "ref_range_delimiter": "",
+      "string_delimiter": "\""
+    },
+    "bom_presets": [],
+    "bom_settings": {
+      "exclude_dnp": false,
+      "fields_ordered": [
+        {
+          "group_by": false,
+          "label": "Reference",
+          "name": "Reference",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "Value",
+          "name": "Value",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Datasheet",
+          "name": "Datasheet",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Footprint",
+          "name": "Footprint",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Qty",
+          "name": "${QUANTITY}",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "DNP",
+          "name": "${DNP}",
+          "show": true
+        }
+      ],
+      "filter_string": "",
+      "group_symbols": true,
+      "name": "Grouped By Value",
+      "sort_asc": true,
+      "sort_field": "Reference"
+    },
+    "connection_grid_size": 50.0,
+    "drawing": {
+      "dashed_lines_dash_length_ratio": 12.0,
+      "dashed_lines_gap_length_ratio": 3.0,
+      "default_line_thickness": 6.0,
+      "default_text_size": 50.0,
+      "field_names": [],
+      "intersheets_ref_own_page": false,
+      "intersheets_ref_prefix": "",
+      "intersheets_ref_short": false,
+      "intersheets_ref_show": false,
+      "intersheets_ref_suffix": "",
+      "junction_size_choice": 3,
+      "label_size_ratio": 0.375,
+      "operating_point_overlay_i_precision": 3,
+      "operating_point_overlay_i_range": "~A",
+      "operating_point_overlay_v_precision": 3,
+      "operating_point_overlay_v_range": "~V",
+      "overbar_offset_ratio": 1.23,
+      "pin_symbol_size": 25.0,
+      "text_offset_ratio": 0.15
+    },
+    "legacy_lib_dir": "",
+    "legacy_lib_list": [],
+    "meta": {
+      "version": 1
+    },
+    "net_format_name": "",
+    "page_layout_descr_file": "",
+    "plot_directory": "",
+    "spice_current_sheet_as_root": false,
+    "spice_external_command": "spice \"%I\"",
+    "spice_model_current_sheet_as_root": true,
+    "spice_save_all_currents": false,
+    "spice_save_all_dissipations": false,
+    "spice_save_all_voltages": false,
+    "subpart_first_id": 65,
+    "subpart_id_separator": 0
+  },
+  "sheets": [
+    [
+      "7bda64f3-ee75-40be-9dd3-0cd69e7523b6",
+      "Root"
+    ],
+    [
+      "41561b99-6ed2-4337-bd2d-2af4caf0cf54",
+      "ExG"
+    ],
+    [
+      "7a906955-e024-43b8-87c9-dc9fff839007",
+      "AFE_IP15"
+    ],
+    [
+      "321bf962-78fb-42bc-8c92-d2019213e363",
+      "AFE_IP14"
+    ],
+    [
+      "3add9b5c-a44e-4f18-957c-ef6d2c03ec7b",
+      "AFE_IP13"
+    ],
+    [
+      "802a040d-ca19-4ac8-80c5-dc42163c9e2c",
+      "AFE_IP12"
+    ],
+    [
+      "5a465713-add0-45c8-aa0e-535275298e8d",
+      "AFE_IP11"
+    ],
+    [
+      "35496c4a-7c6b-471b-aa85-8e7ba754dfe8",
+      "AFE_IP10"
+    ],
+    [
+      "cc55d3cd-b872-46a5-89a5-e0e180cc2243",
+      "AFE_IP9"
+    ],
+    [
+      "4c27569f-db68-44e8-9923-00f6f35fc616",
+      "AFE_IP8"
+    ],
+    [
+      "8f6f0998-b167-4ba0-8857-f12f99a8f048",
+      "AFE_IP7"
+    ],
+    [
+      "96b66978-3ab0-42a2-a337-2938d28ab859",
+      "AFE_IP6"
+    ],
+    [
+      "fea9818e-0507-48b3-bea8-5e250e21bcff",
+      "AFE_IP5"
+    ],
+    [
+      "9cc9cff8-3378-460f-a0dd-c7a2889d4c63",
+      "AFE_IP4"
+    ],
+    [
+      "cc28fb36-d642-4389-ab18-a94347b7bb0a",
+      "AFE_IP3"
+    ],
+    [
+      "5e45b7ab-9a8e-4490-a38f-aa59f2f050fe",
+      "AFE_IP2"
+    ],
+    [
+      "bd6dd43c-1c5f-43ca-b8f4-c36f7b856b23",
+      "AFE_IP1"
+    ],
+    [
+      "bba2cd07-550a-47dd-93d7-a45e301046cc",
+      "AFE_IP"
+    ],
+    [
+      "395c6575-ceaa-47b1-8fe7-421a3bcd64dd",
+      "AFE_IP16"
+    ],
+    [
+      "9d3e10dd-d3cc-4ffe-81a7-f4eb0ce1e6b0",
+      "ExG1"
+    ],
+    [
+      "5e45b7ab-9a8e-4490-a38f-aa59f2f050fe",
+      "AFE_IP2"
+    ],
+    [
+      "bd6dd43c-1c5f-43ca-b8f4-c36f7b856b23",
+      "AFE_IP1"
+    ],
+    [
+      "395c6575-ceaa-47b1-8fe7-421a3bcd64dd",
+      "AFE_IP16"
+    ],
+    [
+      "bba2cd07-550a-47dd-93d7-a45e301046cc",
+      "AFE_IP"
+    ],
+    [
+      "4c27569f-db68-44e8-9923-00f6f35fc616",
+      "AFE_IP8"
+    ],
+    [
+      "5a465713-add0-45c8-aa0e-535275298e8d",
+      "AFE_IP11"
+    ],
+    [
+      "8f6f0998-b167-4ba0-8857-f12f99a8f048",
+      "AFE_IP7"
+    ],
+    [
+      "cc55d3cd-b872-46a5-89a5-e0e180cc2243",
+      "AFE_IP9"
+    ],
+    [
+      "321bf962-78fb-42bc-8c92-d2019213e363",
+      "AFE_IP14"
+    ],
+    [
+      "3add9b5c-a44e-4f18-957c-ef6d2c03ec7b",
+      "AFE_IP13"
+    ],
+    [
+      "7a906955-e024-43b8-87c9-dc9fff839007",
+      "AFE_IP15"
+    ],
+    [
+      "802a040d-ca19-4ac8-80c5-dc42163c9e2c",
+      "AFE_IP12"
+    ],
+    [
+      "96b66978-3ab0-42a2-a337-2938d28ab859",
+      "AFE_IP6"
+    ],
+    [
+      "9cc9cff8-3378-460f-a0dd-c7a2889d4c63",
+      "AFE_IP4"
+    ],
+    [
+      "cc28fb36-d642-4389-ab18-a94347b7bb0a",
+      "AFE_IP3"
+    ],
+    [
+      "fea9818e-0507-48b3-bea8-5e250e21bcff",
+      "AFE_IP5"
+    ],
+    [
+      "35496c4a-7c6b-471b-aa85-8e7ba754dfe8",
+      "AFE_IP10"
+    ],
+    [
+      "d8395d7d-af3b-4b4d-b4d1-be1ea295c935",
+      "ExG2"
+    ],
+    [
+      "5e45b7ab-9a8e-4490-a38f-aa59f2f050fe",
+      "AFE_IP2"
+    ],
+    [
+      "bd6dd43c-1c5f-43ca-b8f4-c36f7b856b23",
+      "AFE_IP1"
+    ],
+    [
+      "395c6575-ceaa-47b1-8fe7-421a3bcd64dd",
+      "AFE_IP16"
+    ],
+    [
+      "bba2cd07-550a-47dd-93d7-a45e301046cc",
+      "AFE_IP"
+    ],
+    [
+      "4c27569f-db68-44e8-9923-00f6f35fc616",
+      "AFE_IP8"
+    ],
+    [
+      "5a465713-add0-45c8-aa0e-535275298e8d",
+      "AFE_IP11"
+    ],
+    [
+      "8f6f0998-b167-4ba0-8857-f12f99a8f048",
+      "AFE_IP7"
+    ],
+    [
+      "cc55d3cd-b872-46a5-89a5-e0e180cc2243",
+      "AFE_IP9"
+    ],
+    [
+      "321bf962-78fb-42bc-8c92-d2019213e363",
+      "AFE_IP14"
+    ],
+    [
+      "3add9b5c-a44e-4f18-957c-ef6d2c03ec7b",
+      "AFE_IP13"
+    ],
+    [
+      "7a906955-e024-43b8-87c9-dc9fff839007",
+      "AFE_IP15"
+    ],
+    [
+      "802a040d-ca19-4ac8-80c5-dc42163c9e2c",
+      "AFE_IP12"
+    ],
+    [
+      "96b66978-3ab0-42a2-a337-2938d28ab859",
+      "AFE_IP6"
+    ],
+    [
+      "9cc9cff8-3378-460f-a0dd-c7a2889d4c63",
+      "AFE_IP4"
+    ],
+    [
+      "cc28fb36-d642-4389-ab18-a94347b7bb0a",
+      "AFE_IP3"
+    ],
+    [
+      "fea9818e-0507-48b3-bea8-5e250e21bcff",
+      "AFE_IP5"
+    ],
+    [
+      "35496c4a-7c6b-471b-aa85-8e7ba754dfe8",
+      "AFE_IP10"
+    ],
+    [
+      "f31a3495-e797-429d-a6c3-366fa4f5fe61",
+      "3V0PSU"
+    ]
+  ],
+  "text_variables": {}
+}

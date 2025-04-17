@@ -1,0 +1,247 @@
+# This should be imported from a per-project config to allow overrides
+# e.g. to disable ERC/DRC during early dev
+
+kibot:
+  version: 1
+
+global:
+  output: '%sr_%i%I.%x'
+  units: 'millimeters'
+  remove_solder_paste_for_dnp: false
+  kicad_dnp_applies_to_3D: false
+
+preflight:
+  update_xml: true
+
+  run_erc: true
+  erc_warnings: true
+  check_zone_fills: true  # We must ensure that we commit updated fills
+  run_drc: true
+  draw_fancy_stackup:
+    enabled: true
+    note: 'Green Mask, White Silk, Enig Finish. Based on Wurth HDI6_1-4-1_1,44_17'
+
+  set_text_variables:
+    - name: "kb_date"
+      command: "date -u +'%Y-%m-%dT%H:%M:%SZ'"
+    - name: "kb_version"
+      command: 'echo ${REVISION}'
+    - name: "kb_buildno"
+      command: 'echo ${BUILDNO}'
+
+filters:
+  - name: no_part_filter
+    type: "generic"
+    exclude_bottom: true
+    exclude_top: true
+
+outputs:
+  - name: "sch_pdf"
+    comment: "Generate schematic PDF"
+    type: pdf_sch_print
+
+  - name: "bom"
+    comment: "Generate BOM"
+    type: bom
+    options:
+      format: XLSX
+      count_smd_tht: true
+      columns:
+        - Row
+        - References
+        - Quantity per PCB
+        - Value
+        - Footprint
+        - AltOK
+        - Manufacturer
+        - MPN
+        - DK_SPN
+        - Footprint Type
+        - Description
+        - Tolerance
+        - VOL
+        - DIE
+        - PKG
+      xlsx:
+        logo: "lib/bom_logo.png"
+        logo_scale: 0.5
+        title: "Bill of Materials"
+
+  - name: "ibom"
+    comment: "Generate Interactive BOM"
+    type: ibom
+    options:
+      include_nets: true
+      include_tracks: true
+      extra_fields: "Manufacturer,MPN,DK_SPN,Tolerance,VOL,DIE,PKG"
+
+  - name: "boardview"
+    comment: "Generate OpenBoardView file"
+    type: boardview
+
+  - name: "gerber"
+    comment: "Generate Gerbers"
+    type: gerber
+    dir: gerbers
+    layers: &pcb_layers
+      - copper
+      - technical
+      - Edge.Cuts
+      - User.Eco1
+    options:
+      plot_footprint_values: false
+
+  - name: "drill"
+    comment: "Generate Drill Files"
+    type: excellon
+    dir: drill
+    options:
+      report: "%sr_%i.%x"
+
+  - name: "place"
+    comment: "Generate Pick and Place File"
+    type: position
+    dir: place
+    options:
+      dnf_filter: _kibom_dnf  # Exclude DNP from pick and place file
+      format: CSV
+      only_smd: false
+      separate_files_for_front_and_back: false
+
+  - name: "pcb_pdf"
+    comment: "Generate PCB PDF file"
+    type: pcb_print
+    options:
+      realistic_solder_mask: false
+      scaling: 0
+      autoscale_margin_x: 40
+      autoscale_margin_y: 40
+      pages:
+        - sheet: "%ln - %ld"
+          layers:
+          - Edge.Cuts
+          - layer: F.Cu
+            plot_footprint_values: false
+          repeat_for_layer: F.Cu
+          repeat_layers: *pcb_layers
+      output: "%sr_layout.%x"
+
+#  - name: "sch_diff"
+#    type: diff
+#    options:
+#      # This branch must point to the latest release of the design being built. It is set by 'tools/run_kibot.sh'
+#      old: "kibot_latest_release_for_diff"
+#      pcb: false
+#
+#  - name: "pcb_diff"
+#    type: diff
+#    options:
+#      # This branch must point to the latest release of the design being built. It is set by 'tools/run_kibot.sh'
+#      old: "kibot_latest_release_for_diff"
+
+#  - name: "3d_defaults"
+#    type: render_3d
+#    run_by_default: false
+#    options:
+#      download: false
+#      zoom: 4
+#      width: 2000
+#      height: 1000
+#      move_y: 1
+#      board: "#332B17E6"
+#      copper: "#B39C00FF"
+#      silk: "#E6E6E6FF"
+#      solder_mask: "#143324D4"
+#      solder_paste: "#808080FF"
+#      dnf_filter: _kibom_dnf  # We have global default that ignores KiCAD 7 DNP flag for 3D, so need to filter here
+
+#  - name: "3d_top"
+#    type: render_3d
+#    dir: 3d
+#    extends: "3d_defaults"
+#    options:
+#      rotate_x: 3
+#      rotate_z: -2
+#
+#  - name: "3d_top_full"
+#    type: render_3d
+#    extends: "3d_top"
+#    output_id: "_full"
+#    options:
+#      dnf_filter: _none  # Include everything
+#
+#  - name: "3d_bot"
+#    type: render_3d
+#    dir: 3d
+#    extends: "3d_top"
+#    options:
+#      view: "bottom"
+#
+#  - name: "3d_bot_full"
+#    type: render_3d
+#    extends: "3d_bot"
+#    output_id: "_full"
+#    options:
+#      dnf_filter: _none  # Include everything
+
+  - name: "step"
+    comment: "Generate STEP file with DNP missing"
+    type: step
+    options:
+      download: false
+      subst_models: false
+      dnf_filter: _kibom_dnf  # We have global default that ignores KiCAD 7 DNP flag for 3D, so need to filter here
+
+  - name: "step_board_only"
+    comment: "Generate STEP file of the board only"
+    type: step
+    output_id: "_board-only"
+    options:
+      download: false
+      subst_models: false
+      dnf_filter: no_part_filter
+
+  - name: "step_full"
+    comment: "Generate STEP file fully populated"
+    type: step
+    output_id: "_fully-populated"
+    options:
+      download: false
+      subst_models: false
+
+  - name: "fab"
+    comment: "Generate Fabrication ZIP"
+    type: compress
+    options:
+      files:
+        - from_output: "gerber"
+        - from_output: "drill"
+        - from_output: "place"
+        - from_output: "bom"
+        - from_output: "assy"
+#        - from_output: "3d_top"
+#        - from_output: "3d_bot"
+#        - source: "*serialisation_labelling_spec.pdf"
+#        - source: "*.ttf"
+
+  - name: "design"
+    comment: "Generate Design ZIP"
+    type: compress
+    options:
+      files:
+        - from_output: "sch_pdf"
+        - from_output: "pcb_pdf"
+#        - from_output: "sch_diff"
+#        - from_output: "pcb_diff"
+        - from_output: "bom"
+        - from_output: "ibom"
+        - from_output: "boardview"
+        - source: "*boardview*"
+        - from_output: "fab"
+        - source: "*erc*.txt"
+        - source: "*drc*"
+        - from_output: "step"
+        - from_output: "step_full"
+        - from_output: "step_board_only"
+#        - from_output: "3d_top_full"
+#        - from_output: "3d_bot_full"

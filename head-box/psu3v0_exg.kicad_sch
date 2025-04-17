@@ -1,0 +1,54 @@
+(kicad_sch
+	(version 20231120)
+	(generator "eeschema")
+	(generator_version "8.0")
+	(uuid "6cc37096-6def-4bd5-9b5e-b511cb8b11bf")
+	(paper "A4")
+	(lib_symbols)
+	(text "TPS630242YFFT"
+		(exclude_from_sim no)
+		(at 135.128 68.072 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "b1988bcb-8df1-4844-bc64-c270ebe4e1dc")
+	)
+	(hierarchical_label "EN"
+		(shape input)
+		(at 86.36 68.58 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1eafcafa-21b1-477e-83c2-9615f9467b1e")
+	)
+	(hierarchical_label "VIN"
+		(shape input)
+		(at 82.55 54.61 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "24dbf378-23be-42cf-9761-46410189d397")
+	)
+	(hierarchical_label "VOUT"
+		(shape output)
+		(at 137.16 55.88 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8191765f-51af-4817-a812-2ca3528659c6")
+	)
+)

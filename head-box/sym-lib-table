@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "0sts")(type "KiCad")(uri "/home/tom/project/stowood/client-stowood-bfp-explore/sts324dtm-hw/bfp2/sts-bfp.kicad_sym")(options "")(descr ""))
+)
