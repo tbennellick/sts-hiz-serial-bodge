@@ -1,0 +1,2 @@
+cat stowood1.zip stowood2.zip stowood3.zip > stowood-hw-bfp2-v0.2.14.zip
+unzip stowood-hw-bfp2-v0.2.14.zip
