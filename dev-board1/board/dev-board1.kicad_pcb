@@ -174,7 +174,6 @@
 			(outputdirectory "build/")
 		)
 	)
-	(property "rev" "0.0.1")
 	(net 0 "")
 	(net 1 "Vimu")
 	(net 2 "GND")
@@ -9923,7 +9922,11 @@
 			(at 0 0)
 			(size 1.7 1.7)
 			(drill 1)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 447 "/RIP/OSC_EN")
 			(pinfunction "A")
@@ -9934,7 +9937,11 @@
 			(at 0 2.54)
 			(size 1.7 1.7)
 			(drill 1)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 251 "/BLE/BLE_RIP.OSC_EN")
 			(pinfunction "B")
@@ -11864,7 +11871,11 @@
 			(at 0 0 90)
 			(size 1.8288 1.8288)
 			(drill 1.3208)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 673 "/RIP/RIP_EMI/outside")
 			(pinfunction "1")
@@ -11875,7 +11886,11 @@
 			(at 10.16 0 90)
 			(size 1.8288 1.8288)
 			(drill 1.3208)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 673 "/RIP/RIP_EMI/outside")
 			(pinfunction "1")
@@ -23374,7 +23389,11 @@
 			(at 0.7 0.5 90)
 			(size 0.9 0.9)
 			(drill 0.55)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 94 "Net-(S4--)")
 			(pinfunction "-")
@@ -23386,7 +23405,11 @@
 			(at -0.7 0.5 90)
 			(size 0.9 0.9)
 			(drill 0.55)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 91 "Net-(S4-+)")
 			(pinfunction "+")
@@ -29764,7 +29787,11 @@
 			(at 0 0 180)
 			(size 1.7 1.7)
 			(drill 1)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 151 "/modem/LTE_TEST_USB_N")
 			(pinfunction "A")
@@ -29775,7 +29802,11 @@
 			(at 0 2.54 180)
 			(size 1.7 1.7)
 			(drill 1)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 150 "/MCU_USB/MODEM.D_N")
 			(pinfunction "B")
@@ -37871,7 +37902,11 @@
 			(at 0 0)
 			(size 1.251 1.251)
 			(drill 0.73)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 2 "GND")
 			(pinfunction "GND")
@@ -37882,7 +37917,11 @@
 			(at -2.54 0)
 			(size 1.251 1.251)
 			(drill 0.73)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 5 "Vnc")
 			(pinfunction "VDD")
@@ -37893,7 +37932,11 @@
 			(at -5.08 0)
 			(size 1.251 1.251)
 			(drill 0.73)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 70 "Net-(S1-MISO)")
 			(pinfunction "MISO")
@@ -37904,7 +37947,11 @@
 			(at -5.08 -11.25)
 			(size 1.251 1.251)
 			(drill 0.73)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 156 "/MCU/NASAL.CS")
 			(pinfunction "SS")
@@ -37915,7 +37962,11 @@
 			(at -2.54 -11.25)
 			(size 1.251 1.251)
 			(drill 0.73)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 186 "/MCU/NASAL.DAT_FROM_MCU")
 			(pinfunction "MOSI")
@@ -37926,7 +37977,11 @@
 			(at 0 -11.25)
 			(size 1.251 1.251)
 			(drill 0.73)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 187 "/MCU/NASAL.SCK")
 			(pinfunction "SCLK")
@@ -50240,7 +50295,11 @@
 			(at 0 0 270)
 			(size 1.8288 1.8288)
 			(drill 1.3208)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 249 "/ExG_INT/AFE_IP9/outside")
 			(pinfunction "1")
@@ -50251,7 +50310,11 @@
 			(at 10.16 0 270)
 			(size 1.8288 1.8288)
 			(drill 1.3208)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 249 "/ExG_INT/AFE_IP9/outside")
 			(pinfunction "1")
@@ -57310,7 +57373,11 @@
 			(at 0 0 270)
 			(size 1.8288 1.8288)
 			(drill 1.3208)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 240 "/ExG_INT/AFE_IP3/outside")
 			(pinfunction "1")
@@ -57321,7 +57388,11 @@
 			(at 10.16 0 270)
 			(size 1.8288 1.8288)
 			(drill 1.3208)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 240 "/ExG_INT/AFE_IP3/outside")
 			(pinfunction "1")
@@ -61425,7 +61496,11 @@
 			(at 0 0)
 			(size 1.7 1.7)
 			(drill 1)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 676 "/POWER/VBATT")
 			(pinfunction "A")
@@ -61436,7 +61511,11 @@
 			(at 0 2.54)
 			(size 1.7 1.7)
 			(drill 1)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 525 "/POWER/Itap16/IN")
 			(pinfunction "C")
@@ -61447,7 +61526,11 @@
 			(at 0 5.08)
 			(size 1.7 1.7)
 			(drill 1)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 661 "/POWER/VSENSOR")
 			(pinfunction "B")
@@ -68730,7 +68813,11 @@
 			(at 0 0 270)
 			(size 1.8288 1.8288)
 			(drill 1.3208)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 236 "/ExG_INT/AFE_IP1/outside")
 			(pinfunction "1")
@@ -68741,7 +68828,11 @@
 			(at 10.16 0 270)
 			(size 1.8288 1.8288)
 			(drill 1.3208)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 236 "/ExG_INT/AFE_IP1/outside")
 			(pinfunction "1")
@@ -73753,7 +73844,11 @@
 			(at 0 0 270)
 			(size 1.8288 1.8288)
 			(drill 1.3208)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 257 "/ExG_INT/AFE_IP15/outside")
 			(pinfunction "1")
@@ -73764,7 +73859,11 @@
 			(at 10.16 0 270)
 			(size 1.8288 1.8288)
 			(drill 1.3208)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 257 "/ExG_INT/AFE_IP15/outside")
 			(pinfunction "1")
@@ -80132,7 +80231,11 @@
 			(at 0 0)
 			(size 1.7 1.7)
 			(drill 1)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 415 "/RIP/OUT")
 			(pinfunction "A")
@@ -80143,7 +80246,11 @@
 			(at 0 2.54)
 			(size 1.7 1.7)
 			(drill 1)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 209 "/BLE/BLE_RIP.OUT")
 			(pinfunction "B")
@@ -87260,7 +87367,11 @@
 			(at -0.589999 -0.590001)
 			(size 0.499999 0.499999)
 			(drill 0.2032)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 2 "GND")
 			(pinfunction "PAD")
@@ -87271,7 +87382,11 @@
 			(at -0.589999 0.589996)
 			(size 0.499999 0.499999)
 			(drill 0.2032)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 2 "GND")
 			(pinfunction "PAD")
@@ -87282,7 +87397,11 @@
 			(at 0 -0.000003)
 			(size 0.499999 0.499999)
 			(drill 0.2032)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 2 "GND")
 			(pinfunction "PAD")
@@ -87302,7 +87421,11 @@
 			(at 0.589999 -0.590001)
 			(size 0.499999 0.499999)
 			(drill 0.2032)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 2 "GND")
 			(pinfunction "PAD")
@@ -87313,7 +87436,11 @@
 			(at 0.589999 0.589996)
 			(size 0.499999 0.499999)
 			(drill 0.2032)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 2 "GND")
 			(pinfunction "PAD")
@@ -90857,7 +90984,11 @@
 			(at 0 0 270)
 			(size 1.8288 1.8288)
 			(drill 1.3208)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 272 "/ExG_INT/AFE_IP16/outside")
 			(pinfunction "1")
@@ -90868,7 +90999,11 @@
 			(at 10.16 0 270)
 			(size 1.8288 1.8288)
 			(drill 1.3208)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 272 "/ExG_INT/AFE_IP16/outside")
 			(pinfunction "1")
@@ -98666,7 +98801,11 @@
 			(at 0 0 270)
 			(size 1.8288 1.8288)
 			(drill 1.3208)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 252 "/ExG_INT/AFE_IP11/outside")
 			(pinfunction "1")
@@ -98677,7 +98816,11 @@
 			(at 10.16 0 270)
 			(size 1.8288 1.8288)
 			(drill 1.3208)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 252 "/ExG_INT/AFE_IP11/outside")
 			(pinfunction "1")
@@ -101401,7 +101544,11 @@
 			(at 0 0 270)
 			(size 1.7 1.7)
 			(drill 1)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 450 "/POWER/PSU3.0v-exg/EN_3V0_NEW")
 			(pinfunction "A")
@@ -101412,7 +101559,11 @@
 			(at 0 2.54 270)
 			(size 1.7 1.7)
 			(drill 1)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 61 "Vdecg")
 			(pinfunction "C")
@@ -101423,7 +101574,11 @@
 			(at 0 5.08 270)
 			(size 1.7 1.7)
 			(drill 1)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 418 "/POWER/PSU3.0v-exg/EN_3V0_OLD")
 			(pinfunction "B")
@@ -102400,7 +102555,11 @@
 			(at 0 0 180)
 			(size 1.7 1.7)
 			(drill 1)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 97 "/POWER/PSU3.0v-exg/3406_OUT")
 			(pinfunction "A")
@@ -102411,7 +102570,11 @@
 			(at 0 2.54 180)
 			(size 1.7 1.7)
 			(drill 1)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 453 "Vaecg")
 			(pinfunction "C")
@@ -102422,7 +102585,11 @@
 			(at 0 5.08 180)
 			(size 1.7 1.7)
 			(drill 1)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 95 "Net-(J30-B)")
 			(pinfunction "B")
@@ -105898,7 +106065,11 @@
 			(at 0.7 0.5 90)
 			(size 0.9 0.9)
 			(drill 0.55)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 93 "Net-(S3--)")
 			(pinfunction "-")
@@ -105910,7 +106081,11 @@
 			(at -0.7 0.5 90)
 			(size 0.9 0.9)
 			(drill 0.55)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 92 "Net-(S3-+)")
 			(pinfunction "+")
@@ -110993,7 +111168,11 @@
 			(at 0 0 270)
 			(size 1.8288 1.8288)
 			(drill 1.3208)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 244 "/ExG_INT/AFE_IP5/outside")
 			(pinfunction "1")
@@ -111004,7 +111183,11 @@
 			(at 10.16 0 270)
 			(size 1.8288 1.8288)
 			(drill 1.3208)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 244 "/ExG_INT/AFE_IP5/outside")
 			(pinfunction "1")
@@ -124535,7 +124718,11 @@
 			(at 0 0)
 			(size 1.6764 1.6764)
 			(drill 1.1684)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 111 "Net-(J16-VBUS)")
 			(pinfunction "VBUS")
@@ -124546,7 +124733,11 @@
 			(at 2.5 0)
 			(size 1.6764 1.6764)
 			(drill 1.1684)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 598 "/modem/EXT_LTE_TEST_USB_N")
 			(pinfunction "D-")
@@ -124557,7 +124748,11 @@
 			(at 2.5 2.000001)
 			(size 1.6764 1.6764)
 			(drill 1.1684)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 123 "/modem/EXT_LTE_TEST_USB_P")
 			(pinfunction "D+")
@@ -124568,7 +124763,11 @@
 			(at 0 2.000001)
 			(size 1.6764 1.6764)
 			(drill 1.1684)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 124 "Net-(J16-GND)")
 			(pinfunction "GND")
@@ -124579,7 +124778,11 @@
 			(at -4.769998 4.709924 90)
 			(size 3.0734 3.0734)
 			(drill 2.5654)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 24 "Net-(J16-Shield)")
 			(pinfunction "Shield")
@@ -124590,7 +124793,11 @@
 			(at 7.269998 4.709924 90)
 			(size 3.0734 3.0734)
 			(drill 2.5654)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 24 "Net-(J16-Shield)")
 			(pinfunction "Shield")
@@ -132283,7 +132490,11 @@
 			(at 0 0 270)
 			(size 1.7 1.7)
 			(drill 1)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 2 "GND")
 			(pinfunction "GND")
@@ -132294,7 +132505,11 @@
 			(at 0 2.54 270)
 			(size 1.7 1.7)
 			(drill 1)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 479 "unconnected-(J4-To_USB_(CTS)-Pad2)")
 			(pinfunction "To_USB_(CTS)")
@@ -132305,7 +132520,11 @@
 			(at 0 5.08 270)
 			(size 1.7 1.7)
 			(drill 1)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 477 "unconnected-(J4-VCC-Pad3)")
 			(pinfunction "VCC")
@@ -132316,7 +132535,11 @@
 			(at 0 7.62 270)
 			(size 1.7 1.7)
 			(drill 1)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 378 "/MCU/DBG_TO_MCU")
 			(pinfunction "USB->MCU")
@@ -132327,7 +132550,11 @@
 			(at 0 10.16 270)
 			(size 1.7 1.7)
 			(drill 1)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 351 "/MCU/DBG_FROM_MCU")
 			(pinfunction "USB<-MCU")
@@ -132338,7 +132565,11 @@
 			(at 0 12.7 270)
 			(size 1.7 1.7)
 			(drill 1)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 478 "unconnected-(J4-From_USB_(RTS)-Pad6)")
 			(pinfunction "From_USB_(RTS)")
@@ -139118,7 +139349,11 @@
 			(at 0 0)
 			(size 1.6764 1.6764)
 			(drill 1.1684)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 110 "Net-(J6-VBUS)")
 			(pinfunction "VBUS")
@@ -139129,7 +139364,11 @@
 			(at 2.5 0)
 			(size 1.6764 1.6764)
 			(drill 1.1684)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 115 "/MCU_USB/EXT_PC_USB_D_N")
 			(pinfunction "D-")
@@ -139140,7 +139379,11 @@
 			(at 2.5 2.000001)
 			(size 1.6764 1.6764)
 			(drill 1.1684)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 483 "/MCU_USB/EXT_PC_USB_D_P")
 			(pinfunction "D+")
@@ -139151,7 +139394,11 @@
 			(at 0 2.000001)
 			(size 1.6764 1.6764)
 			(drill 1.1684)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 116 "Net-(J6-GND)")
 			(pinfunction "GND")
@@ -139162,7 +139409,11 @@
 			(at -4.769998 4.709924 90)
 			(size 3.0734 3.0734)
 			(drill 2.5654)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 15 "Net-(J6-Shield)")
 			(pinfunction "Shield")
@@ -139173,7 +139424,11 @@
 			(at 7.269998 4.709924 90)
 			(size 3.0734 3.0734)
 			(drill 2.5654)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 15 "Net-(J6-Shield)")
 			(pinfunction "Shield")
@@ -150941,7 +151196,11 @@
 			(at 0 0)
 			(size 7.6 7.6)
 			(drill 4.3)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 2 "GND")
 			(pinfunction "1")
@@ -151152,7 +151411,11 @@
 			(at 0 0 270)
 			(size 1.7 1.7)
 			(drill 1)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 265 "/POWER/PSU3.0v-exg/3406_IN")
 			(pinfunction "A")
@@ -151163,7 +151426,11 @@
 			(at 0 2.54 270)
 			(size 1.7 1.7)
 			(drill 1)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 90 "/POWER/Itap15/OUT")
 			(pinfunction "C")
@@ -151174,7 +151441,11 @@
 			(at 0 5.08 270)
 			(size 1.7 1.7)
 			(drill 1)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 465 "/POWER/PSU3.0v-exg/7323_IN")
 			(pinfunction "B")
@@ -153609,7 +153880,11 @@
 			(at 0 0 180)
 			(size 1.7 1.7)
 			(drill 1)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 219 "/modem/LTE_TEST_USB_P")
 			(pinfunction "A")
@@ -153620,7 +153895,11 @@
 			(at 0 2.54 180)
 			(size 1.7 1.7)
 			(drill 1)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 217 "/MCU_USB/MODEM.D_P")
 			(pinfunction "B")
@@ -156844,7 +157123,11 @@
 			(at 0 0 180)
 			(size 1.7 1.7)
 			(drill 1)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 344 "Net-(J7-A)")
 			(pinfunction "A")
@@ -156855,7 +157138,11 @@
 			(at 0 2.54 180)
 			(size 1.7 1.7)
 			(drill 1)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 300 "/MCU_GPIO/LTE_GPIO.VBUS")
 			(pinfunction "B")
@@ -157712,7 +157999,11 @@
 			(at 0 0 90)
 			(size 1.8288 1.8288)
 			(drill 1.3208)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 674 "/RIP/RIP_EMI1/outside")
 			(pinfunction "1")
@@ -157723,7 +158014,11 @@
 			(at 10.16 0 90)
 			(size 1.8288 1.8288)
 			(drill 1.3208)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 674 "/RIP/RIP_EMI1/outside")
 			(pinfunction "1")
@@ -160363,7 +160658,11 @@
 			(at 5.6 -10.4 181.2)
 			(size 2.5 2.5)
 			(drill 1.2)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 705 "Net-(D50-Pad1)")
 			(pinfunction "1")
@@ -160374,7 +160673,11 @@
 			(at 2.6 -10.4 181.2)
 			(size 2.5 2.5)
 			(drill 1.2)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 2 "GND")
 			(pinfunction "2")
@@ -160385,7 +160688,11 @@
 			(at 4.1 -4 181.2)
 			(size 2.5 2.5)
 			(drill 1.2)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 141 "unconnected-(J24-Pad3)")
 			(pinfunction "3")
@@ -161333,7 +161640,11 @@
 			(at 0 0)
 			(size 1.7 1.7)
 			(drill 1)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 676 "/POWER/VBATT")
 			(pinfunction "A")
@@ -161344,7 +161655,11 @@
 			(at 0 2.54)
 			(size 1.7 1.7)
 			(drill 1)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 524 "/POWER/Itap15/IN")
 			(pinfunction "C")
@@ -161355,7 +161670,11 @@
 			(at 0 5.08)
 			(size 1.7 1.7)
 			(drill 1)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 661 "/POWER/VSENSOR")
 			(pinfunction "B")
@@ -174817,7 +175136,11 @@
 			(at 0 0)
 			(size 7.6 7.6)
 			(drill 4.3)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 695 "unconnected-(H2-Pad1)")
 			(pinfunction "1")
@@ -187701,7 +188024,11 @@
 			(at 0 0 270)
 			(size 1.8288 1.8288)
 			(drill 1.3208)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 247 "/ExG_INT/AFE_IP7/outside")
 			(pinfunction "1")
@@ -187712,7 +188039,11 @@
 			(at 10.16 0 270)
 			(size 1.8288 1.8288)
 			(drill 1.3208)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 247 "/ExG_INT/AFE_IP7/outside")
 			(pinfunction "1")
@@ -202743,7 +203074,11 @@
 			(at 0 0 180)
 			(size 1.49 1.49)
 			(drill 1.14)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 612 "unconnected-(U8-Pin_1-Pad1)")
 			(pinfunction "Pin_1")
@@ -202754,7 +203089,11 @@
 			(at 0 -2.54 180)
 			(size 1.49 1.49)
 			(drill 1.14)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 2 "GND")
 			(pinfunction "Pin_2")
@@ -202765,7 +203104,11 @@
 			(at 2.54 0 270)
 			(size 1.49 1.49)
 			(drill 1.14)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 613 "/HEAD_BOX/HB-D_N")
 			(pinfunction "Pin_3")
@@ -202776,7 +203119,11 @@
 			(at 2.54 -2.54 270)
 			(size 1.49 1.49)
 			(drill 1.14)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 493 "/HEAD_BOX/HB-D_P")
 			(pinfunction "Pin_4")
@@ -202787,7 +203134,11 @@
 			(at 5.08 0 270)
 			(size 1.49 1.49)
 			(drill 1.14)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 2 "GND")
 			(pinfunction "Pin_5")
@@ -202798,7 +203149,11 @@
 			(at 5.08 -2.54 270)
 			(size 1.49 1.49)
 			(drill 1.14)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 2 "GND")
 			(pinfunction "Pin_6")
@@ -202809,7 +203164,11 @@
 			(at 7.62 0 270)
 			(size 1.49 1.49)
 			(drill 1.14)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 611 "Net-(U8-Pin_7)")
 			(pinfunction "Pin_7")
@@ -202820,7 +203179,11 @@
 			(at 7.62 -2.54 270)
 			(size 1.49 1.49)
 			(drill 1.14)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 2 "GND")
 			(pinfunction "Pin_8")
@@ -202831,7 +203194,11 @@
 			(at 10.16 0 270)
 			(size 1.49 1.49)
 			(drill 1.14)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 494 "Net-(U8-Pin_9)")
 			(pinfunction "Pin_9")
@@ -202842,7 +203209,11 @@
 			(at 10.16 -2.54 270)
 			(size 1.49 1.49)
 			(drill 1.14)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 2 "GND")
 			(pinfunction "Pin_10")
@@ -202853,7 +203224,11 @@
 			(at 12.7 0 270)
 			(size 1.49 1.49)
 			(drill 1.14)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 495 "Net-(U8-Pin_11)")
 			(pinfunction "Pin_11")
@@ -202864,7 +203239,11 @@
 			(at 12.7 -2.54 270)
 			(size 1.49 1.49)
 			(drill 1.14)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 2 "GND")
 			(pinfunction "Pin_12")
@@ -202875,7 +203254,11 @@
 			(at 15.24 0 270)
 			(size 1.49 1.49)
 			(drill 1.14)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 610 "Net-(U8-Pin_13)")
 			(pinfunction "Pin_13")
@@ -202886,7 +203269,11 @@
 			(at 15.24 -2.54 270)
 			(size 1.49 1.49)
 			(drill 1.14)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 2 "GND")
 			(pinfunction "Pin_14")
@@ -202897,7 +203284,11 @@
 			(at 17.78 0 270)
 			(size 1.49 1.49)
 			(drill 1.14)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 496 "unconnected-(U8-Pin_15-Pad15)")
 			(pinfunction "Pin_15")
@@ -202908,7 +203299,11 @@
 			(at 17.78 -2.54 270)
 			(size 1.49 1.49)
 			(drill 1.14)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 2 "GND")
 			(pinfunction "Pin_16")
@@ -211639,7 +212034,11 @@
 			(at 0 0)
 			(size 7.6 7.6)
 			(drill 4.3)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 2 "GND")
 			(pinfunction "1")
@@ -219964,7 +220363,11 @@
 			(at 0 0 90)
 			(size 1.7 1.7)
 			(drill 1)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 2 "GND")
 			(pinfunction "GND")
@@ -219975,7 +220378,11 @@
 			(at 0 2.54 90)
 			(size 1.7 1.7)
 			(drill 1)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 480 "unconnected-(J23-To_USB_(CTS)-Pad2)")
 			(pinfunction "To_USB_(CTS)")
@@ -219986,7 +220393,11 @@
 			(at 0 5.08 90)
 			(size 1.7 1.7)
 			(drill 1)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 481 "unconnected-(J23-VCC-Pad3)")
 			(pinfunction "VCC")
@@ -219997,7 +220408,11 @@
 			(at 0 7.62 90)
 			(size 1.7 1.7)
 			(drill 1)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 246 "/BLE/DBG_TO_BLE")
 			(pinfunction "USB->MCU")
@@ -220008,7 +220423,11 @@
 			(at 0 10.16 90)
 			(size 1.7 1.7)
 			(drill 1)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 190 "/BLE/DBG_FROM_BLE")
 			(pinfunction "USB<-MCU")
@@ -220019,7 +220438,11 @@
 			(at 0 12.7 90)
 			(size 1.7 1.7)
 			(drill 1)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 482 "unconnected-(J23-From_USB_(RTS)-Pad6)")
 			(pinfunction "From_USB_(RTS)")
@@ -225145,7 +225568,11 @@
 			(at 0 0 270)
 			(size 1.8288 1.8288)
 			(drill 1.3208)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 255 "/ExG_INT/AFE_IP13/outside")
 			(pinfunction "1")
@@ -225156,7 +225583,11 @@
 			(at 10.16 0 270)
 			(size 1.8288 1.8288)
 			(drill 1.3208)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 255 "/ExG_INT/AFE_IP13/outside")
 			(pinfunction "1")
@@ -229736,7 +230167,11 @@
 			(at 0 0)
 			(size 1.7 1.7)
 			(drill 1)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 448 "/RIP/BELT_PRESENT")
 			(pinfunction "A")
@@ -229747,7 +230182,11 @@
 			(at 0 2.54)
 			(size 1.7 1.7)
 			(drill 1)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 202 "/BLE/BLE_RIP.BELT_PRESENT")
 			(pinfunction "B")
@@ -231481,7 +231920,11 @@
 			(at 0 0 180)
 			(size 1.7 1.7)
 			(drill 1)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 661 "/POWER/VSENSOR")
 			(pinfunction "A")
@@ -231492,7 +231935,11 @@
 			(at 0 2.54 180)
 			(size 1.7 1.7)
 			(drill 1)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 526 "/POWER/Itap17/IN")
 			(pinfunction "C")
@@ -231503,7 +231950,11 @@
 			(at 0 5.08 180)
 			(size 1.7 1.7)
 			(drill 1)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 676 "/POWER/VBATT")
 			(pinfunction "B")
@@ -238023,7 +238474,11 @@
 			(at 0 0)
 			(size 7.6 7.6)
 			(drill 4.3)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 2 "GND")
 			(pinfunction "1")
@@ -244817,7 +245272,11 @@
 			(at 0 0 90)
 			(size 1.8288 1.8288)
 			(drill 1.3208)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 248 "/ExG_INT/AFE_IP8/outside")
 			(pinfunction "1")
@@ -244828,7 +245287,11 @@
 			(at 10.16 0 90)
 			(size 1.8288 1.8288)
 			(drill 1.3208)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 248 "/ExG_INT/AFE_IP8/outside")
 			(pinfunction "1")
@@ -257319,7 +257782,11 @@
 			(at 0 0 90)
 			(size 1.8288 1.8288)
 			(drill 1.3208)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 250 "/ExG_INT/AFE_IP10/outside")
 			(pinfunction "1")
@@ -257330,7 +257797,11 @@
 			(at 10.16 0 90)
 			(size 1.8288 1.8288)
 			(drill 1.3208)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 250 "/ExG_INT/AFE_IP10/outside")
 			(pinfunction "1")
@@ -259840,7 +260311,11 @@
 			(at 0 0 90)
 			(size 1.8288 1.8288)
 			(drill 1.3208)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 243 "/ExG_INT/AFE_IP4/outside")
 			(pinfunction "1")
@@ -259851,7 +260326,11 @@
 			(at 10.16 0 90)
 			(size 1.8288 1.8288)
 			(drill 1.3208)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 243 "/ExG_INT/AFE_IP4/outside")
 			(pinfunction "1")
@@ -262398,7 +262877,11 @@
 			(at 0 0 90)
 			(size 1.8288 1.8288)
 			(drill 1.3208)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 237 "/ExG_INT/AFE_IP2/outside")
 			(pinfunction "1")
@@ -262409,7 +262892,11 @@
 			(at 10.16 0 90)
 			(size 1.8288 1.8288)
 			(drill 1.3208)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 237 "/ExG_INT/AFE_IP2/outside")
 			(pinfunction "1")
@@ -264116,7 +264603,11 @@
 			(at 0 0 90)
 			(size 1.8288 1.8288)
 			(drill 1.3208)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 245 "/ExG_INT/AFE_IP6/outside")
 			(pinfunction "1")
@@ -264127,7 +264618,11 @@
 			(at 10.16 0 90)
 			(size 1.8288 1.8288)
 			(drill 1.3208)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 245 "/ExG_INT/AFE_IP6/outside")
 			(pinfunction "1")
@@ -267726,7 +268221,11 @@
 			(at 0 0 90)
 			(size 1.8288 1.8288)
 			(drill 1.3208)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 254 "/ExG_INT/AFE_IP12/outside")
 			(pinfunction "1")
@@ -267737,7 +268236,11 @@
 			(at 10.16 0 90)
 			(size 1.8288 1.8288)
 			(drill 1.3208)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 254 "/ExG_INT/AFE_IP12/outside")
 			(pinfunction "1")
@@ -268972,7 +269475,11 @@
 			(at 0 0 90)
 			(size 1.8288 1.8288)
 			(drill 1.3208)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 235 "/ExG_INT/AFE_IP/outside")
 			(pinfunction "1")
@@ -268983,7 +269490,11 @@
 			(at 10.16 0 90)
 			(size 1.8288 1.8288)
 			(drill 1.3208)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 235 "/ExG_INT/AFE_IP/outside")
 			(pinfunction "1")
@@ -278839,7 +279350,11 @@
 			(at 0 0 90)
 			(size 1.8288 1.8288)
 			(drill 1.3208)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 256 "/ExG_INT/AFE_IP14/outside")
 			(pinfunction "1")
@@ -278850,7 +279365,11 @@
 			(at 10.16 0 90)
 			(size 1.8288 1.8288)
 			(drill 1.3208)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+				"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+				"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+				"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+			)
 			(remove_unused_layers no)
 			(net 256 "/ExG_INT/AFE_IP14/outside")
 			(pinfunction "1")
@@ -289190,278 +289709,6 @@
 		(uuid "f9575077-2cec-4a05-bdd7-a14f7698877b")
 	)
 	(gr_rect
-		(start 107.93355 -64.048172)
-		(end 108.491581 -57.186197)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(fill solid)
-		(layer "Eco1.User")
-		(uuid "004d6fcb-32e7-49a5-8b7b-68a4d3246664")
-	)
-	(gr_rect
-		(start 107.93355 -59.930987)
-		(end 108.491581 -53.069012)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(fill solid)
-		(layer "Eco1.User")
-		(uuid "02ea872a-8e46-48ec-b767-b8fb0ccd2084")
-	)
-	(gr_line
-		(start 105.98499 -47.579433)
-		(end 107.561529 -49.155972)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(layer "Eco1.User")
-		(uuid "071ae707-301b-4443-a92f-831acf26dca3")
-	)
-	(gr_line
-		(start 122.907384 -7.093782)
-		(end 127.092616 -7.093782)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(layer "Eco1.User")
-		(uuid "07e070bf-e5ee-47d4-b520-639c2b0d1892")
-	)
-	(gr_rect
-		(start 109.421632 -59.930987)
-		(end 109.979663 -53.069012)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(fill solid)
-		(layer "Eco1.User")
-		(uuid "08467b50-5e2e-4a27-8bc2-ca8f744e41d8")
-	)
-	(gr_line
-		(start 122.907384 -15.328152)
-		(end 127.092616 -15.328152)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(layer "Eco1.User")
-		(uuid "087a4f68-0bc9-4b22-b299-c4b2dd8d690f")
-	)
-	(gr_line
-		(start 122.907384 -29.738299)
-		(end 127.092616 -29.738299)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(layer "Eco1.User")
-		(uuid "08ca6378-771c-41f4-9536-3e035d052ff9")
-	)
-	(gr_line
-		(start 111.928223 -18.072942)
-		(end 110.351684 -19.649481)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(layer "Eco1.User")
-		(uuid "08cedd5f-7eda-4231-9fbd-b140440b921e")
-	)
-	(gr_rect
-		(start 95.00583 -61.98958)
-		(end 107.561529 -59.24479)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(fill none)
-		(layer "Eco1.User")
-		(uuid "0fa4b476-bb24-4b39-b38a-938b7d3b768b")
-	)
-	(gr_rect
-		(start 109.421632 -47.579433)
-		(end 109.979663 -40.717458)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(fill solid)
-		(layer "Eco1.User")
-		(uuid "10dfec1b-2ca4-43e3-9adc-c8c999a5ed54")
-	)
-	(gr_rect
-		(start 109.421632 -22.876324)
-		(end 109.979663 -16.014349)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(fill solid)
-		(layer "Eco1.User")
-		(uuid "1174bddf-ef20-48ec-8a24-f9cee7fd7585")
-	)
-	(gr_line
-		(start 99.327159 -38.658866)
-		(end 96.582369 -41.403656)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(layer "Eco1.User")
-		(uuid "1323b13c-7fb3-4d7a-9cbe-d5e4b0e497c4")
-	)
-	(gr_rect
-		(start 110.351684 -36.600273)
-		(end 122.907383 -35.227878)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(fill solid)
-		(layer "Eco1.User")
-		(uuid "145ee6f6-4754-4dc7-980a-169ee8f35c1b")
-	)
-	(gr_rect
-		(start 107.93355 -26.993509)
-		(end 108.491581 -20.131534)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(fill solid)
-		(layer "Eco1.User")
-		(uuid "149d7e2b-4bd1-4a04-b545-28fe69f9c7f0")
-	)
-	(gr_line
-		(start 114.673013 -59.24479)
-		(end 111.928223 -61.98958)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(layer "Eco1.User")
-		(uuid "16bc0648-1c14-4901-bd8f-073a49afd994")
-	)
-	(gr_rect
-		(start 111.049223 -16.014349)
-		(end 122.907383 -14.641954)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(fill solid)
-		(layer "Eco1.User")
-		(uuid "17d3d767-4d95-478d-a156-f86d4e6b3506")
-	)
-	(gr_rect
-		(start 111.049223 -65.420567)
-		(end 122.907383 -64.048172)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(fill solid)
-		(layer "Eco1.User")
-		(uuid "1afcd0ec-c4a6-41fd-a841-bff5c09d1361")
-	)
-	(gr_line
-		(start 122.907384 -11.210967)
-		(end 127.092616 -11.210967)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(layer "Eco1.User")
-		(uuid "1b82b7e8-cdb6-4b4c-9b1e-12b462230ede")
-	)
-	(gr_rect
-		(start 95.00583 -73.311838)
-		(end 122.907384 -72.625641)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(fill none)
-		(layer "Eco1.User")
-		(uuid "1da1fa07-fa91-4c09-a2fc-41201463b74a")
-	)
-	(gr_line
-		(start 96.582369 -18.072942)
-		(end 95.00583 -19.649481)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(layer "Eco1.User")
-		(uuid "1ff91a23-7748-48d2-922f-046657d52651")
-	)
-	(gr_rect
-		(start 95.00583 -69.194653)
-		(end 122.907384 -68.508456)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(fill none)
-		(layer "Eco1.User")
-		(uuid "23d9c56d-1f4a-4793-8606-830cab9d8eeb")
-	)
-	(gr_line
-		(start 110.351684 -26.993509)
-		(end 115.841264 -32.483089)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(layer "Eco1.User")
-		(uuid "2404fe0e-2a7d-496c-ab61-c95f099d8155")
-	)
-	(gr_line
-		(start 120.162593 -18.072942)
-		(end 117.417803 -20.817732)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(layer "Eco1.User")
-		(uuid "26ca902c-bd65-4f7c-ac88-892e3027f582")
-	)
-	(gr_line
-		(start 122.907384 -72.96874)
-		(end 127.092616 -72.96874)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(layer "Eco1.User")
-		(uuid "2871dfac-a3ce-4d58-b87a-881ec9908c53")
-	)
-	(gr_line
-		(start 122.907384 -19.445337)
-		(end 127.092616 -19.445337)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(layer "Eco1.User")
-		(uuid "2e9a75b8-8ff5-4022-aaae-9593c7a57455")
-	)
-	(gr_line
-		(start 104.816739 -38.658866)
-		(end 102.071949 -41.403656)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(layer "Eco1.User")
-		(uuid "318da7e5-8e42-420a-8f22-cc2c84a07c51")
-	)
-	(gr_rect
 		(start 109.421632 -64.048172)
 		(end 109.979663 -57.186197)
 		(stroke
@@ -289470,112 +289717,69 @@
 		)
 		(fill solid)
 		(layer "Eco1.User")
-		(uuid "32138b45-ce89-45ce-9ddf-22cd26f68f75")
+		(uuid "0236fed6-4264-41a0-af23-8c3862bf2f50")
 	)
 	(gr_rect
-		(start 95.00583 -57.186197)
-		(end 107.561529 -55.813802)
+		(start 109.421632 -35.227878)
+		(end 109.979663 -24.248719)
 		(stroke
 			(width 0.01)
 			(type default)
 		)
 		(fill solid)
 		(layer "Eco1.User")
-		(uuid "3228b3d6-d00a-455e-b1b7-b9968065595c")
+		(uuid "0b9c06df-58e9-4061-b0cc-9d66ec12146e")
 	)
 	(gr_line
-		(start 122.907384 -44.148446)
-		(end 127.092616 -44.148446)
+		(start 99.327159 -59.24479)
+		(end 96.582369 -61.98958)
 		(stroke
 			(width 0.01)
 			(type default)
 		)
 		(layer "Eco1.User")
-		(uuid "32788d49-ab64-43cf-a30c-a4398f08e0b8")
+		(uuid "0bd655fe-c095-4a70-ab0b-37e2ee1a2356")
+	)
+	(gr_line
+		(start 122.907384 -56.5)
+		(end 127.092616 -56.5)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "Eco1.User")
+		(uuid "0be85480-b5bc-4597-97f7-07afe06d5aaf")
+	)
+	(gr_line
+		(start 96.582369 -38.658866)
+		(end 95.00583 -40.235405)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "Eco1.User")
+		(uuid "0d493058-dc5a-4b6b-8334-442ad0e44020")
 	)
 	(gr_rect
-		(start 109.421632 -39.345063)
-		(end 109.979663 -32.483088)
+		(start 109.421632 -65.420567)
+		(end 110.677201 -64.048172)
 		(stroke
 			(width 0.01)
 			(type default)
 		)
 		(fill solid)
 		(layer "Eco1.User")
-		(uuid "36c623e0-8bf5-42ba-a982-76629b0b6813")
+		(uuid "10f169a0-df20-401b-afd7-cd473c1d75d3")
 	)
 	(gr_line
-		(start 117.417803 -18.072942)
-		(end 114.673013 -20.817732)
+		(start 102.071949 -38.658866)
+		(end 99.327159 -41.403656)
 		(stroke
 			(width 0.01)
 			(type default)
 		)
 		(layer "Eco1.User")
-		(uuid "37380fbd-bd10-46d8-b96e-fa79c12aaa54")
-	)
-	(gr_rect
-		(start 95.00583 -77.429023)
-		(end 122.907384 -76.742826)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(fill none)
-		(layer "Eco1.User")
-		(uuid "38f33bec-ec8d-49dd-8546-f5228109fe46")
-	)
-	(gr_line
-		(start 104.816739 -18.072942)
-		(end 102.071949 -20.817732)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(layer "Eco1.User")
-		(uuid "396ec558-d786-4bb8-8a28-f253d26db815")
-	)
-	(gr_rect
-		(start 107.93355 -22.876324)
-		(end 108.491581 -16.014349)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(fill solid)
-		(layer "Eco1.User")
-		(uuid "3dba896c-5845-4769-bb25-cda59a414768")
-	)
-	(gr_line
-		(start 95.00583 -84.634097)
-		(end 95.00583 -84.634097)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(layer "Eco1.User")
-		(uuid "3dd1b0cb-69b8-40ba-a9b2-ff035c8265b4")
-	)
-	(gr_rect
-		(start 107.93355 -47.579433)
-		(end 108.491581 -40.717458)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(fill solid)
-		(layer "Eco1.User")
-		(uuid "3e91a48b-6bc2-4615-8b5c-933540457729")
-	)
-	(gr_line
-		(start 104.816739 -59.24479)
-		(end 102.071949 -61.98958)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(layer "Eco1.User")
-		(uuid "3eb10939-bd99-432a-89b8-f9327119530b")
+		(uuid "132dca8d-20a4-415f-98cd-3f7d802a44cd")
 	)
 	(gr_rect
 		(start 110.351684 -53.069013)
@@ -289586,29 +289790,238 @@
 		)
 		(fill none)
 		(layer "Eco1.User")
-		(uuid "3ec6ceb8-86b5-4fdc-aee3-f4d69427af8c")
+		(uuid "154285de-7455-4cf9-8c0e-83ee927f9ce4")
 	)
-	(gr_rect
-		(start 127.092616 -80.516912)
-		(end 250.00583 -0.231807)
+	(gr_line
+		(start 114.673013 -18.072942)
+		(end 111.928223 -20.817732)
 		(stroke
 			(width 0.01)
 			(type default)
 		)
-		(fill none)
 		(layer "Eco1.User")
-		(uuid "40020843-79b3-40a7-9a6a-4e49927ae21f")
+		(uuid "156e4c49-3877-4b26-b3da-f1067949d32c")
+	)
+	(gr_line
+		(start 122.907383 -59.24479)
+		(end 120.162593 -61.98958)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "Eco1.User")
+		(uuid "1a88497a-3418-474f-9c81-0334be0147c9")
+	)
+	(gr_line
+		(start 115.841264 -47.579433)
+		(end 121.330844 -53.069013)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "Eco1.User")
+		(uuid "1cad8769-2915-48fa-8986-4fa20a674ea5")
 	)
 	(gr_rect
-		(start 109.421632 -55.813802)
-		(end 109.979663 -44.834643)
+		(start 95.00583 -57.186197)
+		(end 107.561529 -55.813802)
 		(stroke
 			(width 0.01)
 			(type default)
 		)
 		(fill solid)
 		(layer "Eco1.User")
-		(uuid "425e3e7b-3b05-4fb1-a6e3-cd6887c833a2")
+		(uuid "1cd95cd7-d6c1-427c-bef5-c09c1d9769bd")
+	)
+	(gr_rect
+		(start 95.00583 -73.311838)
+		(end 122.907384 -72.625641)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(fill none)
+		(layer "Eco1.User")
+		(uuid "1eab73a9-2664-414d-ac5f-9324d4612264")
+	)
+	(gr_line
+		(start 122.907384 -68.851555)
+		(end 127.092616 -68.851555)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "Eco1.User")
+		(uuid "203030f1-daaa-4b23-af93-57aae887335c")
+	)
+	(gr_line
+		(start 121.330844 -26.993509)
+		(end 122.907383 -28.570048)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "Eco1.User")
+		(uuid "23b2f1dc-f331-44e9-a501-84680d143136")
+	)
+	(gr_line
+		(start 117.417803 -38.658866)
+		(end 114.673013 -41.403656)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "Eco1.User")
+		(uuid "25aa5d27-7a8b-4be9-9076-cf7b2e70eec7")
+	)
+	(gr_rect
+		(start 95.00583 -65.420567)
+		(end 106.86399 -64.048172)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(fill solid)
+		(layer "Eco1.User")
+		(uuid "276b1924-bc20-4e83-8f39-8bb8b2928131")
+	)
+	(gr_rect
+		(start 95.00583 -16.014349)
+		(end 106.86399 -14.641954)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(fill solid)
+		(layer "Eco1.User")
+		(uuid "2a9534db-2b69-403d-874c-58cd551515df")
+	)
+	(gr_line
+		(start 96.582369 -18.072942)
+		(end 95.00583 -19.649481)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "Eco1.User")
+		(uuid "2ec6e334-f959-4b5a-bb03-fc00859026b6")
+	)
+	(gr_line
+		(start 100.49541 -47.579433)
+		(end 105.98499 -53.069013)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "Eco1.User")
+		(uuid "30ef8464-7b68-4a60-a025-0c5e542e377f")
+	)
+	(gr_rect
+		(start 110.351684 -20.817732)
+		(end 122.907383 -18.072942)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(fill none)
+		(layer "Eco1.User")
+		(uuid "316fd6dc-eb4b-42d7-b51a-b1f7a27badfd")
+	)
+	(gr_rect
+		(start 110.351684 -32.483089)
+		(end 122.907383 -26.993509)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(fill none)
+		(layer "Eco1.User")
+		(uuid "367262de-c13c-4b51-8fb5-957351251eba")
+	)
+	(gr_line
+		(start 104.816739 -59.24479)
+		(end 102.071949 -61.98958)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "Eco1.User")
+		(uuid "377fabba-f8a4-4b54-8f79-f1350d489c38")
+	)
+	(gr_rect
+		(start 107.93355 -35.227878)
+		(end 108.491581 -24.248719)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(fill solid)
+		(layer "Eco1.User")
+		(uuid "38228260-90c6-4bc5-8601-117ddf739f3f")
+	)
+	(gr_line
+		(start 105.98499 -47.579433)
+		(end 107.561529 -49.155972)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "Eco1.User")
+		(uuid "38ed7381-40d6-429f-953f-e3d03bd064c9")
+	)
+	(gr_rect
+		(start 95.00583 -69.194653)
+		(end 122.907384 -68.508456)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(fill none)
+		(layer "Eco1.User")
+		(uuid "3989d939-0f5d-4fe1-bc42-57f93b1f6ed3")
+	)
+	(gr_rect
+		(start 95.00583 -36.600273)
+		(end 107.561529 -35.227878)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(fill solid)
+		(layer "Eco1.User")
+		(uuid "3a0e57e5-ab7e-4114-9821-5958c01224e4")
+	)
+	(gr_line
+		(start 117.417803 -59.24479)
+		(end 114.673013 -61.98958)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "Eco1.User")
+		(uuid "3c74545a-0599-40c9-8145-31549165b043")
+	)
+	(gr_rect
+		(start 107.93355 -22.876324)
+		(end 108.491581 -16.014349)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(fill solid)
+		(layer "Eco1.User")
+		(uuid "498711e8-57a0-4356-8de3-fd6ba07bdc31")
+	)
+	(gr_rect
+		(start 111.049223 -65.420567)
+		(end 122.907383 -64.048172)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(fill solid)
+		(layer "Eco1.User")
+		(uuid "4a8734c4-e2dc-4752-ad43-ab1b68465a3f")
 	)
 	(gr_line
 		(start 90 50)
@@ -289620,347 +290033,58 @@
 		(layer "Eco1.User")
 		(uuid "4ab84b57-b1c5-4f6a-b880-576163b8d2d6")
 	)
+	(gr_line
+		(start 121.330844 -47.579433)
+		(end 122.907383 -49.155972)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "Eco1.User")
+		(uuid "4b12bc4c-2052-4507-9b11-46fd332212b8")
+	)
 	(gr_rect
-		(start 95.00583 -7.43688)
-		(end 122.907384 -6.750683)
+		(start 111.049223 -16.014349)
+		(end 122.907383 -14.641954)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(fill solid)
+		(layer "Eco1.User")
+		(uuid "4c499d38-cd19-42d4-9f11-c6ca85f2abce")
+	)
+	(gr_rect
+		(start 95.00583 -61.98958)
+		(end 107.561529 -59.24479)
 		(stroke
 			(width 0.01)
 			(type default)
 		)
 		(fill none)
 		(layer "Eco1.User")
-		(uuid "4bdbd50d-1fee-4ae2-b457-2e11d2793d58")
-	)
-	(gr_line
-		(start 122.907384 -35.914076)
-		(end 127.092616 -35.914076)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(layer "Eco1.User")
-		(uuid "51a56282-3f9b-4575-92e5-190d88f3ec46")
-	)
-	(gr_line
-		(start 99.327159 -59.24479)
-		(end 96.582369 -61.98958)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(layer "Eco1.User")
-		(uuid "57cae4e9-0f00-4e62-9101-c3fbacab6ad7")
-	)
-	(gr_line
-		(start 122.907384 -60.617185)
-		(end 127.092616 -60.617185)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(layer "Eco1.User")
-		(uuid "5a879883-b7e1-485e-93f5-fc87da450d2a")
+		(uuid "4d5818af-18cd-472a-bd76-1c735b403f83")
 	)
 	(gr_rect
-		(start 95.00583 -11.554065)
-		(end 122.907384 -10.867868)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(fill none)
-		(layer "Eco1.User")
-		(uuid "5baeae5e-e988-41dd-87d9-2bfecb7e2c8a")
-	)
-	(gr_rect
-		(start 95.00583 -3.319695)
-		(end 122.907384 -2.633498)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(fill none)
-		(layer "Eco1.User")
-		(uuid "5c48a915-69f2-4e5a-95e9-33dd368eb430")
-	)
-	(gr_line
-		(start 107.561529 -38.658866)
-		(end 104.816739 -41.403656)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(layer "Eco1.User")
-		(uuid "69bbadcd-b2a4-4568-8160-55377ea27d80")
-	)
-	(gr_line
-		(start 111.928223 -38.658866)
-		(end 110.351684 -40.235405)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(layer "Eco1.User")
-		(uuid "6af57b3b-3aa7-441c-b51e-3e55d045a6d8")
-	)
-	(gr_rect
-		(start 109.421632 -35.227878)
-		(end 109.979663 -24.248719)
+		(start 109.421632 -39.345063)
+		(end 109.979663 -32.483088)
 		(stroke
 			(width 0.01)
 			(type default)
 		)
 		(fill solid)
 		(layer "Eco1.User")
-		(uuid "6c0659ca-0912-474e-b1f8-5383702ca619")
+		(uuid "53740edf-1f0b-4cfd-b723-c352ce4533b5")
 	)
 	(gr_line
-		(start 100.49541 -26.993509)
-		(end 105.98499 -32.483089)
+		(start 122.907384 -72.96874)
+		(end 127.092616 -72.96874)
 		(stroke
 			(width 0.01)
 			(type default)
 		)
 		(layer "Eco1.User")
-		(uuid "6f6eacd0-87d1-4a10-a58d-00cdec684104")
-	)
-	(gr_line
-		(start 120.162593 -59.24479)
-		(end 117.417803 -61.98958)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(layer "Eco1.User")
-		(uuid "7263c63c-1461-4092-b1a6-77f28f7bcea6")
-	)
-	(gr_line
-		(start 95.00583 -26.993509)
-		(end 100.49541 -32.483089)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(layer "Eco1.User")
-		(uuid "75e33b3e-5027-4404-812b-6579b5a1d02e")
-	)
-	(gr_line
-		(start 114.673013 -18.072942)
-		(end 111.928223 -20.817732)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(layer "Eco1.User")
-		(uuid "77c7d795-bb6e-4b6a-9b1d-5c6402371373")
-	)
-	(gr_line
-		(start 107.561529 -59.24479)
-		(end 104.816739 -61.98958)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(layer "Eco1.User")
-		(uuid "78d1a8fa-21eb-47d8-8337-c13f35619cca")
-	)
-	(gr_line
-		(start 100.49541 -47.579433)
-		(end 105.98499 -53.069013)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(layer "Eco1.User")
-		(uuid "7afba00c-fc02-4f4a-b791-98f1d0f13dd6")
-	)
-	(gr_rect
-		(start 95.00583 -65.420567)
-		(end 106.86399 -64.048172)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(fill solid)
-		(layer "Eco1.User")
-		(uuid "7f0cda69-39f9-48bd-a59f-3e39aaf756c4")
-	)
-	(gr_rect
-		(start 95.00583 -36.600273)
-		(end 107.561529 -35.227878)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(fill solid)
-		(layer "Eco1.User")
-		(uuid "840035e8-b854-4e76-856b-196c0dff4927")
-	)
-	(gr_line
-		(start 122.907384 -56.5)
-		(end 127.092616 -56.5)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(layer "Eco1.User")
-		(uuid "85a58c1d-a165-448c-b583-b0f74d6eaefd")
-	)
-	(gr_line
-		(start 115.841264 -26.993509)
-		(end 121.330844 -32.483089)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(layer "Eco1.User")
-		(uuid "89f9e54b-c683-485e-a6f2-63d003158c78")
-	)
-	(gr_line
-		(start 121.330844 -26.993509)
-		(end 122.907383 -28.570048)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(layer "Eco1.User")
-		(uuid "8aa43521-e451-4f87-9c9a-59f19e6e623b")
-	)
-	(gr_line
-		(start 117.417803 -38.658866)
-		(end 114.673013 -41.403656)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(layer "Eco1.User")
-		(uuid "8b505c36-4124-4588-88b1-61a57e0575a5")
-	)
-	(gr_rect
-		(start 107.93355 -39.345063)
-		(end 108.491581 -32.483088)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(fill solid)
-		(layer "Eco1.User")
-		(uuid "9134033d-fcd6-47a3-be8f-dfb687b4a47c")
-	)
-	(gr_line
-		(start 105.98499 -26.993509)
-		(end 107.561529 -28.570048)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(layer "Eco1.User")
-		(uuid "931c9c03-fd1e-4e45-a5cd-16d9fce91645")
-	)
-	(gr_line
-		(start 122.907384 -50.324223)
-		(end 127.092616 -50.324223)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(layer "Eco1.User")
-		(uuid "933527be-8d23-4652-8d29-4d342de851eb")
-	)
-	(gr_rect
-		(start 107.93355 -43.462248)
-		(end 108.491581 -36.600273)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(fill solid)
-		(layer "Eco1.User")
-		(uuid "97192e48-03b1-4bc0-bc0a-7fc349742b98")
-	)
-	(gr_rect
-		(start 110.351684 -44.834643)
-		(end 122.907383 -43.462248)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(fill solid)
-		(layer "Eco1.User")
-		(uuid "9798334c-8348-4501-ba91-0e58273a53cb")
-	)
-	(gr_line
-		(start 122.907384 -68.851555)
-		(end 127.092616 -68.851555)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(layer "Eco1.User")
-		(uuid "97b0f537-6c63-4fb8-b1c2-84cb355899de")
-	)
-	(gr_rect
-		(start 110.351684 -24.248719)
-		(end 122.907383 -22.876324)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(fill solid)
-		(layer "Eco1.User")
-		(uuid "98e167d4-1a0b-4ac7-a6a4-72e6a202d16c")
-	)
-	(gr_line
-		(start 102.071949 -59.24479)
-		(end 99.327159 -61.98958)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(layer "Eco1.User")
-		(uuid "99de6912-af62-4b08-86c2-be4a52a6e881")
-	)
-	(gr_line
-		(start 122.907383 -59.24479)
-		(end 120.162593 -61.98958)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(layer "Eco1.User")
-		(uuid "9baa8d29-08a7-4979-a08b-2f0cda866781")
-	)
-	(gr_rect
-		(start 107.236011 -65.420567)
-		(end 108.49158 -64.048172)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(fill solid)
-		(layer "Eco1.User")
-		(uuid "9c403869-e387-4593-b919-351c03375df8")
-	)
-	(gr_line
-		(start 115.841264 -47.579433)
-		(end 121.330844 -53.069013)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(layer "Eco1.User")
-		(uuid "a099cc72-1c4b-4ce6-9e09-c9d6a54a2bf4")
-	)
-	(gr_rect
-		(start 109.421632 -43.462248)
-		(end 109.979663 -36.600273)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(fill solid)
-		(layer "Eco1.User")
-		(uuid "a304a763-e2d5-4aad-a860-85dc659890f8")
+		(uuid "566121da-e9d0-4b51-aec0-d9562b21fe3a")
 	)
 	(gr_rect
 		(start 110.351684 -41.403656)
@@ -289971,300 +290095,48 @@
 		)
 		(fill none)
 		(layer "Eco1.User")
-		(uuid "a426938d-77bd-404b-9165-236651ff1ec7")
-	)
-	(gr_rect
-		(start 95.00583 -53.069013)
-		(end 107.561529 -47.579433)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(fill none)
-		(layer "Eco1.User")
-		(uuid "a52421d3-f0f4-40f1-8be0-479a00203f5f")
+		(uuid "5712e67e-4930-4b87-9275-bf121a4c7173")
 	)
 	(gr_line
-		(start 122.907384 -77.085925)
-		(end 127.092616 -77.085925)
+		(start 122.907384 -60.617185)
+		(end 127.092616 -60.617185)
 		(stroke
 			(width 0.01)
 			(type default)
 		)
 		(layer "Eco1.User")
-		(uuid "a6b756f2-0a4e-4739-a59e-475563b0b4c9")
+		(uuid "5c51faff-c380-4f9c-b96f-fa3155fb084d")
+	)
+	(gr_line
+		(start 104.816739 -18.072942)
+		(end 102.071949 -20.817732)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "Eco1.User")
+		(uuid "6041c816-3f30-4945-8f47-71fda67c2ce6")
 	)
 	(gr_rect
-		(start 110.351684 -57.186197)
-		(end 122.907383 -55.813802)
+		(start 107.236011 -65.420567)
+		(end 108.49158 -64.048172)
 		(stroke
 			(width 0.01)
 			(type default)
 		)
 		(fill solid)
 		(layer "Eco1.User")
-		(uuid "a7ff8731-a394-45c5-a59f-214679d7ba3e")
+		(uuid "62228a91-ba52-436f-a6dd-c7f4168e950e")
 	)
 	(gr_line
-		(start 95.00583 -47.579433)
-		(end 100.49541 -53.069013)
+		(start 120.162593 -59.24479)
+		(end 117.417803 -61.98958)
 		(stroke
 			(width 0.01)
 			(type default)
 		)
 		(layer "Eco1.User")
-		(uuid "a9ac82b4-3671-4f65-9a70-45235d9367ba")
-	)
-	(gr_line
-		(start 111.928223 -59.24479)
-		(end 110.351684 -60.821329)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(layer "Eco1.User")
-		(uuid "aaa0663b-03b9-43f6-871d-1cff1e56b3ee")
-	)
-	(gr_line
-		(start 120.162593 -38.658866)
-		(end 117.417803 -41.403656)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(layer "Eco1.User")
-		(uuid "ad53e041-4792-4d7e-b962-677d0a92bf6d")
-	)
-	(gr_line
-		(start 122.907384 -64.73437)
-		(end 127.092616 -64.73437)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(layer "Eco1.User")
-		(uuid "b2d0c45b-543c-46f9-9916-5417c9026f91")
-	)
-	(gr_rect
-		(start 110.351684 -20.817732)
-		(end 122.907383 -18.072942)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(fill none)
-		(layer "Eco1.User")
-		(uuid "b4378401-7fde-4008-afcd-62167b918233")
-	)
-	(gr_rect
-		(start 95.00583 -41.403656)
-		(end 107.561529 -38.658866)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(fill none)
-		(layer "Eco1.User")
-		(uuid "b69e4575-40af-442d-a4de-1c009c458f93")
-	)
-	(gr_rect
-		(start 95.00583 -16.014349)
-		(end 106.86399 -14.641954)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(fill solid)
-		(layer "Eco1.User")
-		(uuid "ba45f933-ad12-4ecf-a103-5ec0f427ad19")
-	)
-	(gr_line
-		(start 96.582369 -59.24479)
-		(end 95.00583 -60.821329)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(layer "Eco1.User")
-		(uuid "bb7d81c6-4338-4896-9a5f-9125354d1ef3")
-	)
-	(gr_rect
-		(start 107.236011 -16.014349)
-		(end 108.49158 -14.641954)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(fill solid)
-		(layer "Eco1.User")
-		(uuid "c0662c58-3ff0-48a7-96ca-9ffcf95a532c")
-	)
-	(gr_rect
-		(start 107.93355 -35.227878)
-		(end 108.491581 -24.248719)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(fill solid)
-		(layer "Eco1.User")
-		(uuid "c0f0eccb-ec3f-4d04-aa5c-8ed0f6ce189f")
-	)
-	(gr_line
-		(start 96.582369 -38.658866)
-		(end 95.00583 -40.235405)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(layer "Eco1.User")
-		(uuid "c32ff10f-89e8-4626-8e56-bbd8e1d8e906")
-	)
-	(gr_line
-		(start 122.907383 -18.072942)
-		(end 120.162593 -20.817732)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(layer "Eco1.User")
-		(uuid "c5b04394-1d02-43d1-9e28-35cd4f6c3203")
-	)
-	(gr_line
-		(start 110.351684 -47.579433)
-		(end 115.841264 -53.069013)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(layer "Eco1.User")
-		(uuid "c60bc49f-e18e-4dcc-a0bc-69e4fdac23f3")
-	)
-	(gr_rect
-		(start 109.421632 -16.014349)
-		(end 110.677201 -14.641954)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(fill solid)
-		(layer "Eco1.User")
-		(uuid "c83d01f0-6f66-4750-a239-e8531e2f9fec")
-	)
-	(gr_line
-		(start 102.071949 -18.072942)
-		(end 99.327159 -20.817732)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(layer "Eco1.User")
-		(uuid "cc62f379-c275-4b37-9d83-5878c6bd0234")
-	)
-	(gr_rect
-		(start 109.421632 -65.420567)
-		(end 110.677201 -64.048172)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(fill solid)
-		(layer "Eco1.User")
-		(uuid "cd3bb3cd-41f9-4eb4-8724-c4217349b974")
-	)
-	(gr_rect
-		(start 110.351684 -32.483089)
-		(end 122.907383 -26.993509)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(fill none)
-		(layer "Eco1.User")
-		(uuid "d246774a-c6b5-464d-865a-cdca69116f2d")
-	)
-	(gr_line
-		(start 122.907383 -38.658866)
-		(end 120.162593 -41.403656)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(layer "Eco1.User")
-		(uuid "d6ce8cdb-8d4f-4943-b77d-d7b3780fce43")
-	)
-	(gr_rect
-		(start 95.00583 -44.834643)
-		(end 107.561529 -43.462248)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(fill solid)
-		(layer "Eco1.User")
-		(uuid "dd7a379a-d309-47fc-ad1e-0fc9856974a4")
-	)
-	(gr_rect
-		(start 95.00583 -20.817732)
-		(end 107.561529 -18.072942)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(fill none)
-		(layer "Eco1.User")
-		(uuid "dfcb77eb-f71e-476c-9157-8098a0f78cb9")
-	)
-	(gr_line
-		(start 122.907384 -2.976597)
-		(end 127.092616 -2.976597)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(layer "Eco1.User")
-		(uuid "dff356d0-5af6-42c5-a54c-22bac71e34c4")
-	)
-	(gr_line
-		(start 250.00583 -0.231807)
-		(end 250.00583 -0.231807)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(layer "Eco1.User")
-		(uuid "e0cf91ee-36ad-44d4-8a21-a72e6365661a")
-	)
-	(gr_line
-		(start 102.071949 -38.658866)
-		(end 99.327159 -41.403656)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(layer "Eco1.User")
-		(uuid "e14fd6c3-cc15-4eed-9bf7-d2c4e95695d0")
-	)
-	(gr_line
-		(start 117.417803 -59.24479)
-		(end 114.673013 -61.98958)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(layer "Eco1.User")
-		(uuid "e4abe8e0-8b67-4eff-ba1e-39734c4641cc")
-	)
-	(gr_rect
-		(start 109.421632 -26.993509)
-		(end 109.979663 -20.131534)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(fill solid)
-		(layer "Eco1.User")
-		(uuid "e94c75cc-c500-4b69-b136-61dbc52b85ea")
+		(uuid "64528873-fe24-447d-a1b0-9e00dec2d4ff")
 	)
 	(gr_line
 		(start 99.327159 -18.072942)
@@ -290274,18 +290146,39 @@
 			(type default)
 		)
 		(layer "Eco1.User")
-		(uuid "eb8810c8-d5f4-4256-9d42-300cc42471d3")
+		(uuid "64764f54-a586-4bba-8035-cb8119aeb416")
 	)
 	(gr_rect
-		(start 107.93355 -55.813802)
-		(end 108.491581 -44.834643)
+		(start 109.421632 -55.813802)
+		(end 109.979663 -44.834643)
 		(stroke
 			(width 0.01)
 			(type default)
 		)
 		(fill solid)
 		(layer "Eco1.User")
-		(uuid "edacc332-6aa7-4117-a4dd-a071ad6dba2f")
+		(uuid "67ee1761-c8db-4e53-97b3-6119f7f6806a")
+	)
+	(gr_rect
+		(start 95.00583 -11.554065)
+		(end 122.907384 -10.867868)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(fill none)
+		(layer "Eco1.User")
+		(uuid "69179643-2182-4e7b-a17b-1dd0fb925c9b")
+	)
+	(gr_line
+		(start 122.907384 -15.328152)
+		(end 127.092616 -15.328152)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "Eco1.User")
+		(uuid "71b6f900-6e8c-462f-a0e5-a4a7dd7f5bd3")
 	)
 	(gr_rect
 		(start 95.00583 -32.483089)
@@ -290296,18 +290189,268 @@
 		)
 		(fill none)
 		(layer "Eco1.User")
-		(uuid "f0bb7fc3-ba8c-4565-bd1e-b51f67f258d1")
+		(uuid "72114c6b-1145-4ce2-bff1-8c902f6d65c3")
 	)
 	(gr_rect
-		(start 95.00583 -24.248719)
-		(end 107.561529 -22.876324)
+		(start 95.00583 -41.403656)
+		(end 107.561529 -38.658866)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(fill none)
+		(layer "Eco1.User")
+		(uuid "73553ca9-9b27-4c00-8440-7222b585d212")
+	)
+	(gr_rect
+		(start 95.00583 -44.834643)
+		(end 107.561529 -43.462248)
 		(stroke
 			(width 0.01)
 			(type default)
 		)
 		(fill solid)
 		(layer "Eco1.User")
-		(uuid "f0c319f2-6760-481a-936a-21b6fb29ca67")
+		(uuid "756f401b-c96a-4f09-b5d8-e19d8e67ea9b")
+	)
+	(gr_rect
+		(start 110.351684 -44.834643)
+		(end 122.907383 -43.462248)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(fill solid)
+		(layer "Eco1.User")
+		(uuid "768750b6-9a03-4e57-9c04-c30c7d6e8ece")
+	)
+	(gr_rect
+		(start 110.351684 -24.248719)
+		(end 122.907383 -22.876324)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(fill solid)
+		(layer "Eco1.User")
+		(uuid "76956d8e-470e-499e-883c-952bbbef5491")
+	)
+	(gr_line
+		(start 95.00583 -26.993509)
+		(end 100.49541 -32.483089)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "Eco1.User")
+		(uuid "78e647e9-71f3-48ae-847a-6c7729d895a0")
+	)
+	(gr_line
+		(start 114.673013 -59.24479)
+		(end 111.928223 -61.98958)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "Eco1.User")
+		(uuid "79b6cb8c-7626-4c2d-8c22-c32162b885e2")
+	)
+	(gr_line
+		(start 95.00583 -84.634097)
+		(end 95.00583 -84.634097)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "Eco1.User")
+		(uuid "7ab740ec-d5c9-45f9-9f1b-041f3e1e173b")
+	)
+	(gr_line
+		(start 122.907384 -64.73437)
+		(end 127.092616 -64.73437)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "Eco1.User")
+		(uuid "7b0f3abc-c731-45cf-b667-7bf5bd220204")
+	)
+	(gr_rect
+		(start 109.421632 -47.579433)
+		(end 109.979663 -40.717458)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(fill solid)
+		(layer "Eco1.User")
+		(uuid "7c5eea31-0af6-4520-90e2-dc92b0ad1972")
+	)
+	(gr_line
+		(start 107.561529 -18.072942)
+		(end 104.816739 -20.817732)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "Eco1.User")
+		(uuid "7ef0d62d-2efa-490b-b755-ff2f3cdb7cc9")
+	)
+	(gr_line
+		(start 102.071949 -18.072942)
+		(end 99.327159 -20.817732)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "Eco1.User")
+		(uuid "7f0d2265-9525-48dd-a508-728a8f834f08")
+	)
+	(gr_line
+		(start 117.417803 -18.072942)
+		(end 114.673013 -20.817732)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "Eco1.User")
+		(uuid "7f944d7c-761c-4313-8e87-11513267fdd3")
+	)
+	(gr_line
+		(start 120.162593 -38.658866)
+		(end 117.417803 -41.403656)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "Eco1.User")
+		(uuid "7ff1611e-95f6-4bfe-8a11-3f78c2cf5216")
+	)
+	(gr_rect
+		(start 109.421632 -26.993509)
+		(end 109.979663 -20.131534)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(fill solid)
+		(layer "Eco1.User")
+		(uuid "82eed51f-5313-476f-a6f8-928d36e0e764")
+	)
+	(gr_line
+		(start 100.49541 -26.993509)
+		(end 105.98499 -32.483089)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "Eco1.User")
+		(uuid "88d0a86a-19e3-4b1d-aeca-365f357f9c40")
+	)
+	(gr_line
+		(start 95.00583 -47.579433)
+		(end 100.49541 -53.069013)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "Eco1.User")
+		(uuid "8955fb17-a1d8-4a3a-9824-ffa24bbaaf75")
+	)
+	(gr_line
+		(start 122.907384 -29.738299)
+		(end 127.092616 -29.738299)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "Eco1.User")
+		(uuid "8ecbaa23-cb29-4a79-831d-bf64ed896200")
+	)
+	(gr_rect
+		(start 107.93355 -43.462248)
+		(end 108.491581 -36.600273)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(fill solid)
+		(layer "Eco1.User")
+		(uuid "912d88ef-ef3f-4453-8e53-9689c16cd625")
+	)
+	(gr_rect
+		(start 110.351684 -57.186197)
+		(end 122.907383 -55.813802)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(fill solid)
+		(layer "Eco1.User")
+		(uuid "91a1a9d4-94b9-4e39-97c6-605e4ac4b0ec")
+	)
+	(gr_line
+		(start 99.327159 -38.658866)
+		(end 96.582369 -41.403656)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "Eco1.User")
+		(uuid "9347d1eb-5e78-4074-bf52-ab5d5ede1458")
+	)
+	(gr_line
+		(start 110.351684 -47.579433)
+		(end 115.841264 -53.069013)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "Eco1.User")
+		(uuid "97cc1a89-e6ef-4128-8e94-5d4b8eff6c03")
+	)
+	(gr_rect
+		(start 95.00583 -77.429023)
+		(end 122.907384 -76.742826)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(fill none)
+		(layer "Eco1.User")
+		(uuid "9c5dda08-1bd2-454b-9708-af05c6cc135d")
+	)
+	(gr_rect
+		(start 107.236011 -16.014349)
+		(end 108.49158 -14.641954)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(fill solid)
+		(layer "Eco1.User")
+		(uuid "9d3dd67a-cbe9-486e-8213-41fba654cc6c")
+	)
+	(gr_line
+		(start 122.907384 -40.031261)
+		(end 127.092616 -40.031261)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "Eco1.User")
+		(uuid "9eda79a9-5162-426f-90e3-9b76bea88d2f")
+	)
+	(gr_rect
+		(start 109.421632 -43.462248)
+		(end 109.979663 -36.600273)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(fill solid)
+		(layer "Eco1.User")
+		(uuid "9ee3f8ab-8443-4ff5-a77f-9e89fa8a7511")
 	)
 	(gr_rect
 		(start 110.351684 -61.98958)
@@ -290318,27 +290461,369 @@
 		)
 		(fill none)
 		(layer "Eco1.User")
-		(uuid "f499450f-12fd-42b6-8990-faa53e136c60")
+		(uuid "a0010690-ecae-47dd-8e7a-44b844cafab2")
 	)
 	(gr_line
-		(start 107.561529 -18.072942)
-		(end 104.816739 -20.817732)
+		(start 122.907384 -50.324223)
+		(end 127.092616 -50.324223)
 		(stroke
 			(width 0.01)
 			(type default)
 		)
 		(layer "Eco1.User")
-		(uuid "f727e5c0-1b4b-4a96-8933-c2d31fb67891")
+		(uuid "a0487754-6da6-4a6f-8b91-f9d5e285cb4d")
 	)
 	(gr_line
-		(start 121.330844 -47.579433)
-		(end 122.907383 -49.155972)
+		(start 111.928223 -59.24479)
+		(end 110.351684 -60.821329)
 		(stroke
 			(width 0.01)
 			(type default)
 		)
 		(layer "Eco1.User")
-		(uuid "f901df27-9f4f-4e62-a962-b72e5f175df1")
+		(uuid "a197cff5-46ab-46ae-b91f-75b0cd5c0e47")
+	)
+	(gr_line
+		(start 122.907384 -19.445337)
+		(end 127.092616 -19.445337)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "Eco1.User")
+		(uuid "a3f46a69-3c81-4e74-86d9-eefa64e32ab5")
+	)
+	(gr_rect
+		(start 110.351684 -36.600273)
+		(end 122.907383 -35.227878)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(fill solid)
+		(layer "Eco1.User")
+		(uuid "a555e726-034a-418e-9408-87fc70895b16")
+	)
+	(gr_line
+		(start 122.907384 -11.210967)
+		(end 127.092616 -11.210967)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "Eco1.User")
+		(uuid "aa505aa6-c2c8-42b2-a492-240cba796d44")
+	)
+	(gr_line
+		(start 122.907384 -77.085925)
+		(end 127.092616 -77.085925)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "Eco1.User")
+		(uuid "ab048a22-61f0-46ec-a404-631e714a60a0")
+	)
+	(gr_line
+		(start 114.673013 -38.658866)
+		(end 111.928223 -41.403656)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "Eco1.User")
+		(uuid "ad22ff10-d609-4b53-9544-104ee5f6f456")
+	)
+	(gr_line
+		(start 122.907384 -7.093782)
+		(end 127.092616 -7.093782)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "Eco1.User")
+		(uuid "adb53c41-0f6a-4329-9e4f-219a6d776974")
+	)
+	(gr_line
+		(start 107.561529 -59.24479)
+		(end 104.816739 -61.98958)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "Eco1.User")
+		(uuid "addadffe-6a5a-4470-a4f0-cdfdb20d805b")
+	)
+	(gr_line
+		(start 102.071949 -59.24479)
+		(end 99.327159 -61.98958)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "Eco1.User")
+		(uuid "afae52fc-a390-48d1-bf61-0fc6535b0509")
+	)
+	(gr_line
+		(start 110.351684 -26.993509)
+		(end 115.841264 -32.483089)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "Eco1.User")
+		(uuid "afe10ce5-7ce5-4a38-8af1-d58657c0a2bf")
+	)
+	(gr_line
+		(start 105.98499 -26.993509)
+		(end 107.561529 -28.570048)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "Eco1.User")
+		(uuid "b1ce6806-c094-4d8e-a2c3-9c4d0341d4f7")
+	)
+	(gr_line
+		(start 122.907384 -2.976597)
+		(end 127.092616 -2.976597)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "Eco1.User")
+		(uuid "b29dfda5-4a67-44af-8aaa-1cfd9ca0bac3")
+	)
+	(gr_line
+		(start 111.928223 -18.072942)
+		(end 110.351684 -19.649481)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "Eco1.User")
+		(uuid "b6b8bcac-2593-47d1-a267-1c099f79975b")
+	)
+	(gr_line
+		(start 122.907383 -18.072942)
+		(end 120.162593 -20.817732)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "Eco1.User")
+		(uuid "bb6b8713-86d7-41a5-9cab-ba096995a8b8")
+	)
+	(gr_rect
+		(start 109.421632 -59.930987)
+		(end 109.979663 -53.069012)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(fill solid)
+		(layer "Eco1.User")
+		(uuid "bdeb70a8-127f-405b-b459-3d194a66368c")
+	)
+	(gr_rect
+		(start 107.93355 -39.345063)
+		(end 108.491581 -32.483088)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(fill solid)
+		(layer "Eco1.User")
+		(uuid "becea852-4915-4cce-a620-5fca04bd7161")
+	)
+	(gr_rect
+		(start 107.93355 -59.930987)
+		(end 108.491581 -53.069012)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(fill solid)
+		(layer "Eco1.User")
+		(uuid "c262d90b-9534-4dd8-9a96-2732db2b17b2")
+	)
+	(gr_rect
+		(start 107.93355 -55.813802)
+		(end 108.491581 -44.834643)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(fill solid)
+		(layer "Eco1.User")
+		(uuid "c2af95fd-16f9-423d-be5a-04af93eb0986")
+	)
+	(gr_line
+		(start 250.00583 -0.231807)
+		(end 250.00583 -0.231807)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "Eco1.User")
+		(uuid "c3352b5f-d404-4f65-b00c-33fb8363f0bf")
+	)
+	(gr_rect
+		(start 107.93355 -64.048172)
+		(end 108.491581 -57.186197)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(fill solid)
+		(layer "Eco1.User")
+		(uuid "cb618867-7f72-44d5-9414-c9d6a18a7b6d")
+	)
+	(gr_line
+		(start 107.561529 -38.658866)
+		(end 104.816739 -41.403656)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "Eco1.User")
+		(uuid "cd5af7a0-4648-4a60-9a87-1a4cd64f3575")
+	)
+	(gr_rect
+		(start 95.00583 -53.069013)
+		(end 107.561529 -47.579433)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(fill none)
+		(layer "Eco1.User")
+		(uuid "d18ca102-c68b-4b8c-81dd-004961938c40")
+	)
+	(gr_line
+		(start 111.928223 -38.658866)
+		(end 110.351684 -40.235405)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "Eco1.User")
+		(uuid "d491959a-ee60-4a30-8072-b92b3ae3fe8d")
+	)
+	(gr_line
+		(start 122.907383 -38.658866)
+		(end 120.162593 -41.403656)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "Eco1.User")
+		(uuid "d717d9da-6ccd-40bc-bcd2-340690cbbe2d")
+	)
+	(gr_line
+		(start 120.162593 -18.072942)
+		(end 117.417803 -20.817732)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "Eco1.User")
+		(uuid "d742bb58-e718-441c-bbb2-602bba3e112d")
+	)
+	(gr_rect
+		(start 107.93355 -26.993509)
+		(end 108.491581 -20.131534)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(fill solid)
+		(layer "Eco1.User")
+		(uuid "d830a74d-dd37-4bac-98dc-e7cce61ab1ab")
+	)
+	(gr_line
+		(start 122.907384 -44.148446)
+		(end 127.092616 -44.148446)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "Eco1.User")
+		(uuid "dde850af-5ba6-44bb-824d-23950584abae")
+	)
+	(gr_rect
+		(start 109.421632 -22.876324)
+		(end 109.979663 -16.014349)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(fill solid)
+		(layer "Eco1.User")
+		(uuid "e0444256-6e76-460a-8755-df4178b6839c")
+	)
+	(gr_rect
+		(start 95.00583 -20.817732)
+		(end 107.561529 -18.072942)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(fill none)
+		(layer "Eco1.User")
+		(uuid "e0df7d47-4ac4-4adf-9628-4bf2c12dc748")
+	)
+	(gr_line
+		(start 104.816739 -38.658866)
+		(end 102.071949 -41.403656)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "Eco1.User")
+		(uuid "ec53b20a-56e3-45c6-996d-5ba4fcfa826b")
+	)
+	(gr_rect
+		(start 107.93355 -47.579433)
+		(end 108.491581 -40.717458)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(fill solid)
+		(layer "Eco1.User")
+		(uuid "f40f6abb-7eed-46c2-b72b-98676daef40e")
+	)
+	(gr_rect
+		(start 95.00583 -7.43688)
+		(end 122.907384 -6.750683)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(fill none)
+		(layer "Eco1.User")
+		(uuid "f667a176-aa2e-4a67-877c-150fe1d1bacc")
+	)
+	(gr_line
+		(start 96.582369 -59.24479)
+		(end 95.00583 -60.821329)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "Eco1.User")
+		(uuid "f8f3c3b2-b541-4f53-84c8-5bf864bd8f89")
+	)
+	(gr_line
+		(start 115.841264 -26.993509)
+		(end 121.330844 -32.483089)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "Eco1.User")
+		(uuid "f8fbacda-0fc2-4ac9-a5d1-646898aa2c38")
 	)
 	(gr_line
 		(start 90 50)
@@ -290350,15 +290835,59 @@
 		(layer "Eco1.User")
 		(uuid "f932de04-2013-422b-bd77-ebdab1be1413")
 	)
+	(gr_rect
+		(start 109.421632 -16.014349)
+		(end 110.677201 -14.641954)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(fill solid)
+		(layer "Eco1.User")
+		(uuid "f9587920-1685-461e-babc-cbec704bff1d")
+	)
 	(gr_line
-		(start 122.907384 -40.031261)
-		(end 127.092616 -40.031261)
+		(start 122.907384 -35.914076)
+		(end 127.092616 -35.914076)
 		(stroke
 			(width 0.01)
 			(type default)
 		)
 		(layer "Eco1.User")
-		(uuid "fa3e7878-1636-4f63-aea4-f0bf6b0b754a")
+		(uuid "fa33289b-d1e5-4eff-b3f8-ad35e62de946")
+	)
+	(gr_rect
+		(start 95.00583 -24.248719)
+		(end 107.561529 -22.876324)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(fill solid)
+		(layer "Eco1.User")
+		(uuid "fa441f4e-6497-41ed-9401-0540fbde5991")
+	)
+	(gr_rect
+		(start 127.092616 -80.516912)
+		(end 250.00583 -0.231807)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(fill none)
+		(layer "Eco1.User")
+		(uuid "fc3b5f6f-ac5e-4ba3-b5e4-3b91c611e179")
+	)
+	(gr_rect
+		(start 95.00583 -3.319695)
+		(end 122.907384 -2.633498)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(fill none)
+		(layer "Eco1.User")
+		(uuid "fcdae296-ad25-47e9-9795-70c7ad57e0b2")
 	)
 	(gr_line
 		(start 122.907384 -23.562522)
@@ -290368,17 +290897,7 @@
 			(type default)
 		)
 		(layer "Eco1.User")
-		(uuid "fb2d3588-54f2-46d7-9363-7776f29ef153")
-	)
-	(gr_line
-		(start 114.673013 -38.658866)
-		(end 111.928223 -41.403656)
-		(stroke
-			(width 0.01)
-			(type default)
-		)
-		(layer "Eco1.User")
-		(uuid "fdbab942-46f7-4967-8646-565b2776d366")
+		(uuid "ffbbfec7-8337-440b-8c01-3f7dafa2c3ba")
 	)
 	(gr_rect
 		(start 90 50)
@@ -291018,47 +291537,12 @@
 		)
 	)
 	(gr_text ""
-		(at 129.837406 -68.851555 0)
+		(at 142.581052 -29.738299 0)
 		(layer "Eco1.User")
-		(uuid "0aa27713-06cf-46a3-8abd-78058c2646d2")
+		(uuid "01868fb5-dcc8-4ad3-a5eb-9a647877260f")
 		(effects
 			(font
 				(size 1.372395 1.372395)
-			)
-			(justify left)
-		)
-	)
-	(gr_text ""
-		(at 129.837406 -72.96874 0)
-		(layer "Eco1.User")
-		(uuid "0bb3bb75-c15d-4383-89d9-404828040497")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-			)
-			(justify left)
-		)
-	)
-	(gr_text ""
-		(at 205.638603 -72.96874 0)
-		(layer "Eco1.User")
-		(uuid "0c63d75a-ca29-4840-93f7-74fd9a7d8340")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "Copper"
-		(at 129.837406 -15.328152 0)
-		(layer "Eco1.User")
-		(uuid "0fb1dc42-4ece-4c12-bf2c-b425a75a97bc")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-				(thickness 0.254)
-				(bold yes)
 			)
 			(justify left)
 		)
@@ -291066,7 +291550,7 @@
 	(gr_text "0.017mm (0.4857142857142857oz)"
 		(at 160.129903 -56.5 0)
 		(layer "Eco1.User")
-		(uuid "127c38f3-d931-4b81-a6ed-b69bb9eecb0a")
+		(uuid "019d9a23-ea85-4fae-bc6c-ee6ab6288240")
 		(effects
 			(font
 				(size 1.372395 1.372395)
@@ -291076,36 +291560,21 @@
 			(justify left)
 		)
 	)
-	(gr_text ""
-		(at 205.638603 -56.5 0)
+	(gr_text "B.Silkscreen"
+		(at 142.581052 -7.093782 0)
 		(layer "Eco1.User")
-		(uuid "159b38e6-6391-4908-9b57-399193579c5b")
+		(uuid "029d9597-6389-4b51-a326-065970f50423")
 		(effects
 			(font
 				(size 1.372395 1.372395)
-				(thickness 0.254)
-				(bold yes)
 			)
 			(justify left)
 		)
 	)
-	(gr_text ""
-		(at 205.638603 -15.328152 0)
+	(gr_text "IPC-4101/127/128"
+		(at 205.638603 -60.617185 0)
 		(layer "Eco1.User")
-		(uuid "175a37c4-e709-4820-8079-7b71d55cef5f")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-	)
-	(gr_text ""
-		(at 142.581052 -40.031261 0)
-		(layer "Eco1.User")
-		(uuid "1a287d5d-e9b8-4389-8729-91c8acbc51c7")
+		(uuid "02db8638-a635-4e09-a9cc-ab178a6ee1aa")
 		(effects
 			(font
 				(size 1.372395 1.372395)
@@ -291114,72 +291583,9 @@
 		)
 	)
 	(gr_text ""
-		(at 205.638603 -44.148446 0)
+		(at 205.638603 -7.093782 0)
 		(layer "Eco1.User")
-		(uuid "1abb089c-7b6d-45bc-8e90-4748e6331dfd")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "TOP"
-		(at 142.581052 -64.73437 0)
-		(layer "Eco1.User")
-		(uuid "1c38298e-58f1-4221-99e8-6da4e6335f5f")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "Signal"
-		(at 235.128679 -44.148446 0)
-		(layer "Eco1.User")
-		(uuid "1df5be24-e489-47a3-ba6a-e994b9b8c456")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-	)
-	(gr_text ""
-		(at 160.129903 -72.96874 0)
-		(layer "Eco1.User")
-		(uuid "207d2cd9-f845-47d4-89fb-1fcc5c9b08f7")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "Signal"
-		(at 235.128679 -35.914076 0)
-		(layer "Eco1.User")
-		(uuid "25e9bb86-6404-4e48-8236-6c1be4168007")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "F.Silkscreen"
-		(at 142.581052 -72.96874 0)
-		(layer "Eco1.User")
-		(uuid "2d11ec10-a8fa-4666-9c17-1f8ed314d1e1")
+		(uuid "0451d718-6a97-49d9-a8e9-a33777ff88c7")
 		(effects
 			(font
 				(size 1.372395 1.372395)
@@ -291188,9 +291594,9 @@
 		)
 	)
 	(gr_text "e IPC-4101/127/128"
-		(at 205.638603 -29.738299 0)
+		(at 205.638603 -50.324223 0)
 		(layer "Eco1.User")
-		(uuid "3360025d-475b-43f0-b131-03545317b240")
+		(uuid "05b96a63-f431-4908-8979-d84c2bca3619")
 		(effects
 			(font
 				(size 1.372395 1.372395)
@@ -291198,23 +291604,43 @@
 			(justify left)
 		)
 	)
-	(gr_text "Copper"
-		(at 129.837406 -64.73437 0)
+	(gr_text "Note: Green Mask, White Silk, Enig Finish. Based on Wurth HDI6_1-4-1_1,44_17"
+		(at 127.092616 5.94397 0)
 		(layer "Eco1.User")
-		(uuid "37c7461e-0295-41c3-8b88-9bc0ff2d5213")
+		(uuid "09491f05-3f1f-4394-8b3d-3d9bed1fcbf5")
 		(effects
 			(font
 				(size 1.372395 1.372395)
-				(thickness 0.254)
-				(bold yes)
 			)
 			(justify left)
 		)
 	)
-	(gr_text "0.017mm (0.4857142857142857oz)"
-		(at 160.129903 -23.562522 0)
+	(gr_text "Type"
+		(at 235.128679 -82.575504 0)
 		(layer "Eco1.User")
-		(uuid "398c5a0a-7673-40ba-9acc-f273ee5bd630")
+		(uuid "0b9001a7-5d2d-44aa-9ab5-87c9da955bf7")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "Dielectric"
+		(at 235.128679 -50.324223 0)
+		(layer "Eco1.User")
+		(uuid "12013e74-b113-483f-9dde-efef661531fc")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+			)
+			(justify left)
+		)
+	)
+	(gr_text ""
+		(at 205.638603 -35.914076 0)
+		(layer "Eco1.User")
+		(uuid "148c440d-5372-4708-8e7d-e7bb78154e78")
 		(effects
 			(font
 				(size 1.372395 1.372395)
@@ -291227,123 +291653,7 @@
 	(gr_text "0.03mm (0.8571428571428571oz)"
 		(at 160.129903 -64.73437 0)
 		(layer "Eco1.User")
-		(uuid "3d20a067-8bfa-4471-a9d2-4e6f2534bf9e")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-	)
-	(gr_text ""
-		(at 129.837406 -2.976597 0)
-		(layer "Eco1.User")
-		(uuid "478d9572-32d8-405c-be27-4210827f5622")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "Type"
-		(at 235.128679 -82.575504 0)
-		(layer "Eco1.User")
-		(uuid "4b939710-caa2-4a90-8282-891cb8844ece")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "Material"
-		(at 129.837406 -82.575504 0)
-		(layer "Eco1.User")
-		(uuid "4c35209b-ca1f-4d22-a9f3-7607ab0dc581")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "B.Paste"
-		(at 142.581052 -2.976597 0)
-		(layer "Eco1.User")
-		(uuid "4ec1d839-d265-40de-b539-081b7abbc4fb")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-			)
-			(justify left)
-		)
-	)
-	(gr_text ""
-		(at 205.638603 -7.093782 0)
-		(layer "Eco1.User")
-		(uuid "5036d7de-b9ad-4e89-9342-899e8ebc6e14")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "0.015mm"
-		(at 160.129903 -68.851555 0)
-		(layer "Eco1.User")
-		(uuid "545ec89b-c65e-4e99-a7f8-0776f052fba0")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "Copper"
-		(at 129.837406 -44.148446 0)
-		(layer "Eco1.User")
-		(uuid "5988f4c6-01fd-4df2-8f3e-587172f23cdd")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "Solder Mask"
-		(at 235.128679 -68.851555 0)
-		(layer "Eco1.User")
-		(uuid "5bd62695-a0c5-4a17-af56-2294bf064257")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "0.017mm (0.4857142857142857oz)"
-		(at 160.129903 -44.148446 0)
-		(layer "Eco1.User")
-		(uuid "62a3a389-17ed-465e-905b-d304af40dfc2")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "GND"
-		(at 142.581052 -56.5 0)
-		(layer "Eco1.User")
-		(uuid "6318fc38-f737-48c1-9859-a5b7a6380127")
+		(uuid "1a7adcfd-66df-437a-b73b-de2f6b70cf34")
 		(effects
 			(font
 				(size 1.372395 1.372395)
@@ -291354,12 +291664,104 @@
 		)
 	)
 	(gr_text "Dielectric"
-		(at 235.128679 -60.617185 0)
+		(at 235.128679 -19.445337 0)
 		(layer "Eco1.User")
-		(uuid "66d776ed-e28f-4b4a-b53c-ce93949a7309")
+		(uuid "201ceffd-1d9e-4c9f-91b9-599940484ae5")
 		(effects
 			(font
 				(size 1.372395 1.372395)
+			)
+			(justify left)
+		)
+	)
+	(gr_text ""
+		(at 129.837406 -68.851555 0)
+		(layer "Eco1.User")
+		(uuid "2286930e-69c9-41e8-908a-347f1bebf101")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "F.Paste"
+		(at 142.581052 -77.085925 0)
+		(layer "Eco1.User")
+		(uuid "28ff1ced-f611-4c02-bf49-ce87e9f8e9b9")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+			)
+			(justify left)
+		)
+	)
+	(gr_text ""
+		(at 205.638603 -44.148446 0)
+		(layer "Eco1.User")
+		(uuid "2b886abd-b686-4265-b927-e647d61e7445")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "F.Mask"
+		(at 142.581052 -68.851555 0)
+		(layer "Eco1.User")
+		(uuid "33b7a431-6890-4317-b0f0-222365d2edb6")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+			)
+			(justify left)
+		)
+	)
+	(gr_text ""
+		(at 160.129903 -2.976597 0)
+		(layer "Eco1.User")
+		(uuid "38b4223e-42b1-4249-93c3-fd85d78f1d3f")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "Dielectric"
+		(at 205.638603 -82.575504 0)
+		(layer "Eco1.User")
+		(uuid "3aff48f8-2404-420e-8bd6-47353b445046")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+			)
+			(justify left)
+		)
+	)
+	(gr_text ""
+		(at 205.638603 -11.210967 0)
+		(layer "Eco1.User")
+		(uuid "3b49ca22-70d0-437e-b190-dd0f8feb1269")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "Copper"
+		(at 129.837406 -23.562522 0)
+		(layer "Eco1.User")
+		(uuid "3bf31634-a32f-4589-b052-b636b8d27975")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+				(thickness 0.254)
+				(bold yes)
 			)
 			(justify left)
 		)
@@ -291367,7 +291769,7 @@
 	(gr_text "Total thickness: 1.433mm"
 		(at 127.092616 1.826785 0)
 		(layer "Eco1.User")
-		(uuid "676cf607-3693-421c-94ea-41c1639dce1c")
+		(uuid "3c3ce395-f73d-4ff6-9d36-9bea93ad5699")
 		(effects
 			(font
 				(size 1.372395 1.372395)
@@ -291375,10 +291777,10 @@
 			(justify left)
 		)
 	)
-	(gr_text "0.51mm"
-		(at 160.129903 -29.738299 0)
+	(gr_text "Prepreg"
+		(at 129.837406 -19.445337 0)
 		(layer "Eco1.User")
-		(uuid "6ac3905f-bd40-4253-9718-5ad909bc60f2")
+		(uuid "42623386-6537-4f07-9fb1-77c124c1b0bd")
 		(effects
 			(font
 				(size 1.372395 1.372395)
@@ -291386,10 +291788,10 @@
 			(justify left)
 		)
 	)
-	(gr_text "Solder Mask"
-		(at 235.128679 -11.210967 0)
+	(gr_text "0.015mm"
+		(at 160.129903 -11.210967 0)
 		(layer "Eco1.User")
-		(uuid "6ad4785e-a77a-47f9-9ebd-af85ea1d6181")
+		(uuid "44c49c55-0e94-48e1-b85b-9ff77de4a0a2")
 		(effects
 			(font
 				(size 1.372395 1.372395)
@@ -291397,10 +291799,10 @@
 			(justify left)
 		)
 	)
-	(gr_text ""
-		(at 205.638603 -2.976597 0)
+	(gr_text "B.Mask"
+		(at 142.581052 -11.210967 0)
 		(layer "Eco1.User")
-		(uuid "6ba0cf45-e0cb-421c-b301-f78c276c1179")
+		(uuid "466b2037-fcc6-4861-871b-e2ba558b5ab9")
 		(effects
 			(font
 				(size 1.372395 1.372395)
@@ -291408,32 +291810,10 @@
 			(justify left)
 		)
 	)
-	(gr_text "Note: Green Mask, White Silk, Enig Finish. Based on Wurth HDI6_1-4-1_1,44_17"
-		(at 127.092616 5.94397 0)
+	(gr_text "Dielectric"
+		(at 235.128679 -40.031261 0)
 		(layer "Eco1.User")
-		(uuid "6f37ef86-45b1-48cb-9930-14eea1201fdc")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-			)
-			(justify left)
-		)
-	)
-	(gr_text ""
-		(at 97.75062 -82.575504 0)
-		(layer "Eco1.User")
-		(uuid "6fcc56d5-e537-4462-a8ed-5a77d271b930")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-			)
-			(justify left)
-		)
-	)
-	(gr_text ""
-		(at 160.129903 -77.085925 0)
-		(layer "Eco1.User")
-		(uuid "71c5da30-70bd-4343-b567-da07bf85ca00")
+		(uuid "49b730f6-b070-4e5e-b07e-d01c9c9fef59")
 		(effects
 			(font
 				(size 1.372395 1.372395)
@@ -291444,7 +291824,7 @@
 	(gr_text "Core"
 		(at 129.837406 -29.738299 0)
 		(layer "Eco1.User")
-		(uuid "7376a997-0439-419e-9047-1ba0459692b3")
+		(uuid "49c4d19d-e8e5-4475-8243-2d64a7db651a")
 		(effects
 			(font
 				(size 1.372395 1.372395)
@@ -291452,13 +291832,144 @@
 			(justify left)
 		)
 	)
-	(gr_text "Prepreg"
-		(at 129.837406 -40.031261 0)
+	(gr_text "Solder Mask"
+		(at 235.128679 -11.210967 0)
 		(layer "Eco1.User")
-		(uuid "75e4a96e-62ae-44e6-8742-920d01a83988")
+		(uuid "4abddb95-8cec-4de3-bfa4-f138af342337")
 		(effects
 			(font
 				(size 1.372395 1.372395)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "0.065mm"
+		(at 160.129903 -60.617185 0)
+		(layer "Eco1.User")
+		(uuid "4daf6859-83af-4713-b517-f9b35cad917b")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "0.03mm (0.8571428571428571oz)"
+		(at 160.129903 -15.328152 0)
+		(layer "Eco1.User")
+		(uuid "51928e04-b7c2-43f6-ae27-ed499c62343e")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "BOT"
+		(at 142.581052 -15.328152 0)
+		(layer "Eco1.User")
+		(uuid "5cfef520-cad5-416d-9a3c-42ca1b389022")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "0.017mm (0.4857142857142857oz)"
+		(at 160.129903 -44.148446 0)
+		(layer "Eco1.User")
+		(uuid "5f0526d3-82db-4b23-86af-f116672c36f8")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "Paste Mask"
+		(at 235.128679 -2.976597 0)
+		(layer "Eco1.User")
+		(uuid "655a3670-b01e-4109-946b-d29f9856686a")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "e IPC-4101/127/128"
+		(at 205.638603 -29.738299 0)
+		(layer "Eco1.User")
+		(uuid "66df4001-77f1-41d7-93c5-819d70e14e43")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "0.51mm"
+		(at 160.129903 -50.324223 0)
+		(layer "Eco1.User")
+		(uuid "688eb8c1-09a1-40b9-a3f4-6c3915be6fb1")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "Signal"
+		(at 235.128679 -56.5 0)
+		(layer "Eco1.User")
+		(uuid "6a8351d8-c6be-4cb4-b722-3347193e35ca")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+	)
+	(gr_text ""
+		(at 142.581052 -19.445337 0)
+		(layer "Eco1.User")
+		(uuid "6a86e9b0-8b2b-4d4e-a63e-f2ff00f7345c")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+			)
+			(justify left)
+		)
+	)
+	(gr_text ""
+		(at 142.581052 -40.031261 0)
+		(layer "Eco1.User")
+		(uuid "6fdb5652-1cbb-4e30-b53f-7e79d0583052")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "Copper"
+		(at 129.837406 -64.73437 0)
+		(layer "Eco1.User")
+		(uuid "76cc44be-236f-4075-899e-08e87673858f")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+				(thickness 0.254)
+				(bold yes)
 			)
 			(justify left)
 		)
@@ -291487,21 +291998,10 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text ""
-		(at 129.837406 -7.093782 0)
+	(gr_text "Signal"
+		(at 235.128679 -35.914076 0)
 		(layer "Eco1.User")
-		(uuid "7a894880-1fa6-434c-8cca-b29fcfd19c17")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "L4"
-		(at 142.581052 -35.914076 0)
-		(layer "Eco1.User")
-		(uuid "7b020172-732b-4c24-ab6f-b2e67fd43802")
+		(uuid "7f7d6d46-cada-47cd-9e52-f5da749f8dc9")
 		(effects
 			(font
 				(size 1.372395 1.372395)
@@ -291511,21 +292011,10 @@
 			(justify left)
 		)
 	)
-	(gr_text "0.51mm"
-		(at 160.129903 -50.324223 0)
+	(gr_text "Plane"
+		(at 235.128679 -23.562522 0)
 		(layer "Eco1.User")
-		(uuid "8000fe60-8360-414c-a650-95901bfe3819")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "Copper"
-		(at 129.837406 -35.914076 0)
-		(layer "Eco1.User")
-		(uuid "80089524-5175-4e3a-b987-98b63ac0eec9")
+		(uuid "811e21dd-95ee-465c-951d-6e61ec2918ab")
 		(effects
 			(font
 				(size 1.372395 1.372395)
@@ -291536,94 +292025,9 @@
 		)
 	)
 	(gr_text ""
-		(at 205.638603 -23.562522 0)
+		(at 160.129903 -7.093782 0)
 		(layer "Eco1.User")
-		(uuid "80469674-537a-4b8b-8625-6d1397e50d9d")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "GND2"
-		(at 142.581052 -23.562522 0)
-		(layer "Eco1.User")
-		(uuid "80731d9e-21c3-4b53-baa3-3f2b616ae58a")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "Copper"
-		(at 129.837406 -23.562522 0)
-		(layer "Eco1.User")
-		(uuid "823a4549-9c8d-47e5-a712-371d6f43a16c")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-	)
-	(gr_text ""
-		(at 142.581052 -50.324223 0)
-		(layer "Eco1.User")
-		(uuid "869c5652-50da-4410-92ce-8856286c8c1c")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "0.065mm"
-		(at 160.129903 -19.445337 0)
-		(layer "Eco1.User")
-		(uuid "8824dc91-9911-457f-9660-22fbae468049")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "Prepreg"
-		(at 129.837406 -60.617185 0)
-		(layer "Eco1.User")
-		(uuid "8b15dd68-48f1-4b66-9a4e-8f8e8ebcfed7")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "0.017mm (0.4857142857142857oz)"
-		(at 160.129903 -35.914076 0)
-		(layer "Eco1.User")
-		(uuid "8d0be426-c158-4f53-9117-0004c420d96d")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "Dielectric"
-		(at 235.128679 -29.738299 0)
-		(layer "Eco1.User")
-		(uuid "8d8561a8-33eb-41e4-9720-62405136f031")
+		(uuid "912ddb47-292d-43ae-b38b-b2bd6d52419d")
 		(effects
 			(font
 				(size 1.372395 1.372395)
@@ -291632,9 +292036,103 @@
 		)
 	)
 	(gr_text ""
-		(at 205.638603 -35.914076 0)
+		(at 205.638603 -56.5 0)
 		(layer "Eco1.User")
-		(uuid "91e0957e-3a6a-47dc-82e2-f90f92718ea4")
+		(uuid "9285783b-3d0f-441f-97c1-d0ddea340024")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "Legend"
+		(at 235.128679 -7.093782 0)
+		(layer "Eco1.User")
+		(uuid "92a3c65a-71cd-473f-ab9f-537175469b11")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+			)
+			(justify left)
+		)
+	)
+	(gr_text ""
+		(at 205.638603 -64.73437 0)
+		(layer "Eco1.User")
+		(uuid "95112d88-915a-492c-aec0-4953177806c0")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "0.125mm"
+		(at 160.129903 -40.031261 0)
+		(layer "Eco1.User")
+		(uuid "96cf30e2-125c-4375-bf75-696a79d3385c")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+			)
+			(justify left)
+		)
+	)
+	(gr_text ""
+		(at 205.638603 -72.96874 0)
+		(layer "Eco1.User")
+		(uuid "97c7f106-99f6-4644-bde2-e1b2dcca4e57")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "F.Silkscreen"
+		(at 142.581052 -72.96874 0)
+		(layer "Eco1.User")
+		(uuid "9cbf40f2-a400-4a60-9b4a-bd0ef7261063")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "Signal"
+		(at 235.128679 -15.328152 0)
+		(layer "Eco1.User")
+		(uuid "9e5a392b-bec1-4ae7-b232-872c9d78052f")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "Paste Mask"
+		(at 235.128679 -77.085925 0)
+		(layer "Eco1.User")
+		(uuid "9e717f10-361b-468a-ade6-7c306e4d2f89")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+			)
+			(justify left)
+		)
+	)
+	(gr_text ""
+		(at 205.638603 -15.328152 0)
+		(layer "Eco1.User")
+		(uuid "9ecc6137-1820-44d2-bae2-62a62522d1e2")
 		(effects
 			(font
 				(size 1.372395 1.372395)
@@ -291647,7 +292145,7 @@
 	(gr_text "e IPC-4101/127/128"
 		(at 205.638603 -40.031261 0)
 		(layer "Eco1.User")
-		(uuid "9218fe4f-b35b-49e3-be0a-2e934c4b0969")
+		(uuid "9f83164c-0bc3-4862-b08d-6570df5bba11")
 		(effects
 			(font
 				(size 1.372395 1.372395)
@@ -291655,10 +292153,21 @@
 			(justify left)
 		)
 	)
-	(gr_text ""
-		(at 205.638603 -64.73437 0)
+	(gr_text "Solder Mask"
+		(at 235.128679 -68.851555 0)
 		(layer "Eco1.User")
-		(uuid "938d002f-a674-4466-969f-a8f0730a0f9e")
+		(uuid "a1a4a8a4-e667-462c-90f8-13b8bebbb648")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "0.017mm (0.4857142857142857oz)"
+		(at 160.129903 -23.562522 0)
+		(layer "Eco1.User")
+		(uuid "a61906c1-8e6d-41d0-bfe0-04efa604f1c2")
 		(effects
 			(font
 				(size 1.372395 1.372395)
@@ -291668,43 +292177,10 @@
 			(justify left)
 		)
 	)
-	(gr_text ""
-		(at 129.837406 -11.210967 0)
+	(gr_text "Prepreg"
+		(at 129.837406 -60.617185 0)
 		(layer "Eco1.User")
-		(uuid "93c1ec25-1cc2-4ac0-b3c7-42fddb1bae86")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-			)
-			(justify left)
-		)
-	)
-	(gr_text ""
-		(at 142.581052 -29.738299 0)
-		(layer "Eco1.User")
-		(uuid "9449f17d-d416-48b6-8bd1-02563b734bcf")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "Core"
-		(at 129.837406 -50.324223 0)
-		(layer "Eco1.User")
-		(uuid "9ac83146-bdd9-4006-a068-e2c5160ec94d")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-			)
-			(justify left)
-		)
-	)
-	(gr_text ""
-		(at 142.581052 -19.445337 0)
-		(layer "Eco1.User")
-		(uuid "9b3ae032-fb5f-410b-a618-d1ea56827828")
+		(uuid "a69e11eb-7135-4490-848e-94113cb61816")
 		(effects
 			(font
 				(size 1.372395 1.372395)
@@ -291713,9 +292189,9 @@
 		)
 	)
 	(gr_text "Copper"
-		(at 129.837406 -56.5 0)
+		(at 129.837406 -35.914076 0)
 		(layer "Eco1.User")
-		(uuid "9cb71b01-3ae2-4ee7-ab8a-e6d20219689c")
+		(uuid "abe1c333-a921-4625-99d2-250bca86b9d5")
 		(effects
 			(font
 				(size 1.372395 1.372395)
@@ -291725,68 +292201,15 @@
 			(justify left)
 		)
 	)
-	(gr_text "B.Mask"
-		(at 142.581052 -11.210967 0)
+	(gr_text "L4"
+		(at 142.581052 -35.914076 0)
 		(layer "Eco1.User")
-		(uuid "9cd63a60-0f99-476a-9b3d-74978916cba2")
+		(uuid "aeb74849-aee1-46f1-bcc0-083c4d56e69c")
 		(effects
 			(font
 				(size 1.372395 1.372395)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "Dielectric"
-		(at 235.128679 -19.445337 0)
-		(layer "Eco1.User")
-		(uuid "9f46702b-7be4-4d88-9c7a-678717492aa9")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "Paste Mask"
-		(at 235.128679 -2.976597 0)
-		(layer "Eco1.User")
-		(uuid "a16a4a65-1f41-4fc8-a259-a1d8df2b38df")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-			)
-			(justify left)
-		)
-	)
-	(gr_text ""
-		(at 129.837406 -77.085925 0)
-		(layer "Eco1.User")
-		(uuid "a2e6d3bd-a0bd-4b60-af1e-8e6e0fd04c97")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "Legend"
-		(at 235.128679 -7.093782 0)
-		(layer "Eco1.User")
-		(uuid "aadae198-db84-40c5-80ee-3a9a43268096")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-			)
-			(justify left)
-		)
-	)
-	(gr_text ""
-		(at 205.638603 -77.085925 0)
-		(layer "Eco1.User")
-		(uuid "b08abb7a-14fc-47c8-9e30-2d47c3f18ebf")
-		(effects
-			(font
-				(size 1.372395 1.372395)
+				(thickness 0.254)
+				(bold yes)
 			)
 			(justify left)
 		)
@@ -291794,294 +292217,7 @@
 	(gr_text "Layer"
 		(at 142.581052 -82.575504 0)
 		(layer "Eco1.User")
-		(uuid "b157a2f5-bef0-485a-9620-42d630e568ae")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "Signal"
-		(at 235.128679 -56.5 0)
-		(layer "Eco1.User")
-		(uuid "b56bec85-e92c-4864-a851-3cb28dc8be84")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "Signal"
-		(at 235.128679 -15.328152 0)
-		(layer "Eco1.User")
-		(uuid "b9d076c8-6c97-404c-bcea-fd988a966a63")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "Legend"
-		(at 235.128679 -72.96874 0)
-		(layer "Eco1.User")
-		(uuid "bc65ba45-ff30-4038-a878-a232f888e57e")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "e IPC-4101/127/128"
-		(at 205.638603 -19.445337 0)
-		(layer "Eco1.User")
-		(uuid "bf74db31-209d-42d0-983f-e8f4ae3b470f")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "0.015mm"
-		(at 160.129903 -11.210967 0)
-		(layer "Eco1.User")
-		(uuid "c07037f5-ddfd-48fc-b51d-f5ed626194c5")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "Dielectric"
-		(at 235.128679 -40.031261 0)
-		(layer "Eco1.User")
-		(uuid "c3483651-67af-46cd-97f2-8f482d0d8978")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "0.065mm"
-		(at 160.129903 -60.617185 0)
-		(layer "Eco1.User")
-		(uuid "c49cd9c6-e917-4efb-a364-8f7b7b5232ca")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "e IPC-4101/127/128"
-		(at 205.638603 -50.324223 0)
-		(layer "Eco1.User")
-		(uuid "c5ca003e-fe2c-4a1c-b429-b5c8fd95562a")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "Dielectric"
-		(at 235.128679 -50.324223 0)
-		(layer "Eco1.User")
-		(uuid "c744fbae-8b2c-4e60-bafa-8a7c00985701")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "BOT"
-		(at 142.581052 -15.328152 0)
-		(layer "Eco1.User")
-		(uuid "ca0354cb-c901-4380-be0d-73e3838e4c0c")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "B.Silkscreen"
-		(at 142.581052 -7.093782 0)
-		(layer "Eco1.User")
-		(uuid "cc8f6ba3-4ba7-4951-8f0d-64dd52bc1abe")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "0.03mm (0.8571428571428571oz)"
-		(at 160.129903 -15.328152 0)
-		(layer "Eco1.User")
-		(uuid "cfa6b6d4-0b49-458f-b276-868998ffc68e")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-	)
-	(gr_text ""
-		(at 205.638603 -11.210967 0)
-		(layer "Eco1.User")
-		(uuid "d08682a2-fe10-4891-ac23-ed9d1a10246c")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "Plane"
-		(at 235.128679 -23.562522 0)
-		(layer "Eco1.User")
-		(uuid "d248fce7-395e-4c8e-961d-9b8a9cceb7a4")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "L3"
-		(at 142.581052 -44.148446 0)
-		(layer "Eco1.User")
-		(uuid "d2684095-cb9c-4bb8-99e6-79d2a5c3424c")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "Thickness"
-		(at 160.129903 -82.575504 0)
-		(layer "Eco1.User")
-		(uuid "d298ff00-86e2-4cf9-8e06-06c6bd7c6465")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-			)
-			(justify left)
-		)
-	)
-	(gr_text ""
-		(at 142.581052 -60.617185 0)
-		(layer "Eco1.User")
-		(uuid "d3f84fe6-26a4-4add-8411-f12845b98cf5")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "Dielectric"
-		(at 205.638603 -82.575504 0)
-		(layer "Eco1.User")
-		(uuid "d5f2f8b3-4ea4-4946-8a7e-698ae565641b")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "0.125mm"
-		(at 160.129903 -40.031261 0)
-		(layer "Eco1.User")
-		(uuid "d7b45e92-6ca0-440f-939a-596d9d7897e9")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "Prepreg"
-		(at 129.837406 -19.445337 0)
-		(layer "Eco1.User")
-		(uuid "dfaa03b1-055b-4fe2-81f3-cd31a3c081a7")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "F.Paste"
-		(at 142.581052 -77.085925 0)
-		(layer "Eco1.User")
-		(uuid "e2b0fd58-36d4-4ad2-add5-404316c4ed95")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-			)
-			(justify left)
-		)
-	)
-	(gr_text ""
-		(at 160.129903 -7.093782 0)
-		(layer "Eco1.User")
-		(uuid "e70bf60f-2d42-4b3a-9986-9112314098a1")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "Paste Mask"
-		(at 235.128679 -77.085925 0)
-		(layer "Eco1.User")
-		(uuid "ed4ce783-eda1-4e3f-92f0-010d810c3fc3")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "F.Mask"
-		(at 142.581052 -68.851555 0)
-		(layer "Eco1.User")
-		(uuid "ee8b7ad3-d1dd-4c4c-af5d-7dd10958c2dc")
-		(effects
-			(font
-				(size 1.372395 1.372395)
-			)
-			(justify left)
-		)
-	)
-	(gr_text ""
-		(at 160.129903 -2.976597 0)
-		(layer "Eco1.User")
-		(uuid "f04c0d4f-10cb-4b1e-b457-1607a0065db4")
+		(uuid "aed72fb4-471a-43b9-bc50-3f67c20bd11c")
 		(effects
 			(font
 				(size 1.372395 1.372395)
@@ -292092,7 +292228,7 @@
 	(gr_text "Signal"
 		(at 235.128679 -64.73437 0)
 		(layer "Eco1.User")
-		(uuid "f0f6256c-9841-4035-b50f-f5ce61907ac5")
+		(uuid "afc06b2b-32b5-4281-8258-3fe8bfb30b78")
 		(effects
 			(font
 				(size 1.372395 1.372395)
@@ -292105,7 +292241,7 @@
 	(gr_text ""
 		(at 205.638603 -68.851555 0)
 		(layer "Eco1.User")
-		(uuid "f6be39b9-4f13-4868-9f38-1dd5f1e93177")
+		(uuid "b01be794-d34b-4f88-a527-6abea93a9dd8")
 		(effects
 			(font
 				(size 1.372395 1.372395)
@@ -292113,10 +292249,393 @@
 			(justify left)
 		)
 	)
-	(gr_text "IPC-4101/127/128"
-		(at 205.638603 -60.617185 0)
+	(gr_text "Thickness"
+		(at 160.129903 -82.575504 0)
 		(layer "Eco1.User")
-		(uuid "fabdb4e7-0e70-4016-841a-fee16795828c")
+		(uuid "b2e27dc7-2069-4196-a725-31d008e1c2b9")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+			)
+			(justify left)
+		)
+	)
+	(gr_text ""
+		(at 205.638603 -23.562522 0)
+		(layer "Eco1.User")
+		(uuid "b75f0d9e-2466-4fee-98c6-2c813b547928")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "0.015mm"
+		(at 160.129903 -68.851555 0)
+		(layer "Eco1.User")
+		(uuid "b883ac69-46f4-4785-9d5d-bc85c8fbe8e4")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+			)
+			(justify left)
+		)
+	)
+	(gr_text ""
+		(at 129.837406 -7.093782 0)
+		(layer "Eco1.User")
+		(uuid "ba1baf1b-50bd-4a84-8153-bb150b515fac")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "0.017mm (0.4857142857142857oz)"
+		(at 160.129903 -35.914076 0)
+		(layer "Eco1.User")
+		(uuid "bade6626-dec8-4228-914c-b5919f20efec")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "Legend"
+		(at 235.128679 -72.96874 0)
+		(layer "Eco1.User")
+		(uuid "bd07f8f5-dc08-4473-984a-c29d00bc0346")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "TOP"
+		(at 142.581052 -64.73437 0)
+		(layer "Eco1.User")
+		(uuid "be35cd2d-83aa-429a-bfd4-c4d68639fdf3")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "Dielectric"
+		(at 235.128679 -60.617185 0)
+		(layer "Eco1.User")
+		(uuid "bfe8272a-d446-4b12-b4f3-31b6786579f8")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+			)
+			(justify left)
+		)
+	)
+	(gr_text ""
+		(at 129.837406 -72.96874 0)
+		(layer "Eco1.User")
+		(uuid "c0673397-da46-4a3c-bb02-1c81f50af982")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "0.065mm"
+		(at 160.129903 -19.445337 0)
+		(layer "Eco1.User")
+		(uuid "c72a8b56-df8f-41bf-bcc5-60dd68fe82db")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "B.Paste"
+		(at 142.581052 -2.976597 0)
+		(layer "Eco1.User")
+		(uuid "c8034e76-5ff5-4145-aeab-de22590b83f4")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+			)
+			(justify left)
+		)
+	)
+	(gr_text ""
+		(at 129.837406 -11.210967 0)
+		(layer "Eco1.User")
+		(uuid "cbac3382-ac6f-4666-9ad0-4c4020f5e0a0")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+			)
+			(justify left)
+		)
+	)
+	(gr_text ""
+		(at 129.837406 -77.085925 0)
+		(layer "Eco1.User")
+		(uuid "d13e30c6-6a98-479e-b3d8-938d6e3463aa")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+			)
+			(justify left)
+		)
+	)
+	(gr_text ""
+		(at 142.581052 -50.324223 0)
+		(layer "Eco1.User")
+		(uuid "d2a2fcca-0139-45e0-98cd-909f7b9ff5ea")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+			)
+			(justify left)
+		)
+	)
+	(gr_text ""
+		(at 205.638603 -77.085925 0)
+		(layer "Eco1.User")
+		(uuid "d3b23662-8d64-470f-8326-13b7e4d9caa7")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "GND"
+		(at 142.581052 -56.5 0)
+		(layer "Eco1.User")
+		(uuid "d53cbdf8-570e-44ca-a930-e504fe6ec2f5")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "L3"
+		(at 142.581052 -44.148446 0)
+		(layer "Eco1.User")
+		(uuid "dadb042c-9a8f-4e7b-9b17-e5b9cac997d1")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "Material"
+		(at 129.837406 -82.575504 0)
+		(layer "Eco1.User")
+		(uuid "db59fa37-5f38-4297-8882-73ba248dee01")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "Copper"
+		(at 129.837406 -44.148446 0)
+		(layer "Eco1.User")
+		(uuid "dd423cd9-586e-4a3b-b988-0ac47c286b65")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "Dielectric"
+		(at 235.128679 -29.738299 0)
+		(layer "Eco1.User")
+		(uuid "e0044492-5165-4b68-a4b9-0ff678722d26")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+			)
+			(justify left)
+		)
+	)
+	(gr_text ""
+		(at 97.75062 -82.575504 0)
+		(layer "Eco1.User")
+		(uuid "e079b28e-7947-4e10-a29f-559f7eb04245")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+			)
+			(justify left)
+		)
+	)
+	(gr_text ""
+		(at 142.581052 -60.617185 0)
+		(layer "Eco1.User")
+		(uuid "e0fc350c-5fb3-40b7-9071-4713ec04fb93")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "GND2"
+		(at 142.581052 -23.562522 0)
+		(layer "Eco1.User")
+		(uuid "ec1e6243-beed-4a2a-a1a9-97e7b5146475")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+	)
+	(gr_text ""
+		(at 205.638603 -2.976597 0)
+		(layer "Eco1.User")
+		(uuid "ee34d27d-952a-4379-a066-52f45e8eb2e3")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "Copper"
+		(at 129.837406 -56.5 0)
+		(layer "Eco1.User")
+		(uuid "f09931a9-78e2-4724-ae01-ffedef4fb2fa")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "Signal"
+		(at 235.128679 -44.148446 0)
+		(layer "Eco1.User")
+		(uuid "f1c346cf-5be4-4833-add4-1e594c35ee73")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+	)
+	(gr_text ""
+		(at 160.129903 -77.085925 0)
+		(layer "Eco1.User")
+		(uuid "f1eabf09-8a1f-489c-a5c9-f865b4cd872f")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+			)
+			(justify left)
+		)
+	)
+	(gr_text ""
+		(at 129.837406 -2.976597 0)
+		(layer "Eco1.User")
+		(uuid "f3173f32-7df1-4148-a3f1-931b5f993832")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+			)
+			(justify left)
+		)
+	)
+	(gr_text ""
+		(at 160.129903 -72.96874 0)
+		(layer "Eco1.User")
+		(uuid "f37015cc-d49a-42ea-b9d2-a1c7c954de9b")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "Copper"
+		(at 129.837406 -15.328152 0)
+		(layer "Eco1.User")
+		(uuid "f3b1495c-fe21-45a0-a633-37fc959a1a6d")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "Prepreg"
+		(at 129.837406 -40.031261 0)
+		(layer "Eco1.User")
+		(uuid "fa70d8ce-179e-45e6-8293-8efb56ff9a21")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "Core"
+		(at 129.837406 -50.324223 0)
+		(layer "Eco1.User")
+		(uuid "fabf270d-5434-4859-98d7-cd4b2e18e2f3")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "0.51mm"
+		(at 160.129903 -29.738299 0)
+		(layer "Eco1.User")
+		(uuid "fc455de2-58ed-4e13-933f-e27be5ad0027")
+		(effects
+			(font
+				(size 1.372395 1.372395)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "e IPC-4101/127/128"
+		(at 205.638603 -19.445337 0)
+		(layer "Eco1.User")
+		(uuid "fdea2361-6862-4f7c-ae18-ebf95c90e396")
 		(effects
 			(font
 				(size 1.372395 1.372395)
@@ -374626,109 +375145,109 @@
 	)
 	(group "kibot_fancy_stackup"
 		(uuid "e3dfe212-db7a-42bb-9f2e-e1d6182deebd")
-		(members "004d6fcb-32e7-49a5-8b7b-68a4d3246664" "02ea872a-8e46-48ec-b767-b8fb0ccd2084"
-			"071ae707-301b-4443-a92f-831acf26dca3" "07e070bf-e5ee-47d4-b520-639c2b0d1892"
-			"08467b50-5e2e-4a27-8bc2-ca8f744e41d8" "087a4f68-0bc9-4b22-b299-c4b2dd8d690f"
-			"08ca6378-771c-41f4-9536-3e035d052ff9" "08cedd5f-7eda-4231-9fbd-b140440b921e"
-			"0aa27713-06cf-46a3-8abd-78058c2646d2" "0bb3bb75-c15d-4383-89d9-404828040497"
-			"0c63d75a-ca29-4840-93f7-74fd9a7d8340" "0fa4b476-bb24-4b39-b38a-938b7d3b768b"
-			"0fb1dc42-4ece-4c12-bf2c-b425a75a97bc" "10dfec1b-2ca4-43e3-9adc-c8c999a5ed54"
-			"1174bddf-ef20-48ec-8a24-f9cee7fd7585" "127c38f3-d931-4b81-a6ed-b69bb9eecb0a"
-			"1323b13c-7fb3-4d7a-9cbe-d5e4b0e497c4" "145ee6f6-4754-4dc7-980a-169ee8f35c1b"
-			"149d7e2b-4bd1-4a04-b545-28fe69f9c7f0" "159b38e6-6391-4908-9b57-399193579c5b"
-			"16bc0648-1c14-4901-bd8f-073a49afd994" "175a37c4-e709-4820-8079-7b71d55cef5f"
-			"17d3d767-4d95-478d-a156-f86d4e6b3506" "1a287d5d-e9b8-4389-8729-91c8acbc51c7"
-			"1abb089c-7b6d-45bc-8e90-4748e6331dfd" "1afcd0ec-c4a6-41fd-a841-bff5c09d1361"
-			"1b82b7e8-cdb6-4b4c-9b1e-12b462230ede" "1c38298e-58f1-4221-99e8-6da4e6335f5f"
-			"1da1fa07-fa91-4c09-a2fc-41201463b74a" "1df5be24-e489-47a3-ba6a-e994b9b8c456"
-			"1ff91a23-7748-48d2-922f-046657d52651" "207d2cd9-f845-47d4-89fb-1fcc5c9b08f7"
-			"23d9c56d-1f4a-4793-8606-830cab9d8eeb" "2404fe0e-2a7d-496c-ab61-c95f099d8155"
-			"25e9bb86-6404-4e48-8236-6c1be4168007" "26ca902c-bd65-4f7c-ac88-892e3027f582"
-			"2871dfac-a3ce-4d58-b87a-881ec9908c53" "2d11ec10-a8fa-4666-9c17-1f8ed314d1e1"
-			"2e9a75b8-8ff5-4022-aaae-9593c7a57455" "318da7e5-8e42-420a-8f22-cc2c84a07c51"
-			"32138b45-ce89-45ce-9ddf-22cd26f68f75" "3228b3d6-d00a-455e-b1b7-b9968065595c"
-			"32788d49-ab64-43cf-a30c-a4398f08e0b8" "3360025d-475b-43f0-b131-03545317b240"
-			"36c623e0-8bf5-42ba-a982-76629b0b6813" "37380fbd-bd10-46d8-b96e-fa79c12aaa54"
-			"37c7461e-0295-41c3-8b88-9bc0ff2d5213" "38f33bec-ec8d-49dd-8546-f5228109fe46"
-			"396ec558-d786-4bb8-8a28-f253d26db815" "398c5a0a-7673-40ba-9acc-f273ee5bd630"
-			"3d20a067-8bfa-4471-a9d2-4e6f2534bf9e" "3dba896c-5845-4769-bb25-cda59a414768"
-			"3dd1b0cb-69b8-40ba-a9b2-ff035c8265b4" "3e91a48b-6bc2-4615-8b5c-933540457729"
-			"3eb10939-bd99-432a-89b8-f9327119530b" "3ec6ceb8-86b5-4fdc-aee3-f4d69427af8c"
-			"40020843-79b3-40a7-9a6a-4e49927ae21f" "425e3e7b-3b05-4fb1-a6e3-cd6887c833a2"
-			"478d9572-32d8-405c-be27-4210827f5622" "4b939710-caa2-4a90-8282-891cb8844ece"
-			"4bdbd50d-1fee-4ae2-b457-2e11d2793d58" "4c35209b-ca1f-4d22-a9f3-7607ab0dc581"
-			"4ec1d839-d265-40de-b539-081b7abbc4fb" "5036d7de-b9ad-4e89-9342-899e8ebc6e14"
-			"51a56282-3f9b-4575-92e5-190d88f3ec46" "545ec89b-c65e-4e99-a7f8-0776f052fba0"
-			"57cae4e9-0f00-4e62-9101-c3fbacab6ad7" "5988f4c6-01fd-4df2-8f3e-587172f23cdd"
-			"5a879883-b7e1-485e-93f5-fc87da450d2a" "5baeae5e-e988-41dd-87d9-2bfecb7e2c8a"
-			"5bd62695-a0c5-4a17-af56-2294bf064257" "5c48a915-69f2-4e5a-95e9-33dd368eb430"
-			"62a3a389-17ed-465e-905b-d304af40dfc2" "6318fc38-f737-48c1-9859-a5b7a6380127"
-			"66d776ed-e28f-4b4a-b53c-ce93949a7309" "676cf607-3693-421c-94ea-41c1639dce1c"
-			"69bbadcd-b2a4-4568-8160-55377ea27d80" "6ac3905f-bd40-4253-9718-5ad909bc60f2"
-			"6ad4785e-a77a-47f9-9ebd-af85ea1d6181" "6af57b3b-3aa7-441c-b51e-3e55d045a6d8"
-			"6ba0cf45-e0cb-421c-b301-f78c276c1179" "6c0659ca-0912-474e-b1f8-5383702ca619"
-			"6f37ef86-45b1-48cb-9930-14eea1201fdc" "6f6eacd0-87d1-4a10-a58d-00cdec684104"
-			"6fcc56d5-e537-4462-a8ed-5a77d271b930" "71c5da30-70bd-4343-b567-da07bf85ca00"
-			"7263c63c-1461-4092-b1a6-77f28f7bcea6" "7376a997-0439-419e-9047-1ba0459692b3"
-			"75e33b3e-5027-4404-812b-6579b5a1d02e" "75e4a96e-62ae-44e6-8742-920d01a83988"
-			"77c7d795-bb6e-4b6a-9b1d-5c6402371373" "78d1a8fa-21eb-47d8-8337-c13f35619cca"
-			"7a894880-1fa6-434c-8cca-b29fcfd19c17" "7afba00c-fc02-4f4a-b791-98f1d0f13dd6"
-			"7b020172-732b-4c24-ab6f-b2e67fd43802" "7f0cda69-39f9-48bd-a59f-3e39aaf756c4"
-			"8000fe60-8360-414c-a650-95901bfe3819" "80089524-5175-4e3a-b987-98b63ac0eec9"
-			"80469674-537a-4b8b-8625-6d1397e50d9d" "80731d9e-21c3-4b53-baa3-3f2b616ae58a"
-			"823a4549-9c8d-47e5-a712-371d6f43a16c" "840035e8-b854-4e76-856b-196c0dff4927"
-			"85a58c1d-a165-448c-b583-b0f74d6eaefd" "869c5652-50da-4410-92ce-8856286c8c1c"
-			"8824dc91-9911-457f-9660-22fbae468049" "89f9e54b-c683-485e-a6f2-63d003158c78"
-			"8aa43521-e451-4f87-9c9a-59f19e6e623b" "8b15dd68-48f1-4b66-9a4e-8f8e8ebcfed7"
-			"8b505c36-4124-4588-88b1-61a57e0575a5" "8d0be426-c158-4f53-9117-0004c420d96d"
-			"8d8561a8-33eb-41e4-9720-62405136f031" "9134033d-fcd6-47a3-be8f-dfb687b4a47c"
-			"91e0957e-3a6a-47dc-82e2-f90f92718ea4" "9218fe4f-b35b-49e3-be0a-2e934c4b0969"
-			"931c9c03-fd1e-4e45-a5cd-16d9fce91645" "933527be-8d23-4652-8d29-4d342de851eb"
-			"938d002f-a674-4466-969f-a8f0730a0f9e" "93c1ec25-1cc2-4ac0-b3c7-42fddb1bae86"
-			"9449f17d-d416-48b6-8bd1-02563b734bcf" "97192e48-03b1-4bc0-bc0a-7fc349742b98"
-			"9798334c-8348-4501-ba91-0e58273a53cb" "97b0f537-6c63-4fb8-b1c2-84cb355899de"
-			"98e167d4-1a0b-4ac7-a6a4-72e6a202d16c" "99de6912-af62-4b08-86c2-be4a52a6e881"
-			"9ac83146-bdd9-4006-a068-e2c5160ec94d" "9b3ae032-fb5f-410b-a618-d1ea56827828"
-			"9baa8d29-08a7-4979-a08b-2f0cda866781" "9c403869-e387-4593-b919-351c03375df8"
-			"9cb71b01-3ae2-4ee7-ab8a-e6d20219689c" "9cd63a60-0f99-476a-9b3d-74978916cba2"
-			"9f46702b-7be4-4d88-9c7a-678717492aa9" "a099cc72-1c4b-4ce6-9e09-c9d6a54a2bf4"
-			"a16a4a65-1f41-4fc8-a259-a1d8df2b38df" "a2e6d3bd-a0bd-4b60-af1e-8e6e0fd04c97"
-			"a304a763-e2d5-4aad-a860-85dc659890f8" "a426938d-77bd-404b-9165-236651ff1ec7"
-			"a52421d3-f0f4-40f1-8be0-479a00203f5f" "a6b756f2-0a4e-4739-a59e-475563b0b4c9"
-			"a7ff8731-a394-45c5-a59f-214679d7ba3e" "a9ac82b4-3671-4f65-9a70-45235d9367ba"
-			"aaa0663b-03b9-43f6-871d-1cff1e56b3ee" "aadae198-db84-40c5-80ee-3a9a43268096"
-			"ad53e041-4792-4d7e-b962-677d0a92bf6d" "b08abb7a-14fc-47c8-9e30-2d47c3f18ebf"
-			"b157a2f5-bef0-485a-9620-42d630e568ae" "b2d0c45b-543c-46f9-9916-5417c9026f91"
-			"b4378401-7fde-4008-afcd-62167b918233" "b56bec85-e92c-4864-a851-3cb28dc8be84"
-			"b69e4575-40af-442d-a4de-1c009c458f93" "b9d076c8-6c97-404c-bcea-fd988a966a63"
-			"ba45f933-ad12-4ecf-a103-5ec0f427ad19" "bb7d81c6-4338-4896-9a5f-9125354d1ef3"
-			"bc65ba45-ff30-4038-a878-a232f888e57e" "bf74db31-209d-42d0-983f-e8f4ae3b470f"
-			"c0662c58-3ff0-48a7-96ca-9ffcf95a532c" "c07037f5-ddfd-48fc-b51d-f5ed626194c5"
-			"c0f0eccb-ec3f-4d04-aa5c-8ed0f6ce189f" "c32ff10f-89e8-4626-8e56-bbd8e1d8e906"
-			"c3483651-67af-46cd-97f2-8f482d0d8978" "c49cd9c6-e917-4efb-a364-8f7b7b5232ca"
-			"c5b04394-1d02-43d1-9e28-35cd4f6c3203" "c5ca003e-fe2c-4a1c-b429-b5c8fd95562a"
-			"c60bc49f-e18e-4dcc-a0bc-69e4fdac23f3" "c744fbae-8b2c-4e60-bafa-8a7c00985701"
-			"c83d01f0-6f66-4750-a239-e8531e2f9fec" "ca0354cb-c901-4380-be0d-73e3838e4c0c"
-			"cc62f379-c275-4b37-9d83-5878c6bd0234" "cc8f6ba3-4ba7-4951-8f0d-64dd52bc1abe"
-			"cd3bb3cd-41f9-4eb4-8724-c4217349b974" "cfa6b6d4-0b49-458f-b276-868998ffc68e"
-			"d08682a2-fe10-4891-ac23-ed9d1a10246c" "d246774a-c6b5-464d-865a-cdca69116f2d"
-			"d248fce7-395e-4c8e-961d-9b8a9cceb7a4" "d2684095-cb9c-4bb8-99e6-79d2a5c3424c"
-			"d298ff00-86e2-4cf9-8e06-06c6bd7c6465" "d3f84fe6-26a4-4add-8411-f12845b98cf5"
-			"d5f2f8b3-4ea4-4946-8a7e-698ae565641b" "d6ce8cdb-8d4f-4943-b77d-d7b3780fce43"
-			"d7b45e92-6ca0-440f-939a-596d9d7897e9" "dd7a379a-d309-47fc-ad1e-0fc9856974a4"
-			"dfaa03b1-055b-4fe2-81f3-cd31a3c081a7" "dfcb77eb-f71e-476c-9157-8098a0f78cb9"
-			"dff356d0-5af6-42c5-a54c-22bac71e34c4" "e0cf91ee-36ad-44d4-8a21-a72e6365661a"
-			"e14fd6c3-cc15-4eed-9bf7-d2c4e95695d0" "e2b0fd58-36d4-4ad2-add5-404316c4ed95"
-			"e4abe8e0-8b67-4eff-ba1e-39734c4641cc" "e70bf60f-2d42-4b3a-9986-9112314098a1"
-			"e94c75cc-c500-4b69-b136-61dbc52b85ea" "eb8810c8-d5f4-4256-9d42-300cc42471d3"
-			"ed4ce783-eda1-4e3f-92f0-010d810c3fc3" "edacc332-6aa7-4117-a4dd-a071ad6dba2f"
-			"ee8b7ad3-d1dd-4c4c-af5d-7dd10958c2dc" "f04c0d4f-10cb-4b1e-b457-1607a0065db4"
-			"f0bb7fc3-ba8c-4565-bd1e-b51f67f258d1" "f0c319f2-6760-481a-936a-21b6fb29ca67"
-			"f0f6256c-9841-4035-b50f-f5ce61907ac5" "f499450f-12fd-42b6-8990-faa53e136c60"
-			"f6be39b9-4f13-4868-9f38-1dd5f1e93177" "f727e5c0-1b4b-4a96-8933-c2d31fb67891"
-			"f901df27-9f4f-4e62-a962-b72e5f175df1" "fa3e7878-1636-4f63-aea4-f0bf6b0b754a"
-			"fabdb4e7-0e70-4016-841a-fee16795828c" "fb2d3588-54f2-46d7-9363-7776f29ef153"
-			"fdbab942-46f7-4967-8646-565b2776d366"
+		(members "01868fb5-dcc8-4ad3-a5eb-9a647877260f" "019d9a23-ea85-4fae-bc6c-ee6ab6288240"
+			"0236fed6-4264-41a0-af23-8c3862bf2f50" "029d9597-6389-4b51-a326-065970f50423"
+			"02db8638-a635-4e09-a9cc-ab178a6ee1aa" "0451d718-6a97-49d9-a8e9-a33777ff88c7"
+			"05b96a63-f431-4908-8979-d84c2bca3619" "09491f05-3f1f-4394-8b3d-3d9bed1fcbf5"
+			"0b9001a7-5d2d-44aa-9ab5-87c9da955bf7" "0b9c06df-58e9-4061-b0cc-9d66ec12146e"
+			"0bd655fe-c095-4a70-ab0b-37e2ee1a2356" "0be85480-b5bc-4597-97f7-07afe06d5aaf"
+			"0d493058-dc5a-4b6b-8334-442ad0e44020" "10f169a0-df20-401b-afd7-cd473c1d75d3"
+			"12013e74-b113-483f-9dde-efef661531fc" "132dca8d-20a4-415f-98cd-3f7d802a44cd"
+			"148c440d-5372-4708-8e7d-e7bb78154e78" "154285de-7455-4cf9-8c0e-83ee927f9ce4"
+			"156e4c49-3877-4b26-b3da-f1067949d32c" "1a7adcfd-66df-437a-b73b-de2f6b70cf34"
+			"1a88497a-3418-474f-9c81-0334be0147c9" "1cad8769-2915-48fa-8986-4fa20a674ea5"
+			"1cd95cd7-d6c1-427c-bef5-c09c1d9769bd" "1eab73a9-2664-414d-ac5f-9324d4612264"
+			"201ceffd-1d9e-4c9f-91b9-599940484ae5" "203030f1-daaa-4b23-af93-57aae887335c"
+			"2286930e-69c9-41e8-908a-347f1bebf101" "23b2f1dc-f331-44e9-a501-84680d143136"
+			"25aa5d27-7a8b-4be9-9076-cf7b2e70eec7" "276b1924-bc20-4e83-8f39-8bb8b2928131"
+			"28ff1ced-f611-4c02-bf49-ce87e9f8e9b9" "2a9534db-2b69-403d-874c-58cd551515df"
+			"2b886abd-b686-4265-b927-e647d61e7445" "2ec6e334-f959-4b5a-bb03-fc00859026b6"
+			"30ef8464-7b68-4a60-a025-0c5e542e377f" "316fd6dc-eb4b-42d7-b51a-b1f7a27badfd"
+			"33b7a431-6890-4317-b0f0-222365d2edb6" "367262de-c13c-4b51-8fb5-957351251eba"
+			"377fabba-f8a4-4b54-8f79-f1350d489c38" "38228260-90c6-4bc5-8601-117ddf739f3f"
+			"38b4223e-42b1-4249-93c3-fd85d78f1d3f" "38ed7381-40d6-429f-953f-e3d03bd064c9"
+			"3989d939-0f5d-4fe1-bc42-57f93b1f6ed3" "3a0e57e5-ab7e-4114-9821-5958c01224e4"
+			"3aff48f8-2404-420e-8bd6-47353b445046" "3b49ca22-70d0-437e-b190-dd0f8feb1269"
+			"3bf31634-a32f-4589-b052-b636b8d27975" "3c3ce395-f73d-4ff6-9d36-9bea93ad5699"
+			"3c74545a-0599-40c9-8145-31549165b043" "42623386-6537-4f07-9fb1-77c124c1b0bd"
+			"44c49c55-0e94-48e1-b85b-9ff77de4a0a2" "466b2037-fcc6-4861-871b-e2ba558b5ab9"
+			"498711e8-57a0-4356-8de3-fd6ba07bdc31" "49b730f6-b070-4e5e-b07e-d01c9c9fef59"
+			"49c4d19d-e8e5-4475-8243-2d64a7db651a" "4a8734c4-e2dc-4752-ad43-ab1b68465a3f"
+			"4abddb95-8cec-4de3-bfa4-f138af342337" "4b12bc4c-2052-4507-9b11-46fd332212b8"
+			"4c499d38-cd19-42d4-9f11-c6ca85f2abce" "4d5818af-18cd-472a-bd76-1c735b403f83"
+			"4daf6859-83af-4713-b517-f9b35cad917b" "51928e04-b7c2-43f6-ae27-ed499c62343e"
+			"53740edf-1f0b-4cfd-b723-c352ce4533b5" "566121da-e9d0-4b51-aec0-d9562b21fe3a"
+			"5712e67e-4930-4b87-9275-bf121a4c7173" "5c51faff-c380-4f9c-b96f-fa3155fb084d"
+			"5cfef520-cad5-416d-9a3c-42ca1b389022" "5f0526d3-82db-4b23-86af-f116672c36f8"
+			"6041c816-3f30-4945-8f47-71fda67c2ce6" "62228a91-ba52-436f-a6dd-c7f4168e950e"
+			"64528873-fe24-447d-a1b0-9e00dec2d4ff" "64764f54-a586-4bba-8035-cb8119aeb416"
+			"655a3670-b01e-4109-946b-d29f9856686a" "66df4001-77f1-41d7-93c5-819d70e14e43"
+			"67ee1761-c8db-4e53-97b3-6119f7f6806a" "688eb8c1-09a1-40b9-a3f4-6c3915be6fb1"
+			"69179643-2182-4e7b-a17b-1dd0fb925c9b" "6a8351d8-c6be-4cb4-b722-3347193e35ca"
+			"6a86e9b0-8b2b-4d4e-a63e-f2ff00f7345c" "6fdb5652-1cbb-4e30-b53f-7e79d0583052"
+			"71b6f900-6e8c-462f-a0e5-a4a7dd7f5bd3" "72114c6b-1145-4ce2-bff1-8c902f6d65c3"
+			"73553ca9-9b27-4c00-8440-7222b585d212" "756f401b-c96a-4f09-b5d8-e19d8e67ea9b"
+			"768750b6-9a03-4e57-9c04-c30c7d6e8ece" "76956d8e-470e-499e-883c-952bbbef5491"
+			"76cc44be-236f-4075-899e-08e87673858f" "78e647e9-71f3-48ae-847a-6c7729d895a0"
+			"79b6cb8c-7626-4c2d-8c22-c32162b885e2" "7ab740ec-d5c9-45f9-9f1b-041f3e1e173b"
+			"7b0f3abc-c731-45cf-b667-7bf5bd220204" "7c5eea31-0af6-4520-90e2-dc92b0ad1972"
+			"7ef0d62d-2efa-490b-b755-ff2f3cdb7cc9" "7f0d2265-9525-48dd-a508-728a8f834f08"
+			"7f7d6d46-cada-47cd-9e52-f5da749f8dc9" "7f944d7c-761c-4313-8e87-11513267fdd3"
+			"7ff1611e-95f6-4bfe-8a11-3f78c2cf5216" "811e21dd-95ee-465c-951d-6e61ec2918ab"
+			"82eed51f-5313-476f-a6f8-928d36e0e764" "88d0a86a-19e3-4b1d-aeca-365f357f9c40"
+			"8955fb17-a1d8-4a3a-9824-ffa24bbaaf75" "8ecbaa23-cb29-4a79-831d-bf64ed896200"
+			"912d88ef-ef3f-4453-8e53-9689c16cd625" "912ddb47-292d-43ae-b38b-b2bd6d52419d"
+			"91a1a9d4-94b9-4e39-97c6-605e4ac4b0ec" "9285783b-3d0f-441f-97c1-d0ddea340024"
+			"92a3c65a-71cd-473f-ab9f-537175469b11" "9347d1eb-5e78-4074-bf52-ab5d5ede1458"
+			"95112d88-915a-492c-aec0-4953177806c0" "96cf30e2-125c-4375-bf75-696a79d3385c"
+			"97c7f106-99f6-4644-bde2-e1b2dcca4e57" "97cc1a89-e6ef-4128-8e94-5d4b8eff6c03"
+			"9c5dda08-1bd2-454b-9708-af05c6cc135d" "9cbf40f2-a400-4a60-9b4a-bd0ef7261063"
+			"9d3dd67a-cbe9-486e-8213-41fba654cc6c" "9e5a392b-bec1-4ae7-b232-872c9d78052f"
+			"9e717f10-361b-468a-ade6-7c306e4d2f89" "9ecc6137-1820-44d2-bae2-62a62522d1e2"
+			"9eda79a9-5162-426f-90e3-9b76bea88d2f" "9ee3f8ab-8443-4ff5-a77f-9e89fa8a7511"
+			"9f83164c-0bc3-4862-b08d-6570df5bba11" "a0010690-ecae-47dd-8e7a-44b844cafab2"
+			"a0487754-6da6-4a6f-8b91-f9d5e285cb4d" "a197cff5-46ab-46ae-b91f-75b0cd5c0e47"
+			"a1a4a8a4-e667-462c-90f8-13b8bebbb648" "a3f46a69-3c81-4e74-86d9-eefa64e32ab5"
+			"a555e726-034a-418e-9408-87fc70895b16" "a61906c1-8e6d-41d0-bfe0-04efa604f1c2"
+			"a69e11eb-7135-4490-848e-94113cb61816" "aa505aa6-c2c8-42b2-a492-240cba796d44"
+			"ab048a22-61f0-46ec-a404-631e714a60a0" "abe1c333-a921-4625-99d2-250bca86b9d5"
+			"ad22ff10-d609-4b53-9544-104ee5f6f456" "adb53c41-0f6a-4329-9e4f-219a6d776974"
+			"addadffe-6a5a-4470-a4f0-cdfdb20d805b" "aeb74849-aee1-46f1-bcc0-083c4d56e69c"
+			"aed72fb4-471a-43b9-bc50-3f67c20bd11c" "afae52fc-a390-48d1-bf61-0fc6535b0509"
+			"afc06b2b-32b5-4281-8258-3fe8bfb30b78" "afe10ce5-7ce5-4a38-8af1-d58657c0a2bf"
+			"b01be794-d34b-4f88-a527-6abea93a9dd8" "b1ce6806-c094-4d8e-a2c3-9c4d0341d4f7"
+			"b29dfda5-4a67-44af-8aaa-1cfd9ca0bac3" "b2e27dc7-2069-4196-a725-31d008e1c2b9"
+			"b6b8bcac-2593-47d1-a267-1c099f79975b" "b75f0d9e-2466-4fee-98c6-2c813b547928"
+			"b883ac69-46f4-4785-9d5d-bc85c8fbe8e4" "ba1baf1b-50bd-4a84-8153-bb150b515fac"
+			"bade6626-dec8-4228-914c-b5919f20efec" "bb6b8713-86d7-41a5-9cab-ba096995a8b8"
+			"bd07f8f5-dc08-4473-984a-c29d00bc0346" "bdeb70a8-127f-405b-b459-3d194a66368c"
+			"be35cd2d-83aa-429a-bfd4-c4d68639fdf3" "becea852-4915-4cce-a620-5fca04bd7161"
+			"bfe8272a-d446-4b12-b4f3-31b6786579f8" "c0673397-da46-4a3c-bb02-1c81f50af982"
+			"c262d90b-9534-4dd8-9a96-2732db2b17b2" "c2af95fd-16f9-423d-be5a-04af93eb0986"
+			"c3352b5f-d404-4f65-b00c-33fb8363f0bf" "c72a8b56-df8f-41bf-bcc5-60dd68fe82db"
+			"c8034e76-5ff5-4145-aeab-de22590b83f4" "cb618867-7f72-44d5-9414-c9d6a18a7b6d"
+			"cbac3382-ac6f-4666-9ad0-4c4020f5e0a0" "cd5af7a0-4648-4a60-9a87-1a4cd64f3575"
+			"d13e30c6-6a98-479e-b3d8-938d6e3463aa" "d18ca102-c68b-4b8c-81dd-004961938c40"
+			"d2a2fcca-0139-45e0-98cd-909f7b9ff5ea" "d3b23662-8d64-470f-8326-13b7e4d9caa7"
+			"d491959a-ee60-4a30-8072-b92b3ae3fe8d" "d53cbdf8-570e-44ca-a930-e504fe6ec2f5"
+			"d717d9da-6ccd-40bc-bcd2-340690cbbe2d" "d742bb58-e718-441c-bbb2-602bba3e112d"
+			"d830a74d-dd37-4bac-98dc-e7cce61ab1ab" "dadb042c-9a8f-4e7b-9b17-e5b9cac997d1"
+			"db59fa37-5f38-4297-8882-73ba248dee01" "dd423cd9-586e-4a3b-b988-0ac47c286b65"
+			"dde850af-5ba6-44bb-824d-23950584abae" "e0044492-5165-4b68-a4b9-0ff678722d26"
+			"e0444256-6e76-460a-8755-df4178b6839c" "e079b28e-7947-4e10-a29f-559f7eb04245"
+			"e0df7d47-4ac4-4adf-9628-4bf2c12dc748" "e0fc350c-5fb3-40b7-9071-4713ec04fb93"
+			"ec1e6243-beed-4a2a-a1a9-97e7b5146475" "ec53b20a-56e3-45c6-996d-5ba4fcfa826b"
+			"ee34d27d-952a-4379-a066-52f45e8eb2e3" "f09931a9-78e2-4724-ae01-ffedef4fb2fa"
+			"f1c346cf-5be4-4833-add4-1e594c35ee73" "f1eabf09-8a1f-489c-a5c9-f865b4cd872f"
+			"f3173f32-7df1-4148-a3f1-931b5f993832" "f37015cc-d49a-42ea-b9d2-a1c7c954de9b"
+			"f3b1495c-fe21-45a0-a633-37fc959a1a6d" "f40f6abb-7eed-46c2-b72b-98676daef40e"
+			"f667a176-aa2e-4a67-877c-150fe1d1bacc" "f8f3c3b2-b541-4f53-84c8-5bf864bd8f89"
+			"f8fbacda-0fc2-4ac9-a5d1-646898aa2c38" "f9587920-1685-461e-babc-cbec704bff1d"
+			"fa33289b-d1e5-4eff-b3f8-ad35e62de946" "fa441f4e-6497-41ed-9401-0540fbde5991"
+			"fa70d8ce-179e-45e6-8293-8efb56ff9a21" "fabf270d-5434-4859-98d7-cd4b2e18e2f3"
+			"fc3b5f6f-ac5e-4ba3-b5e4-3b91c611e179" "fc455de2-58ed-4e13-933f-e27be5ad0027"
+			"fcdae296-ad25-47e9-9795-70c7ad57e0b2" "fdea2361-6862-4f7c-ae18-ebf95c90e396"
+			"ffbbfec7-8337-440b-8c01-3f7dafa2c3ba"
 		)
 	)
 )

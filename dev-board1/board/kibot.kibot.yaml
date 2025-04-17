@@ -2,7 +2,7 @@ kibot:
   version: 1
 
 import:
-  - file: ../tools/kibot_config.kibot.yaml
+  - file: ../../tools/kibot_config.kibot.yaml
 
 # Uncomment during development and re-comment/delete when development complete
 # Failing ERC/DRC will normally break the build

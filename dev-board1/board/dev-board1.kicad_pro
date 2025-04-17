@@ -1241,6 +1241,9 @@
     ]
   ],
   "text_variables": {
+    "kb_buildno": "dev",
+    "kb_date": "2025-04-17T14:16:57Z",
+    "kb_version": "5a20af1",
     "rev": "0.0.1"
   }
 }
