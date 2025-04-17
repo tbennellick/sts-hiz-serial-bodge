@@ -15,7 +15,7 @@ jobs:
 
     strategy:
       matrix:
-        design: ["bfp2"]
+        design: ["dev-board1"]
 #        design: ["bfp2", "headbox"]
 
     steps:

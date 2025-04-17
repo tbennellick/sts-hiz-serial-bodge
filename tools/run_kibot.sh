@@ -22,4 +22,4 @@ mkdir -p ${OUTDIR}/${DESIGN}
 # --abbrev=0 returns the latest tag matching the pattern
 git branch -f kibot_latest_release_for_diff $(git describe --always --match "${DESIGN}/*" --abbrev=0)
 
-kibot -A -v -d "${OUTDIR}/${DESIGN}" -c "${DESIGN}/kibot.kibot.yaml" -e "${DESIGN}/${DESIGN}.kicad_sch" -b "${DESIGN}/${DESIGN}.kicad_pcb" $@
+kibot -A -v -d "${OUTDIR}/${DESIGN}" -c "${DESIGN}/board/kibot.kibot.yaml" -e "${DESIGN}/board/${DESIGN}.kicad_sch" -b "${DESIGN}/board/${DESIGN}.kicad_pcb" $@
