@@ -1,0 +1,42 @@
+kibot:
+  version: 1
+
+import:
+  - file: ../../tools/kibot_config.kibot.yaml
+
+# Uncomment during development and re-comment/delete when development complete
+# Failing ERC/DRC will normally break the build
+#
+preflight:
+   run_erc: true
+   run_drc: false
+
+outputs:
+  - name: "assy"
+    type: pcb_print
+    options:
+      drill_marks: "full"
+      scaling: 0
+      autoscale_margin_x: 40
+      autoscale_margin_y: 40
+      pages:
+        - sheet: "Assembly - Notes"
+          layers:
+          - Edge.Cuts
+          - User.Eco1
+        - sheet: "Assembly - Front"
+          layers:
+          - Edge.Cuts
+          - F.Courtyard
+          - layer: F.Fab
+            plot_footprint_values: false
+        - sheet: "Assembly - Back"
+          layers:
+          - Edge.Cuts
+          - B.Courtyard
+          - layer: B.Fab
+            plot_footprint_values: false
+          mirror: true
+        - sheet: "Assembly - USB Cable cut/strip"
+          layers:
+          - User.1
