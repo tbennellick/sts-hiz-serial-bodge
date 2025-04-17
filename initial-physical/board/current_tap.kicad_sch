@@ -1,0 +1,813 @@
+(kicad_sch
+	(version 20231120)
+	(generator "eeschema")
+	(generator_version "8.0")
+	(uuid "5a5ea947-02bd-461e-a522-7e0c33b5aee6")
+	(paper "A4")
+	(title_block
+		(title "STS324DTM-BFP2")
+		(date "${kb_date}")
+		(rev "${kb_buildno} (${kb_version})")
+		(company "Stowood Instruments Ltd")
+	)
+	(lib_symbols
+		(symbol "sts-bfp:20279-001E-03"
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 8.382 -0.762 0)
+				(do_not_autoplace)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Value" "U.FL"
+				(at 4.826 3.302 0)
+				(do_not_autoplace)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Footprint" "0sts-bfp:MHF I_RECE_IPX"
+				(at 38.481 -14.859 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 40.513 -22.733 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "MHF I RECEPTACLE"
+				(at 7.62 -16.51 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "DK_SPN" "5378-20279-001E-03CT-ND"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer" "I-PEX"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "MPN" "20279-001E-03"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "20279-001E-03"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "LGA-14L_2P5X3X0P86_STM LGA-14L_2P5X3X0P86_STM-M LGA-14L_2P5X3X0P86_STM-L"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "20279-001E-03_0_1"
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 4.572 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 -2.54) (xy 5.08 -1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 3.302 -0.508)
+					(mid 5.302 -1.808)
+					(end 6.858 0)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 5.08 0)
+					(radius 0.508)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 6.858 0)
+					(mid 5.3021 1.8083)
+					(end 3.302 0.508)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "20279-001E-03_1_1"
+				(pin passive line
+					(at 0 0 0)
+					(length 2.54)
+					(name "In"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -5.08 90)
+					(length 2.54)
+					(name "Ext"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "sts-bfp:R-TC-0805"
+			(pin_numbers hide)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(property "Reference" "TC"
+				(at 0 2.032 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Footprint" "0sts-bfp:BEL_TC_NOPASTE_0805"
+				(at 0 -1.778 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "R-TC-0805_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy 2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 2.54 -1.016)
+					(end -2.54 1.016)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R-TC-0805_1_1"
+				(text "0805"
+					(at 3.81 0.762 0)
+					(effects
+						(font
+							(size 0.508 0.508)
+						)
+					)
+				)
+				(text "DNP"
+					(at 0 0 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+							(color 255 0 9 1)
+						)
+					)
+				)
+				(pin passive line
+					(at -3.81 0 0)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+	)
+	(junction
+		(at 125.73 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "09b97854-14b2-4d44-8cff-fd3966b05364")
+	)
+	(junction
+		(at 149.86 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "315cebd6-0139-4400-add4-7372e11cbc1c")
+	)
+	(wire
+		(pts
+			(xy 135.89 96.52) (xy 149.86 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f0ab386-7684-4794-a73e-89488629faa0")
+	)
+	(wire
+		(pts
+			(xy 125.73 91.44) (xy 125.73 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f711262-3d2b-4f86-9d16-c5d1c9c98f2f")
+	)
+	(wire
+		(pts
+			(xy 138.43 80.01) (xy 149.86 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c269987-7f95-41db-ac95-4e297757e386")
+	)
+	(wire
+		(pts
+			(xy 110.49 80.01) (xy 125.73 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ed0be3a-582c-45f7-adb8-2545c70b6741")
+	)
+	(wire
+		(pts
+			(xy 149.86 80.01) (xy 149.86 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6882c0ec-bdf9-4b9c-a61b-60b7653bb91d")
+	)
+	(wire
+		(pts
+			(xy 149.86 80.01) (xy 162.56 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6fa627eb-ae06-48dc-93e0-1381d0efb854")
+	)
+	(wire
+		(pts
+			(xy 130.81 91.44) (xy 125.73 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "754289e3-8d36-449b-8a5b-57d7e960c625")
+	)
+	(wire
+		(pts
+			(xy 125.73 80.01) (xy 130.81 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e5152a6-03ef-4677-924c-63292683c4e9")
+	)
+	(text "Current tap"
+		(exclude_from_sim no)
+		(at 179.07 173.228 0)
+		(effects
+			(font
+				(face "KiCad Font")
+				(size 6.35 6.35)
+				(thickness 1.27)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "69040828-e37b-4174-a7d2-7084e36fcfa0")
+	)
+	(hierarchical_label "IN"
+		(shape input)
+		(at 110.49 80.01 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8e6a8dd5-8a2a-4b18-95e5-01727aab2616")
+	)
+	(hierarchical_label "OUT"
+		(shape output)
+		(at 162.56 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bf94b1af-defb-4977-82f4-26097d42b12e")
+	)
+	(symbol
+		(lib_id "sts-bfp:20279-001E-03")
+		(at 130.81 91.44 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "09f3e40f-3e5a-41c0-8582-8fb1ac5367bf")
+		(property "Reference" "J45"
+			(at 139.192 92.202 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "U.FL"
+			(at 135.636 88.138 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "0sts-bfp:MHF I_RECE_IPX"
+			(at 169.291 106.299 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 171.323 114.173 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "MHF I RECEPTACLE"
+			(at 138.43 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DK_SPN" "5378-20279-001E-03CT-ND"
+			(at 130.81 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "I-PEX"
+			(at 130.81 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "20279-001E-03"
+			(at 130.81 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "AltOK" ""
+			(at 130.81 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "9b71de43-b1dc-42e9-aee9-0497ff4aa3e2")
+		)
+		(pin "1"
+			(uuid "6a33ba32-fcd7-4425-861e-b1eb0dc2459b")
+		)
+		(instances
+			(project "bfp2"
+				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/f62551aa-5a2c-4f82-91f5-b571eef3762d/0c04588f-a4f8-4e1b-b41f-a5b1f167d78d"
+					(reference "J33")
+					(unit 1)
+				)
+				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/f62551aa-5a2c-4f82-91f5-b571eef3762d/13aa88c6-cbc3-4b14-ab5b-6f4f68f24f2d"
+					(reference "J43")
+					(unit 1)
+				)
+				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/f62551aa-5a2c-4f82-91f5-b571eef3762d/158f2e11-b76b-4d8f-ac82-2d8947d41f80"
+					(reference "J31")
+					(unit 1)
+				)
+				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/f62551aa-5a2c-4f82-91f5-b571eef3762d/2fc9bab5-acba-440b-b6f9-03e5de57e7f3"
+					(reference "J35")
+					(unit 1)
+				)
+				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/f62551aa-5a2c-4f82-91f5-b571eef3762d/40be14e6-0544-4dd5-9e9c-ff724cabd166"
+					(reference "J38")
+					(unit 1)
+				)
+				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/f62551aa-5a2c-4f82-91f5-b571eef3762d/4611a6f5-e926-44bc-b92d-16c1f6310bde"
+					(reference "J34")
+					(unit 1)
+				)
+				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/f62551aa-5a2c-4f82-91f5-b571eef3762d/5eba6b5d-e1d3-45e4-964c-27e7da01163c"
+					(reference "J41")
+					(unit 1)
+				)
+				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/f62551aa-5a2c-4f82-91f5-b571eef3762d/6611c067-35cd-42e5-9a34-ecff181caad5"
+					(reference "J32")
+					(unit 1)
+				)
+				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/f62551aa-5a2c-4f82-91f5-b571eef3762d/6ac8a0d6-8a14-4800-80b9-f2c72b6f9f67"
+					(reference "J13")
+					(unit 1)
+				)
+				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/f62551aa-5a2c-4f82-91f5-b571eef3762d/6b4cd525-832e-46dc-a241-cf4a64236a8b"
+					(reference "J45")
+					(unit 1)
+				)
+				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/f62551aa-5a2c-4f82-91f5-b571eef3762d/714c7162-3352-4e81-b804-168303728c5c"
+					(reference "J29")
+					(unit 1)
+				)
+				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/f62551aa-5a2c-4f82-91f5-b571eef3762d/7ebf352b-0776-4589-886a-d694be2f4861"
+					(reference "J44")
+					(unit 1)
+				)
+				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/f62551aa-5a2c-4f82-91f5-b571eef3762d/7f70d950-ecd3-4d06-b15f-de9e424dbfc4"
+					(reference "J40")
+					(unit 1)
+				)
+				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/f62551aa-5a2c-4f82-91f5-b571eef3762d/87eb4309-b45f-47eb-9fbd-ff0233bd22cd"
+					(reference "J36")
+					(unit 1)
+				)
+				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/f62551aa-5a2c-4f82-91f5-b571eef3762d/acc8ac7d-331e-4c01-b5e9-5349e0b167ac"
+					(reference "J39")
+					(unit 1)
+				)
+				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/f62551aa-5a2c-4f82-91f5-b571eef3762d/b72e73c3-8bcb-4672-82c4-31e873ccadb9"
+					(reference "J46")
+					(unit 1)
+				)
+				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/f62551aa-5a2c-4f82-91f5-b571eef3762d/bbe21c95-cd7a-414e-be69-abfcbb7961e8"
+					(reference "J42")
+					(unit 1)
+				)
+				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/f62551aa-5a2c-4f82-91f5-b571eef3762d/e985b7f3-abbd-4772-b41a-8bd54a9ce030"
+					(reference "J37")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "sts-bfp:R-TC-0805")
+		(at 134.62 80.01 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a935bf0a-277c-4d12-b4be-150fdc8822f6")
+		(property "Reference" "TC244"
+			(at 135.6975 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R"
+			(at 134.62 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "0sts-bfp:BEL_TC_NOPASTE_0805"
+			(at 134.62 81.788 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 134.62 80.01 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 134.62 80.01 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "AltOK" ""
+			(at 134.62 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "988d5c23-31d8-46c6-839b-c8bbf86895a6")
+		)
+		(pin "1"
+			(uuid "fc8ba8f2-faa5-4e8a-9f90-3476955f462e")
+		)
+		(instances
+			(project "bfp2"
+				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/f62551aa-5a2c-4f82-91f5-b571eef3762d/0c04588f-a4f8-4e1b-b41f-a5b1f167d78d"
+					(reference "TC232")
+					(unit 1)
+				)
+				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/f62551aa-5a2c-4f82-91f5-b571eef3762d/13aa88c6-cbc3-4b14-ab5b-6f4f68f24f2d"
+					(reference "TC242")
+					(unit 1)
+				)
+				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/f62551aa-5a2c-4f82-91f5-b571eef3762d/158f2e11-b76b-4d8f-ac82-2d8947d41f80"
+					(reference "TC230")
+					(unit 1)
+				)
+				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/f62551aa-5a2c-4f82-91f5-b571eef3762d/2fc9bab5-acba-440b-b6f9-03e5de57e7f3"
+					(reference "TC234")
+					(unit 1)
+				)
+				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/f62551aa-5a2c-4f82-91f5-b571eef3762d/40be14e6-0544-4dd5-9e9c-ff724cabd166"
+					(reference "TC237")
+					(unit 1)
+				)
+				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/f62551aa-5a2c-4f82-91f5-b571eef3762d/4611a6f5-e926-44bc-b92d-16c1f6310bde"
+					(reference "TC233")
+					(unit 1)
+				)
+				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/f62551aa-5a2c-4f82-91f5-b571eef3762d/5eba6b5d-e1d3-45e4-964c-27e7da01163c"
+					(reference "TC240")
+					(unit 1)
+				)
+				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/f62551aa-5a2c-4f82-91f5-b571eef3762d/6611c067-35cd-42e5-9a34-ecff181caad5"
+					(reference "TC231")
+					(unit 1)
+				)
+				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/f62551aa-5a2c-4f82-91f5-b571eef3762d/6ac8a0d6-8a14-4800-80b9-f2c72b6f9f67"
+					(reference "TC13")
+					(unit 1)
+				)
+				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/f62551aa-5a2c-4f82-91f5-b571eef3762d/6b4cd525-832e-46dc-a241-cf4a64236a8b"
+					(reference "TC244")
+					(unit 1)
+				)
+				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/f62551aa-5a2c-4f82-91f5-b571eef3762d/714c7162-3352-4e81-b804-168303728c5c"
+					(reference "TC220")
+					(unit 1)
+				)
+				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/f62551aa-5a2c-4f82-91f5-b571eef3762d/7ebf352b-0776-4589-886a-d694be2f4861"
+					(reference "TC243")
+					(unit 1)
+				)
+				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/f62551aa-5a2c-4f82-91f5-b571eef3762d/7f70d950-ecd3-4d06-b15f-de9e424dbfc4"
+					(reference "TC239")
+					(unit 1)
+				)
+				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/f62551aa-5a2c-4f82-91f5-b571eef3762d/87eb4309-b45f-47eb-9fbd-ff0233bd22cd"
+					(reference "TC235")
+					(unit 1)
+				)
+				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/f62551aa-5a2c-4f82-91f5-b571eef3762d/acc8ac7d-331e-4c01-b5e9-5349e0b167ac"
+					(reference "TC238")
+					(unit 1)
+				)
+				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/f62551aa-5a2c-4f82-91f5-b571eef3762d/b72e73c3-8bcb-4672-82c4-31e873ccadb9"
+					(reference "TC245")
+					(unit 1)
+				)
+				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/f62551aa-5a2c-4f82-91f5-b571eef3762d/bbe21c95-cd7a-414e-be69-abfcbb7961e8"
+					(reference "TC241")
+					(unit 1)
+				)
+				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/f62551aa-5a2c-4f82-91f5-b571eef3762d/e985b7f3-abbd-4772-b41a-8bd54a9ce030"
+					(reference "TC236")
+					(unit 1)
+				)
+			)
+		)
+	)
+)
