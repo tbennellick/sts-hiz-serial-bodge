@@ -4606,7 +4606,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "0sts-bfp:varta-easypack-xl"
+		(property "Footprint" "0sts-bfp:varta-easypack-xl-batt-only"
 			(at 145.542 161.036 0)
 			(effects
 				(font

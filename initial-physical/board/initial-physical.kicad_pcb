@@ -28604,7 +28604,7 @@
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.SilkS")
-			(uuid "8ca86d55-bc17-4c85-90b6-68ed6e9669cf")
+			(uuid "ee111e51-7e59-40fb-9b41-ade598004e37")
 			(effects
 				(font
 					(size 1 1)
@@ -28616,7 +28616,7 @@
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
-			(uuid "ea231e3e-ab0a-40a7-896f-80b785368fb4")
+			(uuid "de6cf44b-dba2-46a6-81ea-7f2526d0dcc5")
 			(effects
 				(font
 					(size 1 1)
@@ -28628,7 +28628,7 @@
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1c2fd519-5324-4aa9-acb4-a75835c78ff8")
+			(uuid "5f77ebb0-03fa-4f7c-9ae2-468af526a643")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28640,7 +28640,7 @@
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "59cad496-09ab-42bb-bf6c-4b41d5fc56cf")
+			(uuid "63786628-0654-480f-ae10-fccb38ccc682")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28652,7 +28652,7 @@
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8e75cb69-eb33-4c27-8904-c596aa97d049")
+			(uuid "114987d5-a217-4fa8-bbd3-411373082a75")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28665,7 +28665,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c5aef892-85fe-4eae-82f0-76083217bd04")
+			(uuid "2456c1c6-eb36-4f4f-859b-31ecf5bedcaa")
 			(effects
 				(font
 					(size 1 1)
@@ -28678,7 +28678,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f573d290-8bcd-48cf-97cb-f0411bec63bd")
+			(uuid "dd96087d-ab3c-4318-b3b6-6c1d479b5b8b")
 			(effects
 				(font
 					(size 1 1)
@@ -28691,7 +28691,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "de734c27-412c-4e2c-9490-606091c09b47")
+			(uuid "09f701f1-3d4b-44d4-ba44-a41b8081e72c")
 			(effects
 				(font
 					(size 1 1)
@@ -28704,7 +28704,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "439b1db9-7ed0-4b1c-9117-0a68f49fda0f")
+			(uuid "c3a6a62a-a9e4-4fec-9b3f-2f3401f4ac87")
 			(effects
 				(font
 					(size 1 1)
@@ -28725,7 +28725,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "0052c2f6-749a-4146-acaa-ec43e3aa4d5d")
+			(uuid "f3e6d239-ba11-4290-b0f8-b9330b921209")
 		)
 		(fp_line
 			(start 1.6764 -1.116782)
@@ -28735,7 +28735,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "5880efb8-e6f8-43b4-add6-6bc1cc7f5b66")
+			(uuid "d4040693-5d08-4d29-986a-23468736947d")
 		)
 		(fp_line
 			(start 1.6764 -1.4224)
@@ -28745,7 +28745,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "50864c44-0cd5-4b6c-9ebe-b9f2d0931799")
+			(uuid "33485193-34a4-4636-9f57-dfd943a1cbaa")
 		)
 		(fp_line
 			(start 0.86678 1.4224)
@@ -28755,7 +28755,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "a111f96e-a2cf-4a56-beb9-731dcc249dfb")
+			(uuid "2896c86e-582f-4ee3-a55e-4904dbf755bf")
 		)
 		(fp_line
 			(start -0.86678 -1.4224)
@@ -28765,7 +28765,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "a26d2328-4836-4812-9eb1-ffc525af6687")
+			(uuid "cd7ffcd8-b474-4607-8b85-7df505dfaeb5")
 		)
 		(fp_line
 			(start -1.6764 1.4224)
@@ -28775,7 +28775,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "4d21e334-70db-4ccf-9756-87b3c186103a")
+			(uuid "396e5eef-46fd-4919-ac80-603a26ffc9bb")
 		)
 		(fp_line
 			(start -1.6764 1.116782)
@@ -28785,7 +28785,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "c0adab3a-871a-46c4-86a5-dca94ebfcac9")
+			(uuid "d9e37467-ff5a-4be0-8bf9-05336f1eef65")
 		)
 		(fp_line
 			(start -1.6764 -1.4224)
@@ -28795,7 +28795,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "048858ae-0caf-405c-bc14-aa5f5b44c49b")
+			(uuid "cbaabdd8-f7c4-4767-8fa5-85009f9a0c6c")
 		)
 		(fp_poly
 			(pts
@@ -28807,7 +28807,7 @@
 			)
 			(fill solid)
 			(layer "F.SilkS")
-			(uuid "172ed40d-736a-419d-b25f-8c9a0605e5cf")
+			(uuid "a253eb7e-0c36-4465-8c19-d613308be158")
 		)
 		(fp_line
 			(start 1.8034 1.5494)
@@ -28817,7 +28817,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "44ba232d-962e-46d0-9678-18df66492cf3")
+			(uuid "cd692619-4974-4d3e-9ad5-cdb2f49ca8f0")
 		)
 		(fp_line
 			(start 1.8034 1.129)
@@ -28827,7 +28827,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "fd7eff55-ecb1-4f00-8075-020d3fc15386")
+			(uuid "446bdf7f-dc25-48ee-b0f3-952a5e2ed5e8")
 		)
 		(fp_line
 			(start 1.8034 1.129)
@@ -28837,7 +28837,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "5dbe72cd-9505-4c7d-a24b-6abe5f1d3613")
+			(uuid "164a9666-cad0-4c50-a94a-52f06ea89c2a")
 		)
 		(fp_line
 			(start 1.8034 -1.129)
@@ -28847,7 +28847,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "17388320-aa48-4714-b7fa-c1a864792633")
+			(uuid "a224d426-3d64-4824-85cd-aaa141fc6aaa")
 		)
 		(fp_line
 			(start 1.8034 -1.129)
@@ -28857,7 +28857,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "561fa797-e3a1-44c4-ba40-8a07632ff13c")
+			(uuid "f2e1dc82-2c3b-44ef-9ffd-ef3f2d7d2493")
 		)
 		(fp_line
 			(start 1.8034 -1.5494)
@@ -28867,7 +28867,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "1c9b5af3-4007-45e4-a666-f161dee8ab4a")
+			(uuid "9a409c5c-0d2e-4024-8157-d538167561f8")
 		)
 		(fp_line
 			(start 0.879 1.5494)
@@ -28877,7 +28877,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "b05bd4b7-e802-487f-8618-6724560847c7")
+			(uuid "e8d4fc07-a3e3-4707-bebd-8c6e465f6c79")
 		)
 		(fp_line
 			(start 0.879 1.5494)
@@ -28887,7 +28887,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "9ad4d2b9-f1f3-4355-8834-dfafdcd5e476")
+			(uuid "23466130-41a3-4fac-a061-3b6a1d353c9c")
 		)
 		(fp_line
 			(start 0.879 -1.5494)
@@ -28897,7 +28897,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "cb9388fb-ba4d-42fb-be9d-86964cf3b145")
+			(uuid "285ed860-ec20-4d16-a9a2-b4d3b4d340b8")
 		)
 		(fp_line
 			(start 0.879 -1.5494)
@@ -28907,7 +28907,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "4f447f51-5562-4a1a-a24e-0a96e3ff17f2")
+			(uuid "51f57871-f14a-4ebb-8d5c-dee8b4784976")
 		)
 		(fp_line
 			(start -0.879 1.5494)
@@ -28917,7 +28917,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "e5a223cf-6e64-414c-9638-47c372d3fd06")
+			(uuid "800df479-4f32-4947-b8af-e01703660e4c")
 		)
 		(fp_line
 			(start -0.879 1.5494)
@@ -28927,7 +28927,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "47fd121b-be62-4640-b2ec-15fb4a04d362")
+			(uuid "21f434ed-524f-4307-89de-3114cbca93a3")
 		)
 		(fp_line
 			(start -0.879 -1.5494)
@@ -28937,7 +28937,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "45a7fc75-0bfd-45cd-8cea-39a5d847364a")
+			(uuid "e288a931-7b93-4dde-93bf-a5db5f9a46af")
 		)
 		(fp_line
 			(start -0.879 -1.5494)
@@ -28947,7 +28947,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "dbe163c8-ce97-41b6-8c9b-49a21612db23")
+			(uuid "fda3c63b-7ee0-4e73-9c2b-873b9c051615")
 		)
 		(fp_line
 			(start -1.8034 1.5494)
@@ -28957,7 +28957,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "4da3f15b-643c-4bb4-8400-472be6365499")
+			(uuid "631d1167-b780-45f5-a325-5b7ea3a9c0c8")
 		)
 		(fp_line
 			(start -1.8034 1.129)
@@ -28967,7 +28967,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "f843e78e-356d-4179-9475-718efb89d795")
+			(uuid "cc698bb6-f80a-419a-b54d-0913f52a4249")
 		)
 		(fp_line
 			(start -1.8034 1.129)
@@ -28977,7 +28977,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "510ba73b-e089-4f2d-8719-d044853c602b")
+			(uuid "8f99c29e-4b81-4fee-89b7-31edcbb22c87")
 		)
 		(fp_line
 			(start -1.8034 -1.129)
@@ -28987,7 +28987,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "650c16c5-858f-449b-9aed-9552623dad50")
+			(uuid "e9990004-e8de-4986-a716-9bb91db01a15")
 		)
 		(fp_line
 			(start -1.8034 -1.129)
@@ -28997,7 +28997,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "4637261b-6819-4e5d-b4b0-2e0df06f0351")
+			(uuid "a22df2be-eb0d-45b9-b04a-b5b2081b68cf")
 		)
 		(fp_line
 			(start -1.8034 -1.5494)
@@ -29007,7 +29007,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "2d77cdc0-677b-4f86-9035-0d60ec8e25ba")
+			(uuid "43d49c18-c653-4dc6-91db-c354cabbada5")
 		)
 		(fp_line
 			(start 1.5494 1.2954)
@@ -29017,7 +29017,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "7934908c-6922-40b8-bab9-8cfe15790253")
+			(uuid "d6ab3b10-75ed-439c-8413-6001745cdc83")
 		)
 		(fp_line
 			(start 1.5494 1.2954)
@@ -29027,7 +29027,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "c1fc96b5-4928-4a42-a060-3ab125ffa535")
+			(uuid "a239ca19-f631-4afe-bf1d-7f8804e85936")
 		)
 		(fp_line
 			(start 1.5494 0.875)
@@ -29037,7 +29037,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "5ca09f66-e0bb-4b03-849f-ccec8f10bba6")
+			(uuid "550f852c-49bd-4bc9-a3d0-8ab88623b0d1")
 		)
 		(fp_line
 			(start 1.5494 0.625)
@@ -29047,7 +29047,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "067fb42b-491b-4dbb-8edf-29beac87aa5c")
+			(uuid "2c137191-649d-4845-9c35-72a60f39b6a0")
 		)
 		(fp_line
 			(start 1.5494 0.375)
@@ -29057,7 +29057,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "40ed36a4-9671-4e22-bb1e-943b658f8ebd")
+			(uuid "c42c2d2d-5b3b-4cfb-b5f5-4dde76e5697d")
 		)
 		(fp_line
 			(start 1.5494 0.125)
@@ -29067,7 +29067,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "0ee111e8-08e2-435d-9900-ee444e549c90")
+			(uuid "3736fc17-3ccd-440a-99a6-b2e86fb88a0b")
 		)
 		(fp_line
 			(start 1.5494 -0.125)
@@ -29077,7 +29077,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "217c81c8-95d9-4a1e-89e9-3542fb3cd92b")
+			(uuid "35867e26-8610-430e-bf17-fb85b64cccbc")
 		)
 		(fp_line
 			(start 1.5494 -0.375)
@@ -29087,7 +29087,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "aa9863ce-1523-4122-937e-89f7759de386")
+			(uuid "86b4206d-4202-4113-a935-047b838b2860")
 		)
 		(fp_line
 			(start 1.5494 -0.625)
@@ -29097,7 +29097,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "e19b9196-ceae-424b-bad4-50975495c27e")
+			(uuid "dd306a5c-d2f9-488f-b634-9f02251c2da5")
 		)
 		(fp_line
 			(start 1.5494 -0.875)
@@ -29107,7 +29107,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "f3e983f8-127a-414d-8d59-006e2f038277")
+			(uuid "926b82af-8399-4f88-939e-2f95ad5f39c0")
 		)
 		(fp_line
 			(start 1.5494 -1.2954)
@@ -29117,7 +29117,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "9913a0db-699e-4096-b117-79f0d52ee25b")
+			(uuid "59a4124d-e8ee-4de6-a9cb-ed1ecd3cc086")
 		)
 		(fp_line
 			(start 1.5494 -1.2954)
@@ -29127,7 +29127,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "c55764ca-15ec-4a17-8c35-316d8e1d4fdc")
+			(uuid "a6712713-ae2a-4932-ad45-3c6bf7ea61cb")
 		)
 		(fp_line
 			(start 1.4478 0.875)
@@ -29137,7 +29137,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "97ea363d-dc53-43b1-90c1-b4174ed68cb4")
+			(uuid "9da2bc8e-4889-4a8a-b872-55aa6fb45840")
 		)
 		(fp_line
 			(start 1.4478 0.625)
@@ -29147,7 +29147,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "95048316-deb9-41ad-9577-570c6587d455")
+			(uuid "85d6d5e5-c5de-4c9e-b1ca-441bb7a2979d")
 		)
 		(fp_line
 			(start 1.4478 0.375)
@@ -29157,7 +29157,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "338d7be4-32b9-4e28-aed7-ef55016ce4bc")
+			(uuid "bb16cbf4-5899-4531-8fe8-4d1feda3c41b")
 		)
 		(fp_line
 			(start 1.4478 0.125)
@@ -29167,7 +29167,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "bc9860f5-d229-4ede-af33-171b8180c91c")
+			(uuid "fe107451-d092-4313-8e71-e97b13ce30e2")
 		)
 		(fp_line
 			(start 1.4478 -0.125)
@@ -29177,7 +29177,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "5733833e-6ae7-46bd-a380-bfe915cf4a4c")
+			(uuid "c18807ba-0f67-4a00-b976-68b0d8255495")
 		)
 		(fp_line
 			(start 1.4478 -0.375)
@@ -29187,7 +29187,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "99a649c6-0ec0-49ad-b105-58520bf2c808")
+			(uuid "2ed5af49-3cca-42c9-a9bb-5b02f2863bcd")
 		)
 		(fp_line
 			(start 1.4478 -0.625)
@@ -29197,7 +29197,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "89a7d65a-6224-4f3d-a8ad-d4752234dabf")
+			(uuid "9f647162-dc67-463f-9072-5223d4071e5f")
 		)
 		(fp_line
 			(start 1.4478 -0.875)
@@ -29207,7 +29207,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "ba4aa86c-426d-4646-8c09-e9e22cbb3463")
+			(uuid "ae74a0cf-7f02-4a63-ab1a-22d0b996610b")
 		)
 		(fp_line
 			(start 0.625 1.2954)
@@ -29217,7 +29217,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "89c9bd2e-0776-4611-80e3-de40fd61cdf5")
+			(uuid "98da8591-71b5-44d9-9dc8-25564f640f10")
 		)
 		(fp_line
 			(start 0.625 1.1938)
@@ -29227,7 +29227,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "be7d9a48-be8a-44a9-b82d-5e09d23282cc")
+			(uuid "4717e7e1-7aa8-44e1-bb76-7592b5053285")
 		)
 		(fp_line
 			(start 0.625 -1.1938)
@@ -29237,7 +29237,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "a826a326-6c02-470f-9cc7-b56abe4bffb1")
+			(uuid "4392cf0a-6a52-48bd-8ed2-6b84679eeef3")
 		)
 		(fp_line
 			(start 0.625 -1.2954)
@@ -29247,7 +29247,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "5e531e77-f577-4af2-9933-0b00b8e64df5")
+			(uuid "c4a1b05a-9def-42cc-bbf1-637eafd36f5d")
 		)
 		(fp_line
 			(start 0.375 1.2954)
@@ -29257,7 +29257,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "0fa7cc2a-f786-401e-8f77-7e8d67d06e2a")
+			(uuid "2527e0da-716c-4713-b2b6-b412d6ddcf6f")
 		)
 		(fp_line
 			(start 0.375 1.1938)
@@ -29267,7 +29267,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "4f50143f-694c-48df-b535-2fcd93194b6d")
+			(uuid "d26b45a9-6ec2-4455-8d70-c17c1d84bb59")
 		)
 		(fp_line
 			(start 0.375 -1.1938)
@@ -29277,7 +29277,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "6f26ed54-a016-49b6-93c3-34621f873877")
+			(uuid "6d29d61c-8c70-4803-89ec-8b8fb640be1f")
 		)
 		(fp_line
 			(start 0.375 -1.2954)
@@ -29287,7 +29287,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "1ef0d4f5-02fc-4e19-960d-ad17d2e81df9")
+			(uuid "70968ef3-9602-4c49-8b4f-feacd8227440")
 		)
 		(fp_line
 			(start 0.125 1.2954)
@@ -29297,7 +29297,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "ecb5a206-5e59-4a23-8971-4e1dc37c0edc")
+			(uuid "6843afad-fad8-4539-860e-93e0e3cbc7e7")
 		)
 		(fp_line
 			(start 0.125 1.1938)
@@ -29307,7 +29307,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "aca939cc-474f-4e26-ae06-f6a5f66cd616")
+			(uuid "1df07f3c-b7f9-4a03-874d-7d26d6e843ae")
 		)
 		(fp_line
 			(start 0.125 -1.1938)
@@ -29317,7 +29317,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "ef3113d4-88c8-4ad8-86ae-d1a539c58a3f")
+			(uuid "0fdc719a-6c70-427a-b2a2-43e10187a276")
 		)
 		(fp_line
 			(start 0.125 -1.2954)
@@ -29327,7 +29327,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "21de819a-5103-4ba8-911f-7bbd67fe2060")
+			(uuid "17e7b1a9-c967-4a37-b123-8bc98fd6ca91")
 		)
 		(fp_line
 			(start -0.125 1.2954)
@@ -29337,7 +29337,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "b2949e4a-87f6-4e4f-95f5-41ffe8fe3366")
+			(uuid "4eb22b94-6d12-43d8-9564-f4dc935bd103")
 		)
 		(fp_line
 			(start -0.125 1.1938)
@@ -29347,7 +29347,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "938ba4bb-df98-45f8-bdd5-f6c251f2bae2")
+			(uuid "0a187195-3990-4343-b652-e7b7c29689e0")
 		)
 		(fp_line
 			(start -0.125 -1.1938)
@@ -29357,7 +29357,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "b12bb3a7-1cbf-426a-b718-ddc323ebdc5a")
+			(uuid "d62b6381-d525-4fd9-90b1-58f1d62e20b1")
 		)
 		(fp_line
 			(start -0.125 -1.2954)
@@ -29367,7 +29367,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "fe949aeb-ba5e-4fb1-9c43-7057092490a7")
+			(uuid "eca1b387-401f-483a-9609-46bfc94c21ce")
 		)
 		(fp_line
 			(start -0.375 1.2954)
@@ -29377,7 +29377,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "6f9fd544-2748-4c1e-b88b-29be91732ecd")
+			(uuid "e5e6c24f-3028-4055-9a8f-d91c083d2850")
 		)
 		(fp_line
 			(start -0.375 1.1938)
@@ -29387,7 +29387,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "dd85c193-6f65-4fc3-b627-8c529ceceb33")
+			(uuid "1a416258-0ea0-4d0f-8248-577ac66c320a")
 		)
 		(fp_line
 			(start -0.375 -1.1938)
@@ -29397,7 +29397,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "6fa53712-8b36-432c-bed4-af837a39cdf2")
+			(uuid "335ecd3c-06f8-48f2-ad5b-9eb9514425df")
 		)
 		(fp_line
 			(start -0.375 -1.2954)
@@ -29407,7 +29407,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "feab2009-5dc6-4eaf-a3d6-4f84e0d073dd")
+			(uuid "4525399c-19f2-42e9-91f3-bafcf108d1cf")
 		)
 		(fp_line
 			(start -0.625 1.2954)
@@ -29417,7 +29417,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "40172d38-cf17-426b-a6cb-d0406e2c23fc")
+			(uuid "7d340e47-9f5d-4eff-bb44-e99c96508ff2")
 		)
 		(fp_line
 			(start -0.625 1.1938)
@@ -29427,7 +29427,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "0b93f615-ad71-4dd3-a20d-63deb766eb4c")
+			(uuid "78c7f7a8-637f-432a-b924-b7a609dfe1f2")
 		)
 		(fp_line
 			(start -0.625 -1.1938)
@@ -29437,7 +29437,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "6e4bbd95-612a-4398-a196-a9185e7b8e6b")
+			(uuid "5532aacf-07b2-4edb-9225-6b111ac3fe36")
 		)
 		(fp_line
 			(start -0.625 -1.2954)
@@ -29447,7 +29447,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "6d424525-a82c-4be7-94ce-5a1c62dd134d")
+			(uuid "539d5e5a-6914-475d-b1fc-b2e383de7889")
 		)
 		(fp_line
 			(start -1.4478 0.875)
@@ -29457,7 +29457,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "80917095-852e-49ef-9818-41582bdbb6aa")
+			(uuid "ae1c491f-22a8-41c4-9d02-67e3aa1acd06")
 		)
 		(fp_line
 			(start -1.4478 0.625)
@@ -29467,7 +29467,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "64ef8e9c-c092-4740-9af3-e1142298a39c")
+			(uuid "b065c2e3-5613-455f-9ad2-1f1f0c510c58")
 		)
 		(fp_line
 			(start -1.4478 0.375)
@@ -29477,7 +29477,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "f454124e-1aad-4308-a07d-2d3298d27c93")
+			(uuid "fb362017-186a-4ee9-a875-082d6b3901bb")
 		)
 		(fp_line
 			(start -1.4478 0.125)
@@ -29487,7 +29487,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "d6ae4a80-f0cd-4204-b979-f80c9be10c81")
+			(uuid "c1380810-a11c-4051-84ea-6e0fb6a6ab42")
 		)
 		(fp_line
 			(start -1.4478 -0.125)
@@ -29497,7 +29497,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "0492c203-0c64-4833-9cb2-a0510b01ebb5")
+			(uuid "46c03971-03e3-4893-8e26-22136badc0f8")
 		)
 		(fp_line
 			(start -1.4478 -0.375)
@@ -29507,7 +29507,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "36f4bf10-923a-4304-baae-7da6b54bdac9")
+			(uuid "ce2c8401-a186-463c-ad34-be5b66590ede")
 		)
 		(fp_line
 			(start -1.4478 -0.625)
@@ -29517,7 +29517,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "1edc898e-c795-4221-bca2-f750ef1bbbeb")
+			(uuid "6905ec12-129f-453d-bc15-16f1d07e2c4c")
 		)
 		(fp_line
 			(start -1.4478 -0.875)
@@ -29527,7 +29527,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "643460c4-dd16-4906-ae92-90c38fc248cc")
+			(uuid "ea561f28-f481-4ee7-b79e-4994d6442cdc")
 		)
 		(fp_line
 			(start -1.5494 1.2954)
@@ -29537,7 +29537,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "f5db02d5-06a9-42dd-bafd-062732c33c4f")
+			(uuid "827cd4e6-4a35-464d-9ad2-dd3432cca814")
 		)
 		(fp_line
 			(start -1.5494 1.2954)
@@ -29547,7 +29547,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "636227e7-d27d-48d8-9a18-8b05336f9ec3")
+			(uuid "7d5f0b6b-7ee6-49c3-9719-8c95a9a363d1")
 		)
 		(fp_line
 			(start -1.5494 0.875)
@@ -29557,7 +29557,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "338b0d54-1fbc-4677-980d-6aa63826cd4b")
+			(uuid "833e5edf-409c-4c56-8d89-10a8e53ecd1b")
 		)
 		(fp_line
 			(start -1.5494 0.625)
@@ -29567,7 +29567,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "d83dc3af-3308-4600-9f16-3233c26f51e8")
+			(uuid "ea11d373-63e8-40f3-b394-9d947f61d226")
 		)
 		(fp_line
 			(start -1.5494 0.375)
@@ -29577,7 +29577,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "5cfb9be6-624f-43fa-a930-2b8f007eda56")
+			(uuid "f68c886d-144a-4fa9-b1e3-10eb922d88eb")
 		)
 		(fp_line
 			(start -1.5494 0.125)
@@ -29587,7 +29587,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "7be19801-2133-48f9-b932-f3b39c9cee12")
+			(uuid "95fb5834-3c72-4f10-807e-4ca50df2d4bb")
 		)
 		(fp_line
 			(start -1.5494 -0.0254)
@@ -29597,7 +29597,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "571414ae-d1cd-469f-8102-483059216332")
+			(uuid "fea378a3-2b66-4cdb-9a8a-baf1e374d4a3")
 		)
 		(fp_line
 			(start -1.5494 -0.125)
@@ -29607,7 +29607,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "b419da03-2c00-497e-8709-adf0c4fc2e6d")
+			(uuid "b7f79717-dc1d-4a33-a8c5-6c3588668f45")
 		)
 		(fp_line
 			(start -1.5494 -0.375)
@@ -29617,7 +29617,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "ca7e7699-cfe9-4076-a3ca-ef6c9c9588dc")
+			(uuid "28987d3a-30b9-4993-92cc-3584b85f826e")
 		)
 		(fp_line
 			(start -1.5494 -0.625)
@@ -29627,7 +29627,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "5666e00d-43a8-406c-8349-81dac7561d28")
+			(uuid "76345b3e-1f7d-4940-9a92-2f1103ade585")
 		)
 		(fp_line
 			(start -1.5494 -0.875)
@@ -29637,7 +29637,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "d831e32d-6614-4f75-8179-803676b948e6")
+			(uuid "c21fca68-7c62-4750-91c4-6437969ac8cd")
 		)
 		(fp_line
 			(start -1.5494 -1.2954)
@@ -29647,7 +29647,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "5c2d5424-e203-4d7e-831c-cb9d9569eca0")
+			(uuid "6e02324d-62d6-49a3-958d-75b7cba21e91")
 		)
 		(fp_line
 			(start -1.5494 -1.2954)
@@ -29657,13 +29657,13 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "d1d05359-1839-4679-9b17-9a4ac6b44bab")
+			(uuid "da205fc3-430f-4e5a-b13a-da69453a9386")
 		)
 		(fp_text user "*"
 			(at -2.0828 -1 180)
 			(unlocked yes)
 			(layer "F.SilkS")
-			(uuid "653a6657-14e1-483b-af53-33a7be39534d")
+			(uuid "5c7d26dc-ec8e-4e29-9e77-a5bf2cc6056d")
 			(effects
 				(font
 					(size 1 1)
@@ -29674,7 +29674,7 @@
 		(fp_text user "*"
 			(at -2.0828 -1 180)
 			(layer "F.SilkS")
-			(uuid "d57fbc04-16f4-4492-85ef-daf4b5a4f6e8")
+			(uuid "9194657f-5bf8-4e47-b731-e6f00e6a2ca0")
 			(effects
 				(font
 					(size 1 1)
@@ -29684,8 +29684,9 @@
 		)
 		(fp_text user "*"
 			(at -0.9728 -1 180)
+			(unlocked yes)
 			(layer "F.Fab")
-			(uuid "60103ec0-e270-4b2b-a86c-192c3bfd6647")
+			(uuid "020ef599-10a4-4ba2-8829-106133c5d27b")
 			(effects
 				(font
 					(size 1 1)
@@ -29697,7 +29698,7 @@
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
-			(uuid "84856ab4-6d71-4282-9664-37d1a892dc13")
+			(uuid "30a830dd-81cd-4845-acc9-d69ef1f4fc30")
 			(effects
 				(font
 					(size 1 1)
@@ -29707,9 +29708,8 @@
 		)
 		(fp_text user "*"
 			(at -0.9728 -1 180)
-			(unlocked yes)
 			(layer "F.Fab")
-			(uuid "98870a9c-748a-42cd-932b-e4479aec04b6")
+			(uuid "9446db89-d9ba-4fc2-82de-529177d58581")
 			(effects
 				(font
 					(size 1 1)
@@ -29724,7 +29724,7 @@
 			(net 108 "Net-(U1-SDO{slash}SA0)")
 			(pinfunction "SDO/SA0")
 			(pintype "bidirectional")
-			(uuid "9842eb2a-3f98-4ce5-aca6-b625ebf1f532")
+			(uuid "5c0c73b0-a3fe-4ff3-9d5f-16e8a6a1322c")
 		)
 		(pad "2" smd rect
 			(at -1.2103 -0.25 270)
@@ -29733,7 +29733,7 @@
 			(net 2 "GND")
 			(pinfunction "SDx")
 			(pintype "bidirectional")
-			(uuid "011845a3-9439-4239-8c64-7039f9b88fc6")
+			(uuid "f29b5b50-89ba-4c5e-b5c4-e49d908578b9")
 		)
 		(pad "3" smd rect
 			(at -1.2103 0.25 270)
@@ -29742,7 +29742,7 @@
 			(net 2 "GND")
 			(pinfunction "SCx")
 			(pintype "bidirectional")
-			(uuid "3533dc8e-9003-4fc4-97c1-9456822098f5")
+			(uuid "b14f3f53-63ee-46a6-81d4-a63064fe7ce7")
 		)
 		(pad "4" smd rect
 			(at -1.2103 0.750001 270)
@@ -29751,7 +29751,7 @@
 			(net 284 "/IMU/IMU_INT")
 			(pinfunction "INT1")
 			(pintype "output")
-			(uuid "7f5b7a9d-4244-4fd7-9de9-2d4c6c1f6191")
+			(uuid "91d2b857-f9e4-408e-9eee-fd0bc3c3e319")
 		)
 		(pad "5" smd rect
 			(at -0.499999 0.9563 180)
@@ -29760,7 +29760,7 @@
 			(net 1 "Vimu")
 			(pinfunction "VDDIO")
 			(pintype "power_in")
-			(uuid "467ff7eb-7209-4811-8614-206a05c3baa1")
+			(uuid "1de26205-d734-47c6-9ff1-9ac3910671a0")
 		)
 		(pad "6" smd rect
 			(at 0 0.9563 180)
@@ -29769,7 +29769,7 @@
 			(net 2 "GND")
 			(pinfunction "GND")
 			(pintype "power_out")
-			(uuid "68d3310f-67dc-4d68-a3f7-658644184499")
+			(uuid "44032ab4-2732-454f-9b09-e02da5be02d5")
 		)
 		(pad "7" smd rect
 			(at 0.499999 0.9563 180)
@@ -29778,7 +29778,7 @@
 			(net 2 "GND")
 			(pinfunction "GND")
 			(pintype "power_out")
-			(uuid "de7395fe-2af3-43b2-a811-8d870db1f204")
+			(uuid "d0046964-110c-40f2-9779-334192c6d209")
 		)
 		(pad "8" smd rect
 			(at 1.2103 0.750001 270)
@@ -29787,7 +29787,7 @@
 			(net 1 "Vimu")
 			(pinfunction "VDD")
 			(pintype "power_in")
-			(uuid "c37c2cda-9e60-4a0d-b533-c3baa6fcfd11")
+			(uuid "c953f9cb-9aed-47e6-929f-df81c5f32efc")
 		)
 		(pad "9" smd rect
 			(at 1.2103 0.25 270)
@@ -29796,7 +29796,7 @@
 			(net 214 "Net-(U1-INT2)")
 			(pinfunction "INT2")
 			(pintype "output")
-			(uuid "81b2a975-c899-4d09-9287-3ea738eaea08")
+			(uuid "dad2e099-7933-4a8c-bc46-00816109e825")
 		)
 		(pad "10" smd rect
 			(at 1.2103 -0.25 270)
@@ -29805,7 +29805,7 @@
 			(net 215 "unconnected-(U1-OCS_Aux-Pad10)")
 			(pinfunction "OCS_Aux")
 			(pintype "bidirectional+no_connect")
-			(uuid "082f5d13-0496-4b64-890d-70e01edfba88")
+			(uuid "21823c36-4092-442f-b33b-6dcf7144218a")
 		)
 		(pad "11" smd rect
 			(at 1.2103 -0.750001 270)
@@ -29814,7 +29814,7 @@
 			(net 216 "unconnected-(U1-SDO_Aux-Pad11)")
 			(pinfunction "SDO_Aux")
 			(pintype "bidirectional+no_connect")
-			(uuid "12b4c398-34f2-42a9-8cb6-6ed9bced19a1")
+			(uuid "270f9ee4-3e6a-4f85-b12e-0698c3ae0c0e")
 		)
 		(pad "12" smd rect
 			(at 0.499999 -0.9563 180)
@@ -29823,7 +29823,7 @@
 			(net 592 "Net-(U1-CS)")
 			(pinfunction "CS")
 			(pintype "input")
-			(uuid "fa0f5729-2bfe-4f8c-984c-0c40e4d07e74")
+			(uuid "1d80aa31-1d75-42db-8ebc-a7ba2a7ccf7b")
 		)
 		(pad "13" smd rect
 			(at 0 -0.9563 180)
@@ -29832,7 +29832,7 @@
 			(net 282 "/IMU/IMU.SCK-SCL")
 			(pinfunction "SCL")
 			(pintype "input")
-			(uuid "b9d60dd4-ee4c-46b4-a38d-b3fd2294326b")
+			(uuid "af74f4db-d2df-4fe3-8f71-a1cf0d7e8be4")
 		)
 		(pad "14" smd rect
 			(at -0.499999 -0.9563 180)
@@ -29841,10 +29841,10 @@
 			(net 283 "/IMU/IMU.DAT_FROM_MCU-SDA")
 			(pinfunction "SDA")
 			(pintype "bidirectional")
-			(uuid "7fa10460-4c8a-4224-8982-7bd4a40bcae9")
+			(uuid "11c90ac8-c0af-4df9-a611-f8a605df47bc")
 		)
 	)
-	(footprint "0sts-bfp:varta-easypack-xl"
+	(footprint "0sts-bfp:varta-easypack-xl-batt-only"
 		(layer "F.Cu")
 		(uuid "35dc9146-2ca8-4a35-a84f-62911b31b92c")
 		(at 470.7 124.2 180)
@@ -29852,11 +29852,11 @@
 			(at -16.6 -64.8 180)
 			(unlocked yes)
 			(layer "F.SilkS")
-			(uuid "66e6c110-70dc-49f0-adcb-9fab2ad2c1f9")
+			(uuid "e1d823b6-9af7-4c02-a11f-184d422e9e72")
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -29865,7 +29865,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4e21cd51-efad-4e3f-af2e-70876b069810")
+			(uuid "af3f2dc1-ddac-4f29-b64d-febcfb708f7f")
 			(effects
 				(font
 					(size 1 1)
@@ -29873,12 +29873,12 @@
 				)
 			)
 		)
-		(property "Footprint" "0sts-bfp:varta-easypack-xl"
+		(property "Footprint" "0sts-bfp:varta-easypack-xl-batt-only"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "295f4cb9-9f57-4b99-87b9-29517d9b4846")
+			(uuid "a68ff1ee-79d9-49a0-86ad-d5cde2257b78")
 			(effects
 				(font
 					(size 1 1)
@@ -29891,7 +29891,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "dc76d89a-9be0-44a6-8a73-3adc0bb6810c")
+			(uuid "9871a495-2b4a-4e1a-bada-f8a0a85d6f28")
 			(effects
 				(font
 					(size 1 1)
@@ -29904,7 +29904,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "eddc6ed8-2cf6-4d98-8a44-5a124ecfb226")
+			(uuid "1981ac7c-13ce-4522-a3e7-b1d2d6bab04c")
 			(effects
 				(font
 					(size 1 1)
@@ -29917,7 +29917,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0245af7e-2709-42a8-9f44-4c6c8b5e2a30")
+			(uuid "b9924974-7f24-491c-ac15-117c3bf67b99")
 			(effects
 				(font
 					(size 1 1)
@@ -29930,7 +29930,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "19377f56-10e9-49e1-9a9d-f12bda2385e5")
+			(uuid "ea97e792-5871-42de-a1ad-819f909aa160")
 			(effects
 				(font
 					(size 1 1)
@@ -29943,7 +29943,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "fa7f0b31-6984-4aec-9e03-75d4706f5547")
+			(uuid "87727a0e-8922-4bef-9f61-c0f2336c57c4")
 			(effects
 				(font
 					(size 1 1)
@@ -29956,7 +29956,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8fbbaa0d-b2f6-4d3e-9c0f-e4930a1eef94")
+			(uuid "2ef2c1e4-9ae9-4252-8ae5-632328c8e963")
 			(effects
 				(font
 					(size 1 1)
@@ -29969,46 +29969,6 @@
 		(sheetname "POWER")
 		(sheetfile "power_top.kicad_sch")
 		(attr smd exclude_from_bom)
-		(fp_line
-			(start 18.3 0)
-			(end -18.3 0)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.SilkS")
-			(uuid "4dc5ed03-9443-459f-b84c-9281fa5d06ae")
-		)
-		(fp_line
-			(start 18.3 -64)
-			(end 18.3 0)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.SilkS")
-			(uuid "1be3aa2b-a767-4170-a6e2-17f546a9428c")
-		)
-		(fp_line
-			(start -18.3 -64)
-			(end 18.3 -64)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.SilkS")
-			(uuid "52c92c24-e336-441d-9977-bd1be8471ab2")
-		)
-		(fp_line
-			(start -18.3 -64)
-			(end -18.3 0)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.SilkS")
-			(uuid "477e7e3e-33c1-4e01-bd3f-ae270e2d9c5b")
-		)
 		(fp_rect
 			(start 2.85 -53)
 			(end 4.65 -48)
@@ -30018,7 +29978,7 @@
 			)
 			(fill none)
 			(layer "Dwgs.User")
-			(uuid "1216c42b-c3f6-4f4b-bdac-168ec434bc62")
+			(uuid "c00e87a8-4027-44cf-a6f9-e404b5556f9e")
 		)
 		(fp_rect
 			(start 0.35 -53)
@@ -30029,7 +29989,7 @@
 			)
 			(fill none)
 			(layer "Dwgs.User")
-			(uuid "f20768b3-96f4-4146-8066-ae31c2d5a826")
+			(uuid "c1e724f2-97c5-4089-b90b-dd604eb29234")
 		)
 		(fp_rect
 			(start -2.15 -53)
@@ -30040,7 +30000,7 @@
 			)
 			(fill none)
 			(layer "Dwgs.User")
-			(uuid "81f71c10-3a23-48e3-98e3-b659763fe3be")
+			(uuid "c90caad2-44d9-4cee-b473-e30d7937e76d")
 		)
 		(fp_rect
 			(start -4.65 -53)
@@ -30051,53 +30011,53 @@
 			)
 			(fill none)
 			(layer "Dwgs.User")
-			(uuid "0c47f78f-0f45-466d-b61c-33490328f579")
+			(uuid "30de65a8-38cb-4b6f-a77e-1ab79afaadd6")
 		)
 		(fp_line
-			(start 30 10)
-			(end 30 -70)
+			(start 18.3 0)
+			(end -18.3 0)
 			(stroke
-				(width 0.05)
+				(width 0.1)
 				(type default)
 			)
-			(layer "F.CrtYd")
-			(uuid "a4f9cd9e-cc24-4b22-a523-971d1e1c709b")
+			(layer "User.1")
+			(uuid "4cae8d3e-0cef-4744-b07f-283f93843a23")
 		)
 		(fp_line
-			(start 30 -70)
-			(end -30 -70)
+			(start 18.3 -64)
+			(end 18.3 0)
 			(stroke
-				(width 0.05)
+				(width 0.1)
 				(type default)
 			)
-			(layer "F.CrtYd")
-			(uuid "8c568fd1-bcbf-47dd-9a5e-d91b94a5c6c6")
+			(layer "User.1")
+			(uuid "6bd25e68-7fd8-4bc8-9827-511ef18c8e32")
 		)
 		(fp_line
-			(start -30 10)
-			(end 30 10)
+			(start -18.3 -64)
+			(end 18.3 -64)
 			(stroke
-				(width 0.05)
+				(width 0.1)
 				(type default)
 			)
-			(layer "F.CrtYd")
-			(uuid "6efa6ad2-4c68-41a4-bc69-8f80977d5b10")
+			(layer "User.1")
+			(uuid "e2e1ac1f-7d61-4b88-9e67-7acac873bd52")
 		)
 		(fp_line
-			(start -30 -70)
-			(end -30 10)
+			(start -18.3 -64)
+			(end -18.3 0)
 			(stroke
-				(width 0.05)
+				(width 0.1)
 				(type default)
 			)
-			(layer "F.CrtYd")
-			(uuid "231f9721-81ee-471e-85f1-a1f28749448b")
+			(layer "User.1")
+			(uuid "605e1441-9a77-42b2-b03a-c81a359e7bee")
 		)
 		(fp_text user "${REFERENCE}"
 			(at 0 -44.2 180)
 			(unlocked yes)
 			(layer "F.Fab")
-			(uuid "821f09f7-91e5-492c-86a6-88d4cd1e95c2")
+			(uuid "e2aab777-1268-4f0e-9941-f0d3ce429ca4")
 			(effects
 				(font
 					(size 1 1)
@@ -30105,30 +30065,9 @@
 				)
 			)
 		)
-		(pad "" np_thru_hole circle
-			(at -24.65 -50.5)
-			(size 3.3 3.3)
-			(drill 3.3)
-			(layers "F&B.Cu" "*.Mask")
-			(uuid "96e5d487-e353-47ab-871e-c3d34aa6bde2")
-		)
-		(pad "" np_thru_hole circle
-			(at 0 -25.5 90)
-			(size 3.3 3.3)
-			(drill 3.3)
-			(layers "F&B.Cu" "*.Mask")
-			(uuid "dffc6356-c4ce-421e-8d8c-af1ea9bcff9b")
-		)
-		(pad "" np_thru_hole circle
-			(at 25 -50.5 180)
-			(size 3.3 3.3)
-			(drill 3.3)
-			(layers "F&B.Cu" "*.Mask")
-			(uuid "0c74d965-52e2-4f8c-b9bb-1d5c15379db2")
-		)
-		(model "${KIPRJMOD}/0sts-bfp.pretty/56456702099_EasyPack XL.stp"
+		(model "56456702099_EasyPack XL.stp"
 			(offset
-				(xyz 0 29 3)
+				(xyz 0 29 7.1)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -51997,7 +51936,7 @@
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.SilkS")
-			(uuid "a3a2e39c-4427-4846-8d9f-039cb3785401")
+			(uuid "2b1511bb-c61b-4e80-aadf-73e47ca8fbf0")
 			(effects
 				(font
 					(size 1 1)
@@ -52009,7 +51948,7 @@
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
-			(uuid "46021ed5-400c-4354-9f7d-1f9b3a282b18")
+			(uuid "a7d23bc9-de0b-4035-90c3-b6fbb13bb097")
 			(effects
 				(font
 					(size 1 1)
@@ -52021,7 +51960,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4d87d485-f681-45a3-8e28-19817bdecffe")
+			(uuid "03b35386-e555-4c6e-bfd7-c98f65e4482c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -52033,7 +51972,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f5b927b5-b272-429b-af02-eb901dec0ab6")
+			(uuid "becd851a-d88f-4622-b4fa-3060739f8ab1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -52045,7 +51984,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c0f6c85d-4612-49f4-bfb2-4e77324b5894")
+			(uuid "c84332d1-786d-40ac-b8ad-d87d856b3d9a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -52058,7 +51997,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "02ed76fb-5006-4195-8443-103898ac0182")
+			(uuid "285250a0-79b8-49e2-b85a-d65c88bdcff7")
 			(effects
 				(font
 					(size 1 1)
@@ -52071,7 +52010,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a6b60b26-5cd8-4f81-bad3-951e371f4254")
+			(uuid "e0390020-4f52-4199-b5dc-a56a2140c050")
 			(effects
 				(font
 					(size 1 1)
@@ -52084,7 +52023,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e6f12799-29fc-4799-9303-8e0cadee0144")
+			(uuid "6bcfdbd6-dcf8-43a5-88d8-4cd4d572e735")
 			(effects
 				(font
 					(size 1 1)
@@ -52097,7 +52036,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e2a74610-f57b-4bd2-93f3-c7cfaf6e7b6f")
+			(uuid "530d639d-93fa-4fc4-b74a-c6f51cdda7af")
 			(effects
 				(font
 					(size 1 1)
@@ -52118,7 +52057,7 @@
 				(type default)
 			)
 			(layer "F.SilkS")
-			(uuid "789b18e8-6ed0-40b9-8aeb-091293861827")
+			(uuid "4a7f0399-3229-4190-aeaf-ad3114ef59b8")
 		)
 		(fp_line
 			(start -4.6228 -4.6228)
@@ -52128,7 +52067,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "5696f875-4eb1-4fbd-ab8a-2dabe931d79b")
+			(uuid "63a1c74c-1c83-41c9-a998-eb15602c541b")
 		)
 		(fp_line
 			(start -4.6228 4.6228)
@@ -52138,7 +52077,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "cc1c48d1-5e5a-48cc-899f-eb8ff0851e64")
+			(uuid "8360b636-ed6c-4673-8d85-0b0e27a0d620")
 		)
 		(fp_line
 			(start -3.65 -4.8)
@@ -52148,7 +52087,7 @@
 				(type default)
 			)
 			(layer "F.SilkS")
-			(uuid "ebbf6f07-4a71-40b8-a0e9-df68733d52c5")
+			(uuid "dddc330c-ed97-4ee2-9286-bd7e211f4a47")
 		)
 		(fp_line
 			(start 4.6228 -4.6228)
@@ -52158,7 +52097,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "de2fc68b-67f0-448f-ae65-800107dd4e63")
+			(uuid "d39a3b12-69db-4618-90d0-e2cb74b1638b")
 		)
 		(fp_line
 			(start 4.6228 4.6228)
@@ -52168,7 +52107,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "f20ac645-9d3d-4771-aa1c-7b1804db9514")
+			(uuid "101c9bd8-7027-4764-aafa-12632059a77d")
 		)
 		(fp_line
 			(start -4.7498 -4.7498)
@@ -52178,7 +52117,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "2d3ee9cc-d3a5-4837-983f-ef7d985b6f02")
+			(uuid "f8929837-0f8f-459c-b095-882a174e7e9e")
 		)
 		(fp_line
 			(start -4.7498 4.7498)
@@ -52188,7 +52127,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "cc8d8ff7-0ddb-4005-846f-8975075887d6")
+			(uuid "8813b39d-17ba-4076-8b2d-fe02d38f1d24")
 		)
 		(fp_line
 			(start 4.7498 -4.7498)
@@ -52198,7 +52137,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "71893578-c36c-4e9a-a15b-35d9fe86718c")
+			(uuid "e96c93c6-4e74-432e-8e08-da1850e10f0e")
 		)
 		(fp_line
 			(start 4.7498 4.7498)
@@ -52208,7 +52147,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "6485e6b4-88de-4b28-b367-9978b34fdaa1")
+			(uuid "56c18368-3fe3-46ce-8dd0-0305f9416b30")
 		)
 		(fp_line
 			(start -4.4958 -4.4958)
@@ -52218,7 +52157,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "f6316370-872b-4f1a-b7a2-ad2faadef9ea")
+			(uuid "02b0394a-91cd-442a-a7e1-2475e6dc3877")
 		)
 		(fp_line
 			(start -4.4958 4.4958)
@@ -52228,7 +52167,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "f4f591b1-a3e6-488d-b17d-8ad15d81668a")
+			(uuid "c8e07293-f828-4853-b3f6-fed0768af47d")
 		)
 		(fp_line
 			(start -4.245737 -4.4958)
@@ -52238,7 +52177,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "42ab4307-09f4-4ff0-9c2a-8b3f269f58c4")
+			(uuid "a50490d5-4f67-4130-a927-0af386656417")
 		)
 		(fp_line
 			(start 4.4958 -4.4958)
@@ -52248,7 +52187,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "adfe7117-45c7-44ef-8321-3e2dbb2324a5")
+			(uuid "29c4c94d-39d4-423e-b942-39a645675e16")
 		)
 		(fp_line
 			(start 4.4958 4.4958)
@@ -52258,13 +52197,13 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "8dbbfba9-a3c9-4781-8864-f065d8c6e517")
+			(uuid "6aef58b4-6b44-4b90-b6ba-8549f3c98511")
 		)
 		(fp_text user "${REFERENCE}"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
-			(uuid "0f30814d-f202-4375-a21d-74c9a80b031d")
+			(uuid "7eb7fc21-5fbb-4960-857f-22b288d17808")
 			(effects
 				(font
 					(size 1 1)
@@ -52279,7 +52218,7 @@
 			(net 312 "/MCU/DBG_TO_MCU")
 			(pinfunction "P1_8")
 			(pintype "bidirectional")
-			(uuid "72a8709f-385c-4eb4-8062-39ad79cb2282")
+			(uuid "fa08a415-0591-4713-8ba1-3dc13f69ac2d")
 		)
 		(pad "A2" smd circle
 			(at -3.500882 -4.001008)
@@ -52288,7 +52227,7 @@
 			(net 538 "/MCU/DISP_CS_Z")
 			(pinfunction "P1_7")
 			(pintype "bidirectional")
-			(uuid "0e7d1e51-bb03-4e07-84cb-105bc59128f5")
+			(uuid "8082bbd8-66b0-4074-96bb-7b3a34ecf514")
 		)
 		(pad "A4" smd circle
 			(at -2.50063 -4.001008)
@@ -52297,7 +52236,7 @@
 			(net 536 "/MCU/DISP_MOSI_Z")
 			(pinfunction "P1_4")
 			(pintype "bidirectional")
-			(uuid "2b1e70d3-1818-4d2f-9e98-01b575cc300a")
+			(uuid "55425daa-a527-409d-bd65-15d8bc84eee9")
 		)
 		(pad "A6" smd circle
 			(at -1.500378 -4.001008)
@@ -52306,7 +52245,7 @@
 			(net 531 "/MCU/IMU_SCK-SCL_Z")
 			(pinfunction "P0_25")
 			(pintype "bidirectional")
-			(uuid "7668c668-eb80-4336-834b-0441fdc54885")
+			(uuid "d3bbd98a-9ca8-4302-bb34-731e5013cbc3")
 		)
 		(pad "A8" smd circle
 			(at -0.500126 -4.001008)
@@ -52315,7 +52254,7 @@
 			(net 246 "unconnected-(U6A-P0_21-PadA8)")
 			(pinfunction "P0_21")
 			(pintype "bidirectional+no_connect")
-			(uuid "a213366b-afee-4fbc-b0fc-abe6e526a035")
+			(uuid "fc3b05a8-92e6-402a-add6-4cd9be957c7c")
 		)
 		(pad "A10" smd circle
 			(at 0.500126 -4.001008)
@@ -52324,7 +52263,7 @@
 			(net 528 "/MCU/BLE_UART_MCU_TO_BLE_Z")
 			(pinfunction "P0_17")
 			(pintype "bidirectional")
-			(uuid "f925da3c-9b20-406d-a5ca-c3c3f3541e99")
+			(uuid "c795b962-2aa9-421f-b2c6-46283630d320")
 		)
 		(pad "A12" smd circle
 			(at 1.500378 -4.001008)
@@ -52333,7 +52272,7 @@
 			(net 244 "/ExG_INT/ECG.CLKSEL")
 			(pinfunction "P0_9")
 			(pintype "bidirectional")
-			(uuid "5a145d0e-85d2-49b3-9bf8-d32753ee7cab")
+			(uuid "bd0a881f-cac2-4dba-a6e3-6a66a2cd5d2c")
 		)
 		(pad "A14" smd circle
 			(at 2.50063 -4.001008)
@@ -52342,7 +52281,7 @@
 			(net 225 "/HEAD_BOX/HEADBOX_GPIO.SEL")
 			(pinfunction "P0_5")
 			(pintype "bidirectional")
-			(uuid "6069fe85-03b9-4eb4-bafe-8b94c43a8791")
+			(uuid "33c47234-ade1-468b-aea6-c6c9f96360dc")
 		)
 		(pad "A16" smd circle
 			(at 3.500882 -4.001008)
@@ -52351,7 +52290,7 @@
 			(net 276 "/MCU_SUP/SWCLK{slash}TCK")
 			(pinfunction "P0_1")
 			(pintype "bidirectional")
-			(uuid "4872fca3-2292-4951-8710-2f2f9b1a88ed")
+			(uuid "3e10f978-18df-45b3-b156-bbb8200288b1")
 		)
 		(pad "A17" smd circle
 			(at 4.001008 -4.001008)
@@ -52360,7 +52299,7 @@
 			(net 277 "/MCU_SUP/SWDIO{slash}TMS")
 			(pinfunction "P0_0")
 			(pintype "bidirectional")
-			(uuid "53303523-55f0-4334-9c1e-69fabb56c3e5")
+			(uuid "bd7ea46b-d8a7-4e79-9ea3-fc7ff3dd20c2")
 		)
 		(pad "B1" smd circle
 			(at -4.001008 -3.500882)
@@ -52369,7 +52308,7 @@
 			(net 525 "/MCU/DBG_FROM_MCU_Z")
 			(pinfunction "P1_9")
 			(pintype "bidirectional")
-			(uuid "7fc558d6-db5e-47c3-86fd-03db7003309b")
+			(uuid "5aaa9eab-421f-4317-8bbd-248ec9647790")
 		)
 		(pad "B2" smd circle
 			(at -3.500882 -3.500882)
@@ -52378,7 +52317,7 @@
 			(net 235 "/MCU_GPIO/LTE_GPIO.VBUS")
 			(pinfunction "P1_6")
 			(pintype "bidirectional")
-			(uuid "d836b843-7c96-4f6d-8a79-667b25b9f2f3")
+			(uuid "4a20cd04-fc47-4425-82b7-6e7b3c19c1be")
 		)
 		(pad "B3" smd circle
 			(at -3.000756 -3.500882)
@@ -52387,7 +52326,7 @@
 			(net 537 "/MCU/DISP_SCK_Z")
 			(pinfunction "P1_5")
 			(pintype "bidirectional")
-			(uuid "275cdc0f-f5e5-4a2a-9ea0-385103f560b3")
+			(uuid "21183495-1e94-43f3-9bb7-64549b938dff")
 		)
 		(pad "B4" smd circle
 			(at -2.50063 -3.500882)
@@ -52396,7 +52335,7 @@
 			(net 221 "/MCU_GPIO/RIP.BELT_PRESENT")
 			(pinfunction "P1_3")
 			(pintype "bidirectional")
-			(uuid "1e97e2b0-d282-434c-a34e-27e4ab01f631")
+			(uuid "1a0e6f13-b1d3-47e4-b32f-0f0fabf7b62d")
 		)
 		(pad "B6" smd circle
 			(at -1.500378 -3.500882)
@@ -52405,7 +52344,7 @@
 			(net 530 "/MCU/IMU_DAT_FROM_MCU-SDA_Z")
 			(pinfunction "P0_24")
 			(pintype "bidirectional")
-			(uuid "2671fe32-e82f-4221-a978-fe235034cfae")
+			(uuid "1a8c09b1-bb32-4300-863f-fad5235ce46c")
 		)
 		(pad "B7" smd circle
 			(at -1.000252 -3.500882)
@@ -52414,7 +52353,7 @@
 			(net 534 "/MCU/IMU_CS_Z")
 			(pinfunction "P0_23")
 			(pintype "bidirectional")
-			(uuid "7b4fb225-ffe4-4911-ba85-78bfe53db13b")
+			(uuid "39c03558-b958-4ef2-92b5-3968e9d5f112")
 		)
 		(pad "B8" smd circle
 			(at -0.500126 -3.500882)
@@ -52423,7 +52362,7 @@
 			(net 195 "/IMU/IMU.DAT_TO_MCU")
 			(pinfunction "P0_22")
 			(pintype "bidirectional")
-			(uuid "a5843a8c-e029-462f-958c-a09f62c76b3d")
+			(uuid "81c1774e-1cd7-4072-aacc-838c2e0e1d6c")
 		)
 		(pad "B10" smd circle
 			(at 0.500126 -3.500882)
@@ -52432,7 +52371,7 @@
 			(net 193 "/BLE/BLE_UART.BLE_TO_MCU")
 			(pinfunction "P0_16")
 			(pintype "bidirectional")
-			(uuid "bad6e4a9-b0c2-488e-8323-64016d72bb13")
+			(uuid "8cb179eb-d4a3-4f52-b946-7c61045eee0b")
 		)
 		(pad "B11" smd circle
 			(at 1.000252 -3.500882)
@@ -52441,7 +52380,7 @@
 			(net 184 "/ExG_INT/ECG.nRESET")
 			(pinfunction "P0_11")
 			(pintype "bidirectional")
-			(uuid "e2187ec6-1f08-48af-9001-b82df2a28699")
+			(uuid "5ab5480f-2b35-4592-aa15-4da26498839a")
 		)
 		(pad "B12" smd circle
 			(at 1.500378 -3.500882)
@@ -52450,7 +52389,7 @@
 			(net 236 "/ExG_INT/ECG.CLK")
 			(pinfunction "P0_10")
 			(pintype "bidirectional")
-			(uuid "89f250d3-53ac-4858-b49b-482be1dfbdaa")
+			(uuid "6ec0a714-cac6-4fc8-b1eb-4b7621ebc855")
 		)
 		(pad "B14" smd circle
 			(at 2.50063 -3.500882)
@@ -52459,7 +52398,7 @@
 			(net 222 "/HEAD_BOX/HEADBOX_GPIO.DRDY")
 			(pinfunction "P0_4")
 			(pintype "bidirectional")
-			(uuid "c7cd591c-a29a-4c03-a386-4585ab4f3436")
+			(uuid "2b69c78e-464b-48dc-8934-5e6bcc9bd7a3")
 		)
 		(pad "B15" smd circle
 			(at 3.000756 -3.500882)
@@ -52468,7 +52407,7 @@
 			(net 278 "/MCU_SUP/TDI")
 			(pinfunction "P0_3")
 			(pintype "bidirectional")
-			(uuid "b57a09c0-52e9-4551-ac32-ee8294303e78")
+			(uuid "9a0f459d-39d1-4ddf-8a38-67832fbd786a")
 		)
 		(pad "B16" smd circle
 			(at 3.500882 -3.500882)
@@ -52477,7 +52416,7 @@
 			(net 275 "/MCU_SUP/SWO{slash}TDO")
 			(pinfunction "P0_2")
 			(pintype "bidirectional")
-			(uuid "673c0777-8cac-435f-9572-308c1acc914e")
+			(uuid "a782cef8-c52d-4970-8a99-fddde160bd37")
 		)
 		(pad "B17" smd circle
 			(at 4.001008 -3.500882)
@@ -52486,7 +52425,7 @@
 			(net 550 "/MCU_STORAGE/NOR_SS_Z")
 			(pinfunction "P3_0")
 			(pintype "bidirectional")
-			(uuid "723b1301-2c36-4b79-acb0-81f3de5e9709")
+			(uuid "5e8ac30f-0c67-4d9c-9dbe-6792fc976ecf")
 		)
 		(pad "C3" smd circle
 			(at -3.000756 -3.000756)
@@ -52495,7 +52434,7 @@
 			(net 183 "/ExG_INT/ECG.START_CONV")
 			(pinfunction "P1_10")
 			(pintype "bidirectional")
-			(uuid "00356888-eb3a-4f0b-8026-ae383fa514a8")
+			(uuid "d84c7c59-74d7-4897-8df6-66203b48cd6d")
 		)
 		(pad "C4" smd circle
 			(at -2.50063 -3.000756)
@@ -52504,7 +52443,7 @@
 			(net 241 "/MCU_GPIO/RIP.OSC_EN")
 			(pinfunction "P1_2")
 			(pintype "bidirectional")
-			(uuid "5f6571de-d12f-406f-acb6-50e1b97ac6f9")
+			(uuid "005277a4-2872-41f6-aa07-65c7b4585134")
 		)
 		(pad "C5" smd circle
 			(at -2.000504 -3.000756)
@@ -52513,7 +52452,7 @@
 			(net 524 "/MCU/AUDIO_LRCLK_Z")
 			(pinfunction "P1_1")
 			(pintype "bidirectional")
-			(uuid "f62aea7c-e9d3-48d9-bf06-4f6e7551daf7")
+			(uuid "f08c6739-e9f5-4ea7-8ad2-fd2a7145d65c")
 		)
 		(pad "C6" smd circle
 			(at -1.500378 -3.000756)
@@ -52522,7 +52461,7 @@
 			(net 523 "/MCU/AUDIO_BCLK_Z")
 			(pinfunction "P1_0")
 			(pintype "bidirectional")
-			(uuid "015cb3c6-3d77-4435-a3fd-3521e4533486")
+			(uuid "75219235-f0e1-47af-9cfc-b26e70600ae6")
 		)
 		(pad "C8" smd circle
 			(at -0.500126 -3.000756)
@@ -52531,7 +52470,7 @@
 			(net 284 "/IMU/IMU_INT")
 			(pinfunction "P0_20")
 			(pintype "bidirectional")
-			(uuid "ba22d204-21bc-4860-895e-fdac5b272eb8")
+			(uuid "8daeeb33-399d-48cf-b00e-c3ad30d79123")
 		)
 		(pad "C9" smd circle
 			(at 0 -3.000756)
@@ -52540,7 +52479,7 @@
 			(net 170 "/BLE/BLE_UART.CTS")
 			(pinfunction "P0_19")
 			(pintype "bidirectional")
-			(uuid "8d8f4ef8-f65f-484b-9379-6b39b87ccf81")
+			(uuid "f8f239ae-f7bd-46c6-891c-70f3e4cd7788")
 		)
 		(pad "C10" smd circle
 			(at 0.500126 -3.000756)
@@ -52549,7 +52488,7 @@
 			(net 529 "/MCU/BLE_UART_RTS_Z")
 			(pinfunction "P0_18")
 			(pintype "bidirectional")
-			(uuid "0df96f10-d41a-4502-bb0a-9ff8a82ff6b9")
+			(uuid "602b3cce-8d96-4d8b-b584-315fddfd92fb")
 		)
 		(pad "C12" smd circle
 			(at 1.500378 -3.000756)
@@ -52558,7 +52497,7 @@
 			(net 97 "/MCU_GPIO/POWER.BATT_PRES")
 			(pinfunction "P0_8")
 			(pintype "bidirectional")
-			(uuid "3e334237-cd14-4cf6-8260-aa581b9d1718")
+			(uuid "f6274846-befc-4674-8e2e-4723372c6454")
 		)
 		(pad "C13" smd circle
 			(at 2.000504 -3.000756)
@@ -52567,7 +52506,7 @@
 			(net 206 "/MCU_GPIO/POWER.VEN_BAT")
 			(pinfunction "P0_7")
 			(pintype "bidirectional")
-			(uuid "d0b9cfc8-982a-419f-bab2-8009ef107f20")
+			(uuid "e668a0be-a8d8-4422-90db-b35ebd661838")
 		)
 		(pad "C14" smd circle
 			(at 2.50063 -3.000756)
@@ -52576,7 +52515,7 @@
 			(net 557 "/MCU_SUP/CLKOUT")
 			(pinfunction "P0_6")
 			(pintype "bidirectional")
-			(uuid "7e908252-6efa-42fd-8053-6b87ba83031e")
+			(uuid "6d6e6086-f6fd-4446-a5d7-22e570ec0454")
 		)
 		(pad "C15" smd circle
 			(at 3.000756 -3.000756)
@@ -52585,7 +52524,7 @@
 			(net 198 "/MCU_GPIO/UI.BTN_1")
 			(pinfunction "P3_1")
 			(pintype "bidirectional")
-			(uuid "7df21253-923b-44f3-bf10-808df5c7b333")
+			(uuid "47f7679d-ff7f-42d5-9c17-d9c4858b49f8")
 		)
 		(pad "D1" smd circle
 			(at -4.001008 -2.50063)
@@ -52594,7 +52533,7 @@
 			(net 111 "/MCU/I2C.SCL")
 			(pinfunction "P1_13")
 			(pintype "bidirectional")
-			(uuid "400e025f-93ee-4d3e-848b-1fc74c7db13a")
+			(uuid "1398e9db-4905-4840-83be-6f8ab0383fca")
 		)
 		(pad "D2" smd circle
 			(at -3.500882 -2.50063)
@@ -52603,7 +52542,7 @@
 			(net 110 "/MCU/I2C.SDA")
 			(pinfunction "P1_12")
 			(pintype "bidirectional")
-			(uuid "c72c9a8b-25dc-49d1-b6b5-aebe0910a2de")
+			(uuid "0050a683-d590-420c-8497-2a598c4379e7")
 		)
 		(pad "D3" smd circle
 			(at -3.000756 -2.50063)
@@ -52612,7 +52551,7 @@
 			(net 231 "/ExG_INT/ECG.DRDY")
 			(pinfunction "P1_11")
 			(pintype "bidirectional")
-			(uuid "905eaafa-d419-45e5-af46-a73dc62657c4")
+			(uuid "c938cbc0-1ee3-45c3-bc50-42a20de32f4f")
 		)
 		(pad "D4" smd circle
 			(at -2.50063 -2.50063)
@@ -52621,7 +52560,7 @@
 			(net 151 "/MCU_GPIO/AUDIO_INT")
 			(pinfunction "P1_14")
 			(pintype "bidirectional")
-			(uuid "d3bf458a-3178-4651-90de-75b6e9ca9331")
+			(uuid "bbc9c48e-159f-47ca-b7e7-dfded7d70067")
 		)
 		(pad "D6" smd circle
 			(at -1.500378 -2.50063)
@@ -52630,7 +52569,7 @@
 			(net 2 "GND")
 			(pinfunction "VSS")
 			(pintype "power_out")
-			(uuid "561244e7-c1a9-44ff-9115-f1efb3da7c41")
+			(uuid "828517a7-2101-4adb-8a87-14cd977d63a4")
 		)
 		(pad "D7" smd circle
 			(at -1.000252 -2.50063)
@@ -52639,7 +52578,7 @@
 			(net 234 "/MCU/RIP_OUT")
 			(pinfunction "P0_31")
 			(pintype "bidirectional")
-			(uuid "d82b7149-3c0d-4c9e-8748-83503bb705f3")
+			(uuid "0938bc8b-6ada-4c26-8930-73488c7bf564")
 		)
 		(pad "D9" smd circle
 			(at 0 -2.50063)
@@ -52648,7 +52587,7 @@
 			(net 2 "GND")
 			(pinfunction "VSS")
 			(pintype "power_out")
-			(uuid "a034b170-406e-4c8f-b057-cc618a14f98f")
+			(uuid "7e6ec909-9931-44fa-97f8-e64addfe68f7")
 		)
 		(pad "D11" smd circle
 			(at 1.000252 -2.50063)
@@ -52657,7 +52596,7 @@
 			(net 502 "unconnected-(U6A-P0_12-PadD11)")
 			(pinfunction "P0_12")
 			(pintype "bidirectional+no_connect")
-			(uuid "03d722fc-2dfb-411e-b74e-ec68b3e6454d")
+			(uuid "9bb8a797-e3a5-44ee-a7af-50e6a3102d09")
 		)
 		(pad "D12" smd circle
 			(at 1.500378 -2.50063)
@@ -52666,7 +52605,7 @@
 			(net 2 "GND")
 			(pinfunction "VSS")
 			(pintype "power_out")
-			(uuid "c439e9b8-3391-432c-97e3-ed489f8a1555")
+			(uuid "188e6013-0afd-43f1-bfc8-b3f4ad2083cd")
 		)
 		(pad "D14" smd circle
 			(at 2.50063 -2.50063)
@@ -52675,7 +52614,7 @@
 			(net 551 "/MCU_STORAGE/NOR_SCLK_Z")
 			(pinfunction "P3_7")
 			(pintype "bidirectional")
-			(uuid "10e3c6b8-33ba-40fe-99d1-0c8fd9687940")
+			(uuid "0b6d9682-0a1d-4d0f-9d91-8dff7bec5e93")
 		)
 		(pad "D15" smd circle
 			(at 3.000756 -2.50063)
@@ -52684,7 +52623,7 @@
 			(net 539 "/MCU/ECG_DAT_FROM_MCU_Z")
 			(pinfunction "P3_2")
 			(pintype "bidirectional")
-			(uuid "bb6753bf-3478-4eec-a194-44d6516256b7")
+			(uuid "2a7b2722-0e7e-4375-b98d-18f3111304cf")
 		)
 		(pad "D16" smd circle
 			(at 3.500882 -2.50063)
@@ -52693,7 +52632,7 @@
 			(net 540 "/MCU/ECG_SCK_Z")
 			(pinfunction "P3_3")
 			(pintype "bidirectional")
-			(uuid "c4ec382a-77bf-4a72-b74c-c773fd96fa9d")
+			(uuid "e3eca909-f31d-4380-8498-952f8bfe7093")
 		)
 		(pad "D17" smd circle
 			(at 4.001008 -2.50063)
@@ -52702,7 +52641,7 @@
 			(net 526 "/MCU/LTE_UART_MCU_TO_LTE_Z")
 			(pinfunction "P3_6")
 			(pintype "bidirectional")
-			(uuid "3cbcf327-8ad8-4cd4-9947-8d628f208df1")
+			(uuid "c920340d-a06b-40e9-97e2-4d8729e50385")
 		)
 		(pad "E4" smd circle
 			(at -2.50063 -2.000504)
@@ -52711,7 +52650,7 @@
 			(net 148 "/MCU_GPIO/ALS_INT")
 			(pinfunction "P1_15")
 			(pintype "bidirectional")
-			(uuid "3a4d398c-2e5d-443e-b890-212d08319375")
+			(uuid "07f03258-5e33-4e68-b5c4-9e869fe6b705")
 		)
 		(pad "E5" smd circle
 			(at -2.000504 -2.000504)
@@ -52720,7 +52659,7 @@
 			(net 2 "GND")
 			(pinfunction "VSS")
 			(pintype "power_out")
-			(uuid "16788447-8706-4a85-8f95-a59d773e23a0")
+			(uuid "08f37463-bcad-4407-b767-12eebf846396")
 		)
 		(pad "E7" smd circle
 			(at -1.000252 -2.000504)
@@ -52729,7 +52668,7 @@
 			(net 238 "unconnected-(U6A-P0_30-PadE7)")
 			(pinfunction "P0_30")
 			(pintype "bidirectional+no_connect")
-			(uuid "b37b4354-67a6-4cee-8cd4-8a94c635dd5f")
+			(uuid "faff17bb-6557-4f61-a636-6dc4c5576519")
 		)
 		(pad "E8" smd circle
 			(at -0.500126 -2.000504)
@@ -52738,7 +52677,7 @@
 			(net 567 "unconnected-(U6A-P0_28-PadE8)")
 			(pinfunction "P0_28")
 			(pintype "bidirectional+no_connect")
-			(uuid "c1309676-5a7a-49d0-88dd-6cfdb8be5477")
+			(uuid "0ee4f845-9848-481c-96a8-3da9102f2cd4")
 		)
 		(pad "E10" smd circle
 			(at 0.500126 -2.000504)
@@ -52747,7 +52686,7 @@
 			(net 563 "unconnected-(U6A-P0_27-PadE10)")
 			(pinfunction "P0_27")
 			(pintype "bidirectional+no_connect")
-			(uuid "77c6db34-cf5b-4872-813d-2573f6aeac0e")
+			(uuid "fb27ce5c-31bb-4a7b-a685-481c411ee842")
 		)
 		(pad "E11" smd circle
 			(at 1.000252 -2.000504)
@@ -52756,7 +52695,7 @@
 			(net 564 "unconnected-(U6A-P0_14-PadE11)")
 			(pinfunction "P0_14")
 			(pintype "bidirectional+no_connect")
-			(uuid "17243125-cf0a-4aa1-8541-1169fce955fa")
+			(uuid "488c293f-cacb-43b7-951d-c9dfdb0d9a87")
 		)
 		(pad "E13" smd circle
 			(at 2.000504 -2.000504)
@@ -52765,7 +52704,7 @@
 			(net 2 "GND")
 			(pinfunction "VSS")
 			(pintype "power_out")
-			(uuid "c680cacf-2b80-447c-864c-024423761ab5")
+			(uuid "f17bd3ad-4680-4bc1-820c-fcf209b16b91")
 		)
 		(pad "E14" smd circle
 			(at 2.50063 -2.000504)
@@ -52774,7 +52713,7 @@
 			(net 546 "/MCU_STORAGE/NOR_D0_Z")
 			(pinfunction "P3_8")
 			(pintype "bidirectional")
-			(uuid "69af32a5-a236-4435-9cef-affb8a28cafb")
+			(uuid "8fa092a5-6e87-4447-827a-90ef67ee92d9")
 		)
 		(pad "F1" smd circle
 			(at -4.001008 -1.500378)
@@ -52783,7 +52722,7 @@
 			(net 554 "/MCU_SUP/XTAL")
 			(pinfunction "P1_30")
 			(pintype "bidirectional")
-			(uuid "eac6bc60-96d4-4aea-a889-2db83c9df6ba")
+			(uuid "9882d8bc-3a55-41cd-8c2c-e51860479326")
 		)
 		(pad "F2" smd circle
 			(at -3.500882 -1.500378)
@@ -52792,7 +52731,7 @@
 			(net 555 "/MCU_SUP/EXTAL")
 			(pinfunction "P1_31")
 			(pintype "bidirectional")
-			(uuid "29e7d9b5-f398-4e33-a948-1d865d063fed")
+			(uuid "35de818a-c93b-4d84-aa45-368e03e7b6ce")
 		)
 		(pad "F3" smd circle
 			(at -3.000756 -1.500378)
@@ -52801,7 +52740,7 @@
 			(net 76 "/MCU_SUP/nRESET")
 			(pinfunction "RESET_B")
 			(pintype "unspecified")
-			(uuid "574c7e86-68bb-425d-b5ac-857beeaf8213")
+			(uuid "b2e6bedb-d1a1-457c-838c-f655d2fbdae1")
 		)
 		(pad "F4" smd circle
 			(at -2.50063 -1.500378)
@@ -52810,7 +52749,7 @@
 			(net 233 "/MCU_GPIO/STORAGE_GPIO.EMMC_RST")
 			(pinfunction "P1_17")
 			(pintype "bidirectional")
-			(uuid "a04cdbbd-9cc1-4b19-ae97-5e9a209fc56b")
+			(uuid "345cc438-473a-43ac-9933-25e8c2ab7d30")
 		)
 		(pad "F6" smd circle
 			(at -1.500378 -1.500378)
@@ -52819,7 +52758,7 @@
 			(net 232 "/MCU_GPIO/HS_USB_SEL")
 			(pinfunction "P1_16")
 			(pintype "bidirectional")
-			(uuid "e260a81a-dff1-43a8-8b36-adef19fab94a")
+			(uuid "d2f8c8d8-f7e2-4e97-bd1f-0e0c4588db94")
 		)
 		(pad "F8" smd circle
 			(at -0.500126 -1.500378)
@@ -52828,7 +52767,7 @@
 			(net 566 "unconnected-(U6A-P0_29-PadF8)")
 			(pinfunction "P0_29")
 			(pintype "bidirectional+no_connect")
-			(uuid "d18fbac3-8ea9-4745-80db-664f1d097062")
+			(uuid "c5b21a80-ef55-457b-af52-14bc785239e6")
 		)
 		(pad "F10" smd circle
 			(at 0.500126 -1.500378)
@@ -52837,7 +52776,7 @@
 			(net 562 "unconnected-(U6A-P0_26-PadF10)")
 			(pinfunction "P0_26")
 			(pintype "bidirectional+no_connect")
-			(uuid "c2d6cb7f-d9d3-481e-8cf4-26d224160f33")
+			(uuid "4ed239fb-7b9b-4484-84b9-be8e0318f763")
 		)
 		(pad "F12" smd circle
 			(at 1.500378 -1.500378)
@@ -52846,7 +52785,7 @@
 			(net 185 "/ExG_INT/ECG.nPWDN")
 			(pinfunction "P0_13")
 			(pintype "bidirectional")
-			(uuid "36c904d2-e421-4146-a5b1-515b368035aa")
+			(uuid "cb4982fd-a55c-493a-9eda-d2a78edbca71")
 		)
 		(pad "F14" smd circle
 			(at 2.50063 -1.500378)
@@ -52855,7 +52794,7 @@
 			(net 182 "/ExG_INT/ECG.DAT_TO_MCU")
 			(pinfunction "P3_4")
 			(pintype "bidirectional")
-			(uuid "e78439bd-7512-4fc5-9944-d16670bb4a9c")
+			(uuid "afe80a5b-3675-4c73-9069-46714f0138d1")
 		)
 		(pad "F15" smd circle
 			(at 3.000756 -1.500378)
@@ -52864,7 +52803,7 @@
 			(net 547 "/MCU_STORAGE/NOR_D1_Z")
 			(pinfunction "P3_9")
 			(pintype "bidirectional")
-			(uuid "6745a794-5832-4bb6-a3a2-36de0db98905")
+			(uuid "77d89c8b-9f8f-4d9c-9f5e-b2dac1b124fc")
 		)
 		(pad "F16" smd circle
 			(at 3.500882 -1.500378)
@@ -52873,7 +52812,7 @@
 			(net 549 "/MCU_STORAGE/NOR_D3_Z")
 			(pinfunction "P3_11")
 			(pintype "bidirectional")
-			(uuid "8351c4e7-7aeb-46fb-bc2e-11597918b70d")
+			(uuid "8591b1e2-7f89-44dc-ada8-94fe5f6a3d94")
 		)
 		(pad "F17" smd circle
 			(at 4.001008 -1.500378)
@@ -52882,7 +52821,7 @@
 			(net 548 "/MCU_STORAGE/NOR_D2_Z")
 			(pinfunction "P3_10")
 			(pintype "bidirectional")
-			(uuid "141af912-b307-440c-ba21-dfeacc973652")
+			(uuid "5afbdf42-232b-4d48-8aa6-31741dc7a61d")
 		)
 		(pad "G2" smd circle
 			(at -3.500882 -1.000252)
@@ -52891,7 +52830,7 @@
 			(net 2 "GND")
 			(pinfunction "VSS")
 			(pintype "power_out")
-			(uuid "f80402ca-52b5-4307-b812-3360593c4e26")
+			(uuid "c21eb4a0-e8cc-40be-b2f7-04832cd8b656")
 		)
 		(pad "G4" smd circle
 			(at -2.50063 -1.000252)
@@ -52900,7 +52839,7 @@
 			(net 227 "/MCU_GPIO/STORAGE_GPIO.SD_DET")
 			(pinfunction "P1_18")
 			(pintype "bidirectional")
-			(uuid "e42364c4-33cc-44af-96d7-33b7e6adb684")
+			(uuid "673aba35-9f38-4f3b-94f6-639f5ac8c2cb")
 		)
 		(pad "G5" smd circle
 			(at -2.000504 -1.000252)
@@ -52909,7 +52848,7 @@
 			(net 237 "/MCU_GPIO/POWER.CHG_STAT")
 			(pinfunction "P1_19")
 			(pintype "bidirectional")
-			(uuid "8a26f50d-4ee3-4397-a397-fab81ee947ce")
+			(uuid "9c1db791-e2a0-43bf-b66b-906d38a580a4")
 		)
 		(pad "G7" smd circle
 			(at -1.000252 -1.000252)
@@ -52918,7 +52857,7 @@
 			(net 410 "/MCU_PWR/Vmcu_vdd")
 			(pinfunction "VDD")
 			(pintype "power_in")
-			(uuid "b6d786a4-4fe9-4e1f-bb48-d77f5e8b0465")
+			(uuid "7aadbf45-5869-4ae2-be66-a78066edbbb9")
 		)
 		(pad "G11" smd circle
 			(at 1.000252 -1.000252)
@@ -52927,7 +52866,7 @@
 			(net 412 "/MCU_PWR/Vmcu_vdd_p3")
 			(pinfunction "VDD_P3")
 			(pintype "power_in")
-			(uuid "c7eca86d-3d74-47d4-9deb-8b619d467fa0")
+			(uuid "b82feccb-57aa-40fa-9e64-5655682efd06")
 		)
 		(pad "G13" smd circle
 			(at 2.000504 -1.000252)
@@ -52936,7 +52875,7 @@
 			(net 197 "/MCU_GPIO/UI.BTN_0")
 			(pinfunction "P0_15")
 			(pintype "bidirectional")
-			(uuid "91c7a6a9-a3ae-4e40-a82b-d04c4d00f799")
+			(uuid "5b45629c-0a73-4ed4-9a89-8448054960d0")
 		)
 		(pad "G14" smd circle
 			(at 2.50063 -1.000252)
@@ -52945,7 +52884,7 @@
 			(net 545 "/MCU/ECG_CS_Z")
 			(pinfunction "P3_5")
 			(pintype "bidirectional")
-			(uuid "bfa3d807-8b44-48cf-86e0-9b38b05a4049")
+			(uuid "acfd1767-b8cc-4a7c-a984-bebb940595ca")
 		)
 		(pad "G16" smd circle
 			(at 3.500882 -1.000252)
@@ -52954,7 +52893,7 @@
 			(net 285 "/Display/DISP_PWM")
 			(pinfunction "P3_12")
 			(pintype "bidirectional")
-			(uuid "745d46a0-cde1-403b-865a-9db9aa60b7f6")
+			(uuid "4dec24ef-84c0-4e23-aada-a83c7de58900")
 		)
 		(pad "H1" smd circle
 			(at -4.001008 -0.500126)
@@ -52963,7 +52902,7 @@
 			(net 127 "/MCU_STORAGE/USDHC_D4")
 			(pinfunction "P2_1")
 			(pintype "bidirectional")
-			(uuid "becbadac-8498-4c39-90d1-a0ba509ad9a6")
+			(uuid "2fcdec5e-d5a4-4b49-b100-a708d8324a4e")
 		)
 		(pad "H2" smd circle
 			(at -3.500882 -0.500126)
@@ -52972,7 +52911,7 @@
 			(net 129 "/MCU_STORAGE/USDHC_D5")
 			(pinfunction "P2_0")
 			(pintype "bidirectional")
-			(uuid "c6c2ce0f-fae4-49ef-b1db-d2a24beb8ab1")
+			(uuid "bd3556e6-b0a3-4d2a-94c4-bfcd1ba8fb89")
 		)
 		(pad "H3" smd circle
 			(at -3.000756 -0.500126)
@@ -52981,7 +52920,7 @@
 			(net 122 "/MCU_STORAGE/USDHC_D1")
 			(pinfunction "P2_2")
 			(pintype "bidirectional")
-			(uuid "4b6fbf8b-2a8d-4f89-a80b-8900d804c8b6")
+			(uuid "74f2cc7d-ee68-41f3-87a5-7f43a85b36a8")
 		)
 		(pad "H5" smd circle
 			(at -2.000504 -0.500126)
@@ -52990,7 +52929,7 @@
 			(net 2 "GND")
 			(pinfunction "VSS")
 			(pintype "power_out")
-			(uuid "46d12bd5-71e0-48b3-83a3-0253b35b4b55")
+			(uuid "a7a40582-7f18-4a6e-a4df-a9a0a676efca")
 		)
 		(pad "H6" smd circle
 			(at -1.500378 -0.500126)
@@ -52999,7 +52938,7 @@
 			(net 410 "/MCU_PWR/Vmcu_vdd")
 			(pinfunction "VDD")
 			(pintype "power_in")
-			(uuid "1575583a-562c-4a09-8c94-f223301a5076")
+			(uuid "4d97290e-e5da-4006-9353-e2a70f7bbf4e")
 		)
 		(pad "H8" smd circle
 			(at -0.500126 -0.500126)
@@ -53008,7 +52947,7 @@
 			(net 410 "/MCU_PWR/Vmcu_vdd")
 			(pinfunction "VDD")
 			(pintype "power_in")
-			(uuid "f6bc1102-3cb7-4550-bfa9-7a8d61c9944d")
+			(uuid "68ec4720-b1fd-4ea9-a4e3-0eb89fe85d1b")
 		)
 		(pad "H9" smd circle
 			(at 0 -0.500126)
@@ -53017,7 +52956,7 @@
 			(net 2 "GND")
 			(pinfunction "VSS")
 			(pintype "power_out")
-			(uuid "5d1a6368-6838-421e-a85c-20643ac035c3")
+			(uuid "e60951b3-dbc0-4783-bec0-1e420364c25e")
 		)
 		(pad "H10" smd circle
 			(at 0.500126 -0.500126)
@@ -53026,7 +52965,7 @@
 			(net 412 "/MCU_PWR/Vmcu_vdd_p3")
 			(pinfunction "VDD_P3")
 			(pintype "power_in")
-			(uuid "b8388b62-58d9-44cd-8d0c-12452fed2938")
+			(uuid "eda59129-79ff-4605-aece-55166733a655")
 		)
 		(pad "H12" smd circle
 			(at 1.500378 -0.500126)
@@ -53035,7 +52974,7 @@
 			(net 412 "/MCU_PWR/Vmcu_vdd_p3")
 			(pinfunction "VDD_P3")
 			(pintype "power_in")
-			(uuid "a9701a96-c412-47a2-aa2d-ba63bcebc99b")
+			(uuid "e8f2247f-7f3d-4f78-9c36-04cc36c45b23")
 		)
 		(pad "H13" smd circle
 			(at 2.000504 -0.500126)
@@ -53044,7 +52983,7 @@
 			(net 2 "GND")
 			(pinfunction "VSS")
 			(pintype "power_out")
-			(uuid "1cb73c23-5d09-422b-aaa7-55c82435f193")
+			(uuid "0edf3cb9-8950-4c22-9983-8972c1354e0a")
 		)
 		(pad "H15" smd circle
 			(at 3.000756 -0.500126)
@@ -53053,7 +52992,7 @@
 			(net 542 "/MCU/NASAL_SCK_Z")
 			(pinfunction "P3_15")
 			(pintype "bidirectional")
-			(uuid "ef8845e9-8abd-4eb4-93e0-4d6c982a29b7")
+			(uuid "5492be7c-5223-4629-a7c6-7ca3985c7010")
 		)
 		(pad "H16" smd circle
 			(at 3.500882 -0.500126)
@@ -53062,7 +53001,7 @@
 			(net 239 "unconnected-(U6E-P3_13-PadH16)")
 			(pinfunction "P3_13")
 			(pintype "bidirectional+no_connect")
-			(uuid "4f1535a2-5719-476d-9463-9dd3a72a5244")
+			(uuid "e94f9d34-9c1a-42f5-874f-01336d96bb59")
 		)
 		(pad "H17" smd circle
 			(at 4.001008 -0.500126)
@@ -53071,7 +53010,7 @@
 			(net 541 "/MCU/NASAL_DAT_FROM_MCU_Z")
 			(pinfunction "P3_14")
 			(pintype "bidirectional")
-			(uuid "595473b5-93b9-4d1c-bcea-425685c4e46b")
+			(uuid "e6e1593a-7628-425f-942b-0fa052f54c81")
 		)
 		(pad "J3" smd circle
 			(at -3.000756 0)
@@ -53080,7 +53019,7 @@
 			(net 124 "/MCU_STORAGE/USDHC_D0")
 			(pinfunction "P2_3")
 			(pintype "bidirectional")
-			(uuid "71748f42-ef88-4507-bdc2-08fddfd99a7b")
+			(uuid "9cb48414-0142-4075-ab02-b2a9a3a1ebb8")
 		)
 		(pad "J4" smd circle
 			(at -2.50063 0)
@@ -53089,7 +53028,7 @@
 			(net 2 "GND")
 			(pinfunction "VSS")
 			(pintype "power_out")
-			(uuid "03f0a649-a7d0-4b5c-9442-3125022f8ef5")
+			(uuid "13e476a5-4d77-4816-8f39-e2afe0a30b99")
 		)
 		(pad "J8" smd circle
 			(at -0.500126 0)
@@ -53098,7 +53037,7 @@
 			(net 2 "GND")
 			(pinfunction "VSS")
 			(pintype "power_out")
-			(uuid "e7890296-ce17-466b-adbb-d434c4640dbf")
+			(uuid "badd0d9c-757f-4d1a-8175-bdcc52cf96ca")
 		)
 		(pad "J10" smd circle
 			(at 0.500126 0)
@@ -53107,7 +53046,7 @@
 			(net 2 "GND")
 			(pinfunction "VSS")
 			(pintype "power_out")
-			(uuid "94fbe4c3-ea6e-402c-b27a-4d4552f08090")
+			(uuid "53b9c8a6-9b85-432d-a392-0173203645e0")
 		)
 		(pad "J14" smd circle
 			(at 2.50063 0)
@@ -53116,7 +53055,7 @@
 			(net 2 "GND")
 			(pinfunction "VSS")
 			(pintype "power_out")
-			(uuid "e1fec3cb-a6a2-4baf-bbc5-031b4139fed6")
+			(uuid "62746262-bfe9-47d1-b6d5-4dff14783ec1")
 		)
 		(pad "J15" smd circle
 			(at 3.000756 0)
@@ -53125,7 +53064,7 @@
 			(net 544 "/MCU/NASAL_DAT_TO_MCU_Z")
 			(pinfunction "P3_16")
 			(pintype "bidirectional")
-			(uuid "a250e630-97b2-4dd0-9182-b9d9d5d80028")
+			(uuid "972eecaf-68ed-4862-9d83-88859966d0c1")
 		)
 		(pad "K1" smd circle
 			(at -4.001008 0.500126)
@@ -53134,7 +53073,7 @@
 			(net 194 "/MCU_STORAGE/USDHC_CMD")
 			(pinfunction "P2_5")
 			(pintype "bidirectional")
-			(uuid "6c0beaed-c331-4418-98b0-b727d4495602")
+			(uuid "dbc8f989-cb83-4e11-83f2-4dbc9b881e26")
 		)
 		(pad "K2" smd circle
 			(at -3.500882 0.500126)
@@ -53143,7 +53082,7 @@
 			(net 125 "/MCU_STORAGE/USDHC_D3")
 			(pinfunction "P2_6")
 			(pintype "bidirectional")
-			(uuid "44720a39-f826-4fcc-9eaa-938f97db960e")
+			(uuid "78f012fb-5da9-499b-b764-d20b0a26ce32")
 		)
 		(pad "K3" smd circle
 			(at -3.000756 0.500126)
@@ -53152,7 +53091,7 @@
 			(net 201 "/MCU_STORAGE/USDHC_CLK")
 			(pinfunction "P2_4")
 			(pintype "bidirectional")
-			(uuid "2b42c9a2-7ac2-422f-b744-86880a5821e1")
+			(uuid "6209df6d-56fb-4a15-a506-d2363db242a5")
 		)
 		(pad "K5" smd circle
 			(at -2.000504 0.500126)
@@ -53161,7 +53100,7 @@
 			(net 568 "unconnected-(U6A-P1_20-PadK5)")
 			(pinfunction "P1_20")
 			(pintype "bidirectional+no_connect")
-			(uuid "4fe88824-b075-43db-964b-3b26c13be49d")
+			(uuid "1de1c82b-0106-4f94-805b-abc5a788fd44")
 		)
 		(pad "K6" smd circle
 			(at -1.500378 0.500126)
@@ -53170,7 +53109,7 @@
 			(net 281 "/MCU_PWR/VDD_LDO_CORE_IN")
 			(pinfunction "VDD_LDO_CORE")
 			(pintype "power_in")
-			(uuid "73c49b3b-5d70-4bd3-bd8f-223aea57fa4d")
+			(uuid "0ba55628-14f8-49a9-b767-161cff468979")
 		)
 		(pad "K8" smd circle
 			(at -0.500126 0.500126)
@@ -53179,7 +53118,7 @@
 			(net 411 "/MCU_PWR/Vmcu_vdd_p2")
 			(pinfunction "VDD_P2")
 			(pintype "power_in")
-			(uuid "8a32aed0-dac4-4b42-abe7-d764ee9e740a")
+			(uuid "4e65ad86-332e-476c-b28c-c07e4dd2d039")
 		)
 		(pad "K9" smd circle
 			(at 0 0.500126)
@@ -53188,7 +53127,7 @@
 			(net 2 "GND")
 			(pinfunction "VSS")
 			(pintype "power_out")
-			(uuid "ce445e45-26c8-4a06-a24a-206533af725a")
+			(uuid "82baad8a-bf8e-4ef5-9c9d-546ec8d7902f")
 		)
 		(pad "K10" smd circle
 			(at 0.500126 0.500126)
@@ -53197,7 +53136,7 @@
 			(net 121 "/MCU_PWR/VDD_CORE")
 			(pinfunction "VDD_CORE")
 			(pintype "power_in")
-			(uuid "1917e691-b099-4a9f-a687-8ac1ec1d71ee")
+			(uuid "ffa48ad2-c8b9-41c1-974d-3a43c2f25eb0")
 		)
 		(pad "K12" smd circle
 			(at 1.500378 0.500126)
@@ -53206,7 +53145,7 @@
 			(net 248 "unconnected-(U6H-P5_5-PadK12)")
 			(pinfunction "P5_5")
 			(pintype "bidirectional+no_connect")
-			(uuid "650bf9f5-d865-4fe3-bcae-edb5bf51adff")
+			(uuid "b2f99105-a421-4788-87eb-49127b6bd043")
 		)
 		(pad "K13" smd circle
 			(at 2.000504 0.500126)
@@ -53215,7 +53154,7 @@
 			(net 253 "unconnected-(U6H-P5_6-PadK13)")
 			(pinfunction "P5_6")
 			(pintype "bidirectional+no_connect")
-			(uuid "218e0d48-bb3b-49b1-a071-81505afdd3fe")
+			(uuid "061ce344-2688-41ef-8025-c31cc23beb05")
 		)
 		(pad "K15" smd circle
 			(at 3.000756 0.500126)
@@ -53224,7 +53163,7 @@
 			(net 543 "/MCU/NASAL_CS_Z")
 			(pinfunction "P3_17")
 			(pintype "bidirectional")
-			(uuid "bbfecd43-e80b-4f2b-9af2-20d05f06c059")
+			(uuid "9286aab3-4b50-4d80-83c9-b9397c454227")
 		)
 		(pad "K16" smd circle
 			(at 3.500882 0.500126)
@@ -53233,7 +53172,7 @@
 			(net 440 "/MCU/UI_RGB.USER_LED_R")
 			(pinfunction "P3_18")
 			(pintype "bidirectional")
-			(uuid "19e85d22-4233-4ca4-a756-97645f2b8894")
+			(uuid "616fdb2f-127b-48f5-adb5-eb28726ee619")
 		)
 		(pad "K17" smd circle
 			(at 4.001008 0.500126)
@@ -53242,7 +53181,7 @@
 			(net 442 "/MCU/UI_RGB.USER_LED_G")
 			(pinfunction "P3_19")
 			(pintype "bidirectional")
-			(uuid "0cb44533-6e33-4f88-9d0e-7f2d6cb3ca66")
+			(uuid "d4bb123e-1136-4007-9e87-452e525d6f77")
 		)
 		(pad "L2" smd circle
 			(at -3.500882 1.000252)
@@ -53251,7 +53190,7 @@
 			(net 123 "/MCU_STORAGE/USDHC_D2")
 			(pinfunction "P2_7")
 			(pintype "bidirectional")
-			(uuid "7a7fcf09-5601-491a-8ee6-9f962ce793f4")
+			(uuid "4df1585c-dbcf-4a88-9d2f-b56c1353e892")
 		)
 		(pad "L4" smd circle
 			(at -2.50063 1.000252)
@@ -53260,7 +53199,7 @@
 			(net 199 "/MCU_GPIO/POWER.VEN_STORAGE")
 			(pinfunction "P1_22")
 			(pintype "bidirectional")
-			(uuid "c5d360fd-63d5-4805-92a1-96764c2c2b93")
+			(uuid "2741111d-aadf-4ee6-ba8c-348153b72a77")
 		)
 		(pad "L5" smd circle
 			(at -2.000504 1.000252)
@@ -53269,7 +53208,7 @@
 			(net 522 "/MCU/AUDIO_MCLK_Z")
 			(pinfunction "P1_21")
 			(pintype "bidirectional")
-			(uuid "b4ee1a95-988d-47e7-9fd5-5ab80c5e9981")
+			(uuid "13bcee32-e8e3-4962-bce6-f36ef34d0a2a")
 		)
 		(pad "L7" smd circle
 			(at -1.000252 1.000252)
@@ -53278,7 +53217,7 @@
 			(net 411 "/MCU_PWR/Vmcu_vdd_p2")
 			(pinfunction "VDD_P2")
 			(pintype "power_in")
-			(uuid "bf762794-a2d7-498f-9be7-03a3f380998e")
+			(uuid "f4c70d60-5ce6-4374-b1a4-d396c28ce530")
 		)
 		(pad "L11" smd circle
 			(at 1.000252 1.000252)
@@ -53287,7 +53226,7 @@
 			(net 121 "/MCU_PWR/VDD_CORE")
 			(pinfunction "VDD_CORE")
 			(pintype "power_in")
-			(uuid "896d435d-460f-4010-88cc-ba3de026aef9")
+			(uuid "9e695ef2-ca44-46b8-94b6-f1493e661a10")
 		)
 		(pad "L13" smd circle
 			(at 2.000504 1.000252)
@@ -53296,7 +53235,7 @@
 			(net 255 "unconnected-(U6H-P5_7-PadL13)")
 			(pinfunction "P5_7")
 			(pintype "bidirectional+no_connect")
-			(uuid "36eaa310-ccd1-43d5-8a08-116405e3fc3f")
+			(uuid "c41ee055-652f-4d18-b4cb-ec34e81c7b64")
 		)
 		(pad "L14" smd circle
 			(at 2.50063 1.000252)
@@ -53305,7 +53244,7 @@
 			(net 202 "/MCU_GPIO/POWER.VEN_SYS_BASE")
 			(pinfunction "P5_8")
 			(pintype "bidirectional")
-			(uuid "a2140e53-1855-442d-a8f0-8d7e8eaf703f")
+			(uuid "c66016fc-fe1e-4e63-b236-6817ee534def")
 		)
 		(pad "L16" smd circle
 			(at 3.500882 1.000252)
@@ -53314,7 +53253,7 @@
 			(net 157 "/AUDIO/AUDIO.DAT")
 			(pinfunction "P3_21")
 			(pintype "bidirectional")
-			(uuid "d33a8262-2ba5-4517-ba62-1d15c3fd88ee")
+			(uuid "6782288f-88d5-44d1-8ef6-350abe133773")
 		)
 		(pad "M1" smd circle
 			(at -4.001008 1.500378)
@@ -53323,7 +53262,7 @@
 			(net 128 "/MCU_STORAGE/USDHC_D6")
 			(pinfunction "P2_9")
 			(pintype "bidirectional")
-			(uuid "ef832748-c692-4070-ad36-6c747b707368")
+			(uuid "503461b9-2d36-4956-a694-2a97aa4d73dd")
 		)
 		(pad "M2" smd circle
 			(at -3.500882 1.500378)
@@ -53332,7 +53271,7 @@
 			(net 126 "/MCU_STORAGE/USDHC_D7")
 			(pinfunction "P2_8")
 			(pintype "bidirectional")
-			(uuid "58af1f11-1626-4703-ba95-f5296817fa8a")
+			(uuid "4181a201-ed15-442e-9c53-d8c8941f6943")
 		)
 		(pad "M3" smd circle
 			(at -3.000756 1.500378)
@@ -53341,7 +53280,7 @@
 			(net 443 "/MCU/UI_RGB.USER_LED_B")
 			(pinfunction "P2_10")
 			(pintype "bidirectional")
-			(uuid "b29e0ca0-1285-47b5-b840-ff4e256a71cf")
+			(uuid "b8f2a19f-bcb2-40bb-a7c2-0e315f7a4146")
 		)
 		(pad "M4" smd circle
 			(at -2.50063 1.500378)
@@ -53350,7 +53289,7 @@
 			(net 203 "/MCU_GPIO/POWER.VEN_BLE")
 			(pinfunction "P1_23")
 			(pintype "bidirectional")
-			(uuid "8eb9e608-56b1-4095-a15c-30b19091020c")
+			(uuid "daf0360e-13db-4e3e-a9a6-0551323194f4")
 		)
 		(pad "M6" smd circle
 			(at -1.500378 1.500378)
@@ -53359,7 +53298,7 @@
 			(net 558 "unconnected-(U6H-P4_4-PadM6)")
 			(pinfunction "P4_4")
 			(pintype "bidirectional+no_connect")
-			(uuid "0e1ca41d-fcb8-4ba3-aecc-91a817995769")
+			(uuid "22b1b408-1f76-42b6-9a2f-bcb09b8cf83a")
 		)
 		(pad "M8" smd circle
 			(at -0.500126 1.500378)
@@ -53368,7 +53307,7 @@
 			(net 559 "unconnected-(U6H-P4_5-PadM8)")
 			(pinfunction "P4_5")
 			(pintype "bidirectional+no_connect")
-			(uuid "0bf0fd09-2db1-4826-a7ca-e7b127673f33")
+			(uuid "5cd2e397-f5d8-4a99-80ad-5a13f1e09ffb")
 		)
 		(pad "M10" smd circle
 			(at 0.500126 1.500378)
@@ -53377,7 +53316,7 @@
 			(net 556 "/MCU_SUP/VBAT_WAKEUP")
 			(pinfunction "P5_2")
 			(pintype "bidirectional")
-			(uuid "cc58d7c9-a17a-4323-a0e3-9995a66f2027")
+			(uuid "e79aa04f-b387-4130-9d20-a4c13a49f750")
 		)
 		(pad "M12" smd circle
 			(at 1.500378 1.500378)
@@ -53386,7 +53325,7 @@
 			(net 224 "unconnected-(U6H-P5_4-PadM12)")
 			(pinfunction "P5_4")
 			(pintype "bidirectional+no_connect")
-			(uuid "93930b49-25aa-4c1a-8d46-5cf24d4290b8")
+			(uuid "114b8b98-bd6e-4659-ac93-bbc0a66d128e")
 		)
 		(pad "M14" smd circle
 			(at 2.50063 1.500378)
@@ -53395,7 +53334,7 @@
 			(net 245 "unconnected-(U6H-P5_9-PadM14)")
 			(pinfunction "P5_9")
 			(pintype "bidirectional+no_connect")
-			(uuid "e03300a7-2e94-47fb-89b7-3ac9e307a0a1")
+			(uuid "7237e652-8ea9-4360-9f14-264bb45d4f96")
 		)
 		(pad "M15" smd circle
 			(at 3.000756 1.500378)
@@ -53404,7 +53343,7 @@
 			(net 243 "/MCU/LTE_UART.LTE_CTS")
 			(pinfunction "P3_23")
 			(pintype "bidirectional")
-			(uuid "4690bea9-f0db-49c9-9c71-2c68abd1496d")
+			(uuid "0371fc4d-b716-4d3c-9bf4-31ba5a72e073")
 		)
 		(pad "M16" smd circle
 			(at 3.500882 1.500378)
@@ -53413,7 +53352,7 @@
 			(net 527 "/MCU/LTE_UART_LTE_RTS_Z")
 			(pinfunction "P3_22")
 			(pintype "bidirectional")
-			(uuid "105dcd59-0258-4d7b-add1-e6967adf5fd1")
+			(uuid "66ba40f4-fbd5-4d03-8ae0-5790984d6eb1")
 		)
 		(pad "M17" smd circle
 			(at 4.001008 1.500378)
@@ -53422,7 +53361,7 @@
 			(net 166 "/MCU/LTE_UART.LTE_TO_MCU")
 			(pinfunction "P3_20")
 			(pintype "bidirectional")
-			(uuid "04dececf-da1c-4a6c-b1d1-0474286d071c")
+			(uuid "1cc4db42-ebeb-4f94-840a-5f00370b62c9")
 		)
 		(pad "N4" smd circle
 			(at -2.50063 2.000504)
@@ -53431,7 +53370,7 @@
 			(net 205 "/MCU_GPIO/POWER.VEN_SYS")
 			(pinfunction "P2_11")
 			(pintype "bidirectional")
-			(uuid "60bfea35-29e1-4632-87ba-3d6a0b2238f2")
+			(uuid "5bafad28-20e8-4737-9fbc-64a2fe3e4620")
 		)
 		(pad "N5" smd circle
 			(at -2.000504 2.000504)
@@ -53440,7 +53379,7 @@
 			(net 413 "/MCU_PWR/Vmcu_vdd_p4")
 			(pinfunction "VDD_P4")
 			(pintype "power_in")
-			(uuid "52b3177d-4c65-4fb7-a024-fddc982d2246")
+			(uuid "24ddbedd-9f93-49f4-94de-d2afe471f9bc")
 		)
 		(pad "N7" smd circle
 			(at -1.000252 2.000504)
@@ -53449,7 +53388,7 @@
 			(net 240 "unconnected-(U6H-P4_6-PadN7)")
 			(pinfunction "P4_6")
 			(pintype "bidirectional+no_connect")
-			(uuid "3d4ed385-5cdc-4789-8f91-22217890a4fb")
+			(uuid "b2656c6b-5a2e-4f73-bdff-570fdbe6c4a9")
 		)
 		(pad "N8" smd circle
 			(at -0.500126 2.000504)
@@ -53458,7 +53397,7 @@
 			(net 503 "unconnected-(U6H-P4_14-PadN8)")
 			(pinfunction "P4_14")
 			(pintype "bidirectional+no_connect")
-			(uuid "6b92f70d-52cc-4d7b-a360-57689a199667")
+			(uuid "86544ba1-4cea-45c1-a219-507f3f170f63")
 		)
 		(pad "N10" smd circle
 			(at 0.500126 2.000504)
@@ -53467,7 +53406,7 @@
 			(net 250 "unconnected-(U6H-P4_18-PadN10)")
 			(pinfunction "P4_18")
 			(pintype "bidirectional+no_connect")
-			(uuid "a14c4daf-16c0-44a3-a6b4-0e618cf19696")
+			(uuid "4de56c31-b063-4629-a842-3d88dbec363b")
 		)
 		(pad "N11" smd circle
 			(at 1.000252 2.000504)
@@ -53476,7 +53415,7 @@
 			(net 249 "unconnected-(U6H-P5_3-PadN11)")
 			(pinfunction "P5_3")
 			(pintype "bidirectional+no_connect")
-			(uuid "1f8c88b4-705d-4b8c-b51b-7a2a4ba49016")
+			(uuid "d04c7ec9-d642-49a0-9f1f-c133cde576c2")
 		)
 		(pad "N13" smd circle
 			(at 2.000504 2.000504)
@@ -53485,7 +53424,7 @@
 			(net 2 "GND")
 			(pinfunction "VSS")
 			(pintype "power_out")
-			(uuid "54305c1e-65e2-4efe-91f0-22c8466b6636")
+			(uuid "5e8a88b3-54a1-40ea-9d56-79ac26ad36a0")
 		)
 		(pad "N14" smd circle
 			(at 2.50063 2.000504)
@@ -53494,7 +53433,7 @@
 			(net 118 "/MCU_PWR/VDD_SYS")
 			(pinfunction "VDD_SYS")
 			(pintype "power_in")
-			(uuid "4057d856-b97b-4a84-b523-5e06cd25c44c")
+			(uuid "bdbe7661-e04f-463c-b665-8f2d9d8c30ac")
 		)
 		(pad "P1" smd circle
 			(at -4.001008 2.50063)
@@ -53503,7 +53442,7 @@
 			(net 532 "/MCU/HEADBOX_DAT_FROM_MCU_Z")
 			(pinfunction "P4_0")
 			(pintype "bidirectional")
-			(uuid "c3a3f0ea-aae9-4b32-8515-7312c540c1cd")
+			(uuid "4f4384e4-8c76-4467-a7f3-6c1bd7dbc259")
 		)
 		(pad "P2" smd circle
 			(at -3.500882 2.50063)
@@ -53512,7 +53451,7 @@
 			(net 533 "/MCU/HEADBOX_SCK_Z")
 			(pinfunction "P4_1")
 			(pintype "bidirectional")
-			(uuid "42ce9ade-e7d7-4831-8762-93c9a577fdf2")
+			(uuid "fa1773be-af1d-4513-88d5-f4be559bc395")
 		)
 		(pad "P3" smd circle
 			(at -3.000756 2.50063)
@@ -53521,7 +53460,7 @@
 			(net 242 "unconnected-(U6H-ANA_0-PadP3)")
 			(pinfunction "ANA_0")
 			(pintype "bidirectional+no_connect")
-			(uuid "599d38b5-b35a-4865-a198-dcda44f4a0d2")
+			(uuid "d93f4864-4f5e-4524-afa2-ccc16a96a1ab")
 		)
 		(pad "P4" smd circle
 			(at -2.50063 2.50063)
@@ -53530,7 +53469,7 @@
 			(net 413 "/MCU_PWR/Vmcu_vdd_p4")
 			(pinfunction "VDD_P4")
 			(pintype "power_in")
-			(uuid "93b572fb-2b4d-4da9-9a4e-8d4556b357bf")
+			(uuid "6eb85966-9432-4fef-8c02-a2a08c6bdb62")
 		)
 		(pad "P6" smd circle
 			(at -1.500378 2.50063)
@@ -53539,7 +53478,7 @@
 			(net 2 "GND")
 			(pinfunction "VSS_P4")
 			(pintype "power_out")
-			(uuid "78123b24-92b8-40a3-8383-f8216b305024")
+			(uuid "3dc0935d-a5b1-4081-ac80-6adc8d55e4fb")
 		)
 		(pad "P7" smd circle
 			(at -1.000252 2.50063)
@@ -53548,7 +53487,7 @@
 			(net 2 "GND")
 			(pinfunction "VSS_P4")
 			(pintype "power_out")
-			(uuid "c24fd747-1e55-45fb-b007-e703c1c312f2")
+			(uuid "dd26fc0d-6f55-4f77-85e4-905b45f6bce9")
 		)
 		(pad "P9" smd circle
 			(at 0 2.50063)
@@ -53557,7 +53496,7 @@
 			(net 2 "GND")
 			(pinfunction "VSS_P4")
 			(pintype "power_out")
-			(uuid "e72ce466-abc4-4f1c-9bb7-3ca7fa93a01e")
+			(uuid "5567b82b-c51e-4c63-b7dd-cb9439a14aab")
 		)
 		(pad "P11" smd circle
 			(at 1.000252 2.50063)
@@ -53566,7 +53505,7 @@
 			(net 146 "Net-(U6D-USB1_ID)")
 			(pinfunction "USB1_ID")
 			(pintype "bidirectional")
-			(uuid "26f05d9d-2503-491e-a390-0cae74c35f8d")
+			(uuid "7796d82a-cb09-42c2-a2b5-0fe88bcb657a")
 		)
 		(pad "P12" smd circle
 			(at 1.500378 2.50063)
@@ -53575,7 +53514,7 @@
 			(net 2 "GND")
 			(pinfunction "VSS")
 			(pintype "power_out")
-			(uuid "dbeef4a9-ccc2-44f2-8bd5-514716650a8b")
+			(uuid "a1522c8f-91d2-482d-8044-c0d5dc2e8464")
 		)
 		(pad "P14" smd circle
 			(at 2.50063 2.50063)
@@ -53584,7 +53523,7 @@
 			(net 2 "GND")
 			(pinfunction "VSS")
 			(pintype "power_out")
-			(uuid "0b6d2612-d324-4cba-a85e-4d3771d92450")
+			(uuid "786f9164-85e3-4318-9e43-590f3a7b0c6e")
 		)
 		(pad "P15" smd circle
 			(at 3.000756 2.50063)
@@ -53593,7 +53532,7 @@
 			(net 117 "/MCU_PWR/VDD_LDO_SYS_IN")
 			(pinfunction "VDD_LDO_SYS")
 			(pintype "power_in")
-			(uuid "156860f5-60a8-4ec4-a2bc-d3c2d85d32a8")
+			(uuid "11c6db70-25a0-4c3e-9aa9-375e657c7812")
 		)
 		(pad "P16" smd circle
 			(at 3.500882 2.50063)
@@ -53602,7 +53541,7 @@
 			(net 2 "GND")
 			(pinfunction "VSS_DCDC")
 			(pintype "power_out")
-			(uuid "1928efc8-2e1f-41b5-a903-32f0b3660386")
+			(uuid "4969c164-8c69-4d85-b739-216f06a5fdaa")
 		)
 		(pad "P17" smd circle
 			(at 4.001008 2.50063)
@@ -53611,7 +53550,7 @@
 			(net 142 "/MCU_PWR/DCDC_LX")
 			(pinfunction "DCDC_LX")
 			(pintype "unspecified")
-			(uuid "b97039e9-6675-4346-97f9-c901f7daf2de")
+			(uuid "91522fba-a44b-4efb-be14-ebbc9b5af232")
 		)
 		(pad "R3" smd circle
 			(at -3.000756 3.000756)
@@ -53620,7 +53559,7 @@
 			(net 223 "unconnected-(U6H-ANA_1-PadR3)")
 			(pinfunction "ANA_1")
 			(pintype "bidirectional+no_connect")
-			(uuid "b071096d-4742-45f0-b987-906659402c90")
+			(uuid "6de5ebb8-9007-4840-bce3-fbb7e0d56504")
 		)
 		(pad "R4" smd circle
 			(at -2.50063 3.000756)
@@ -53629,7 +53568,7 @@
 			(net 414 "/MCU_PWR/Vmcu_vdd_ana")
 			(pinfunction "VDD_ANA")
 			(pintype "power_in")
-			(uuid "90c5bb21-8786-4d5a-bb42-b3062c26cca7")
+			(uuid "ecf599bc-fbe0-4250-811a-b682340a9878")
 		)
 		(pad "R5" smd circle
 			(at -2.000504 3.000756)
@@ -53638,7 +53577,7 @@
 			(net 415 "/MCU_PWR/Vmcu_vdd_ana_vrefh")
 			(pinfunction "VREFH")
 			(pintype "power_in")
-			(uuid "a8ac1c33-f96e-439d-ba12-5642859a6a10")
+			(uuid "609c9980-1b64-4c23-b35e-da1fac09f42c")
 		)
 		(pad "R6" smd circle
 			(at -1.500378 3.000756)
@@ -53647,7 +53586,7 @@
 			(net 2 "GND")
 			(pinfunction "VREFL")
 			(pintype "power_in")
-			(uuid "40f42248-1e72-4e09-8638-5aff05f05b19")
+			(uuid "388f768d-a02f-4e50-8692-d1a5e6e761c2")
 		)
 		(pad "R8" smd circle
 			(at -0.500126 3.000756)
@@ -53656,7 +53595,7 @@
 			(net 220 "/MCU_GPIO/DBG_LED_2")
 			(pinfunction "P4_16")
 			(pintype "bidirectional")
-			(uuid "b37bf919-77c7-423f-8858-7903986c58d0")
+			(uuid "7a8501e5-4041-4067-8fca-12fda697f217")
 		)
 		(pad "R9" smd circle
 			(at 0 3.000756)
@@ -53665,7 +53604,7 @@
 			(net 176 "/MCU_GPIO/LTE_GPIO.RESET")
 			(pinfunction "P4_17")
 			(pintype "bidirectional")
-			(uuid "fb236416-2718-49f6-b143-f11b3ce02074")
+			(uuid "d6d3407c-b060-465b-8558-a4adbd706753")
 		)
 		(pad "R10" smd circle
 			(at 0.500126 3.000756)
@@ -53674,7 +53613,7 @@
 			(net 178 "/MCU_GPIO/LTE_GPIO.nPWR_ON")
 			(pinfunction "P4_19")
 			(pintype "bidirectional")
-			(uuid "fd7e72bd-218b-488a-9c05-db9eb03bef28")
+			(uuid "d5c05132-0a0c-4e3a-9f8a-2e80c1227d6a")
 		)
 		(pad "R12" smd circle
 			(at 1.500378 3.000756)
@@ -53683,7 +53622,7 @@
 			(net 12 "Net-(U6G-VDD_USB)")
 			(pinfunction "VDD_USB")
 			(pintype "power_in")
-			(uuid "730d3466-e565-4dc6-9f9c-ea93ad41a30f")
+			(uuid "5cad8466-bacc-49d5-a542-4afa9651b6cf")
 		)
 		(pad "R13" smd circle
 			(at 2.000504 3.000756)
@@ -53692,7 +53631,7 @@
 			(net 504 "/MCU_USB/HS_USB_D_P")
 			(pinfunction "USB1_DP")
 			(pintype "bidirectional")
-			(uuid "26f2e1c9-4beb-456e-b23b-3c944256812d")
+			(uuid "b6edb20f-1f0b-458a-b3b5-1fa05cf476f7")
 		)
 		(pad "R14" smd circle
 			(at 2.50063 3.000756)
@@ -53701,7 +53640,7 @@
 			(net 505 "/MCU_USB/HS_USB_D_N")
 			(pinfunction "USB1_DM")
 			(pintype "bidirectional")
-			(uuid "b306a16c-56c9-4d16-a23d-e3a910024ce6")
+			(uuid "c878b509-c56f-4230-a4a4-acdb76f54216")
 		)
 		(pad "R15" smd circle
 			(at 3.000756 3.000756)
@@ -53710,7 +53649,7 @@
 			(net 119 "/MCU_PWR/VDD_DCDC")
 			(pinfunction "VDD_DCDC")
 			(pintype "power_in")
-			(uuid "96e102c3-5f16-4d25-aa8a-130b8040b12f")
+			(uuid "ee6a1add-9c93-4ab8-9619-4bf98506b6af")
 		)
 		(pad "T1" smd circle
 			(at -4.001008 3.500882)
@@ -53719,7 +53658,7 @@
 			(net 271 "/HEAD_BOX/HEADBOX.DAT_TO_MCU")
 			(pinfunction "P4_2")
 			(pintype "bidirectional")
-			(uuid "2ce3b5cf-1b39-4473-abd7-c1e3a79d8b14")
+			(uuid "de82e7be-e256-4506-a438-ec39a9a58d59")
 		)
 		(pad "T2" smd circle
 			(at -3.500882 3.500882)
@@ -53728,7 +53667,7 @@
 			(net 560 "/MCU_GPIO/SPARE_ANA_4")
 			(pinfunction "ANA_4")
 			(pintype "bidirectional")
-			(uuid "41a1998f-777a-400a-a602-6e0532e55512")
+			(uuid "ea1b685e-cf84-4df4-a984-408a19dc3914")
 		)
 		(pad "T3" smd circle
 			(at -3.000756 3.500882)
@@ -53737,7 +53676,7 @@
 			(net 561 "/MCU_GPIO/SPARE_ANA_5")
 			(pinfunction "ANA_5")
 			(pintype "bidirectional")
-			(uuid "b0eef0a5-4f91-4f8c-b465-77daf612fa9b")
+			(uuid "648ce1c9-9d59-4c6c-8441-eed8ee969ea9")
 		)
 		(pad "T4" smd circle
 			(at -2.50063 3.500882)
@@ -53746,7 +53685,7 @@
 			(net 86 "/Display/DISP.RES")
 			(pinfunction "P4_7")
 			(pintype "bidirectional")
-			(uuid "84b589d6-5928-4b2e-b970-7fb6f595cc36")
+			(uuid "684c33ce-e7f7-4d9c-ac9b-795109166495")
 		)
 		(pad "T6" smd circle
 			(at -1.500378 3.500882)
@@ -53755,7 +53694,7 @@
 			(net 252 "/MCU_GPIO/DBG_LED_0")
 			(pinfunction "P4_12")
 			(pintype "bidirectional")
-			(uuid "b7f922eb-10da-43cf-a8ee-2a238ed52245")
+			(uuid "5aacfef8-f50f-4768-be97-7e16d6ee9fbe")
 		)
 		(pad "T7" smd circle
 			(at -1.000252 3.500882)
@@ -53764,7 +53703,7 @@
 			(net 226 "/MCU_GPIO/DBG_LED_1")
 			(pinfunction "P4_13")
 			(pintype "bidirectional")
-			(uuid "95899632-dc97-4d03-8f00-88f61066c3ff")
+			(uuid "07dff69f-d0ab-46f3-b14c-96c7e93d53da")
 		)
 		(pad "T8" smd circle
 			(at -0.500126 3.500882)
@@ -53773,7 +53712,7 @@
 			(net 247 "/MCU_GPIO/DBG_LED_3")
 			(pinfunction "P4_15")
 			(pintype "bidirectional")
-			(uuid "ba68b028-e104-44b2-9594-11d9cbcb8b7a")
+			(uuid "37649dbf-ab3a-4372-9e36-b424f34c9c42")
 		)
 		(pad "T10" smd circle
 			(at 0.500126 3.500882)
@@ -53782,7 +53721,7 @@
 			(net 251 "/MCU_GPIO/UI.DOCK_LED_0")
 			(pinfunction "P4_20")
 			(pintype "bidirectional")
-			(uuid "190a8f74-6b68-4ac4-9396-73adcbd97013")
+			(uuid "18f5b9a5-1e3d-4d94-a3c2-53fe486003b5")
 		)
 		(pad "T11" smd circle
 			(at 1.000252 3.500882)
@@ -53791,7 +53730,7 @@
 			(net 218 "/MCU_GPIO/UI.DOCK_LED_1")
 			(pinfunction "P4_21")
 			(pintype "bidirectional")
-			(uuid "21d48ba8-ff5d-44a7-a581-776bfc70d978")
+			(uuid "09c74e33-cadf-49fd-a8a2-9af679fd43f5")
 		)
 		(pad "T12" smd circle
 			(at 1.500378 3.500882)
@@ -53800,7 +53739,7 @@
 			(net 88 "/Display/DISP.D{slash}C")
 			(pinfunction "P4_22")
 			(pintype "bidirectional")
-			(uuid "d9ad005f-2d3d-4937-a692-3db10aa862f2")
+			(uuid "9e61a929-02f6-4f36-991c-0ac482dc484c")
 		)
 		(pad "T14" smd circle
 			(at 2.50063 3.500882)
@@ -53809,7 +53748,7 @@
 			(net 500 "/HEAD_BOX/HEADBOX.D_N")
 			(pinfunction "USB0_DM")
 			(pintype "bidirectional")
-			(uuid "d7b86eae-6535-43a6-971b-718282d8852d")
+			(uuid "c1b42104-5623-4066-82b5-c20a178839c7")
 		)
 		(pad "T15" smd circle
 			(at 3.000756 3.500882)
@@ -53818,7 +53757,7 @@
 			(net 501 "/HEAD_BOX/HEADBOX.D_P")
 			(pinfunction "USB0_DP")
 			(pintype "bidirectional")
-			(uuid "4f7b8605-bdaf-4230-9480-2f33333f5719")
+			(uuid "17114d86-de84-4357-91c7-18ca66bd3196")
 		)
 		(pad "T16" smd circle
 			(at 3.500882 3.500882)
@@ -53827,7 +53766,7 @@
 			(net 2 "GND")
 			(pinfunction "VSS")
 			(pintype "power_out")
-			(uuid "93409835-1f52-4236-9d22-8332e6dd878a")
+			(uuid "6a30a020-c968-4e6c-832e-b6594d87b331")
 		)
 		(pad "T17" smd circle
 			(at 4.001008 3.500882)
@@ -53836,7 +53775,7 @@
 			(net 7 "Vmcu")
 			(pinfunction "VDD_BAT")
 			(pintype "power_in")
-			(uuid "81a16149-d349-425e-b3fb-56a96008207f")
+			(uuid "fba3568c-0eaf-47e1-9568-7385a8e8164b")
 		)
 		(pad "U1" smd circle
 			(at -4.001008 4.001008)
@@ -53845,7 +53784,7 @@
 			(net 535 "/MCU/HEADBOX_CS_Z")
 			(pinfunction "P4_3")
 			(pintype "bidirectional")
-			(uuid "d253d7e2-8f8d-4ee9-a046-fdd57df18946")
+			(uuid "0a00c0a9-6041-4f1e-82e7-bb19dba784d2")
 		)
 		(pad "U2" smd circle
 			(at -3.500882 4.001008)
@@ -53854,7 +53793,7 @@
 			(net 48 "/MCU/TEMP")
 			(pinfunction "ANA_6")
 			(pintype "bidirectional")
-			(uuid "d92c27f6-d6b1-4d9b-89f9-5e2e6a4cd41b")
+			(uuid "d09b3df7-07f1-4c26-bae0-5455da8e24a4")
 		)
 		(pad "U4" smd circle
 			(at -2.50063 4.001008)
@@ -53863,7 +53802,7 @@
 			(net 228 "Net-(U6G-ANA_7{slash}VREFO)")
 			(pinfunction "ANA_7/VREFO")
 			(pintype "bidirectional")
-			(uuid "c9c7759e-c5c9-461a-91ba-4900a5674004")
+			(uuid "5831c77a-9cbc-4d31-b99e-cb9f75367c07")
 		)
 		(pad "U6" smd circle
 			(at -1.500378 4.001008)
@@ -53872,7 +53811,7 @@
 			(net 256 "unconnected-(U6H-ANA_14-PadU6)")
 			(pinfunction "ANA_14")
 			(pintype "bidirectional+no_connect")
-			(uuid "e3fc849f-4dc4-433a-8a69-31b2aad21033")
+			(uuid "7e583765-86b7-49f1-a17e-57db447e8c9f")
 		)
 		(pad "U8" smd circle
 			(at -0.500126 4.001008)
@@ -53881,7 +53820,7 @@
 			(net 254 "unconnected-(U6H-ANA_18-PadU8)")
 			(pinfunction "ANA_18")
 			(pintype "bidirectional+no_connect")
-			(uuid "edcc9c92-42bc-439a-bbc5-30b2ea690618")
+			(uuid "8f323f14-84a0-4499-bbd5-8da512f40d14")
 		)
 		(pad "U10" smd circle
 			(at 0.500126 4.001008)
@@ -53890,7 +53829,7 @@
 			(net 230 "unconnected-(U6H-ANA_22-PadU10)")
 			(pinfunction "ANA_22")
 			(pintype "bidirectional+no_connect")
-			(uuid "46f1610a-d23e-4a7c-9a36-829eac0ae444")
+			(uuid "4bd3b911-5b04-43b4-b82d-b12ea3494e20")
 		)
 		(pad "U12" smd circle
 			(at 1.500378 4.001008)
@@ -53899,7 +53838,7 @@
 			(net 219 "unconnected-(U6H-P4_23-PadU12)")
 			(pinfunction "P4_23")
 			(pintype "bidirectional+no_connect")
-			(uuid "312dfd46-bb4e-4123-a59e-63b3fd5cd7a8")
+			(uuid "d723b30f-87ce-4f5c-9379-736ebd0bc597")
 		)
 		(pad "U14" smd circle
 			(at 2.50063 4.001008)
@@ -53908,7 +53847,7 @@
 			(net 293 "/MCU_USB/USB_VBUS")
 			(pinfunction "USB1_VBUS")
 			(pintype "bidirectional")
-			(uuid "80bcff90-3619-43cb-970c-e3c551cd7a72")
+			(uuid "504130f8-9dae-483f-a4a5-4f7c7575502d")
 		)
 		(pad "U16" smd circle
 			(at 3.500882 4.001008)
@@ -53917,7 +53856,7 @@
 			(net 553 "/MCU_SUP/EXTAL32")
 			(pinfunction "P5_0")
 			(pintype "bidirectional")
-			(uuid "52c8b54f-c169-47c2-afdf-5e8d104ab0ae")
+			(uuid "91baf743-f9da-4751-a8a8-85ac799d1fa1")
 		)
 		(pad "U17" smd circle
 			(at 4.001008 4.001008)
@@ -53926,7 +53865,7 @@
 			(net 552 "/MCU_SUP/XTAL32")
 			(pinfunction "P5_1")
 			(pintype "bidirectional")
-			(uuid "1a730d63-0078-4dfe-a400-d2fca5a556e0")
+			(uuid "ea2471c6-abfd-421b-991a-8daf271adb89")
 		)
 		(model "${KIPRJMOD}/0sts-bfp.pretty/VFBGA184_SOT2172-1_PBGA-184_NXP.step"
 			(offset
@@ -162844,7 +162783,7 @@
 		(property "Reference" "U22"
 			(at -0.325 4.385 0)
 			(layer "B.SilkS")
-			(uuid "51e5f547-3ef3-4872-8866-1d92431e2d66")
+			(uuid "d9deba3e-61b0-4931-9d4c-9455643d3843")
 			(effects
 				(font
 					(size 1 1)
@@ -162856,7 +162795,7 @@
 		(property "Value" "TXS0108EPWR"
 			(at 7.295 -4.385 0)
 			(layer "B.Fab")
-			(uuid "df2ef93c-22ed-44b2-b677-69ecdf4510fb")
+			(uuid "aa84b524-f625-467b-a939-9a7338a8f963")
 			(effects
 				(font
 					(size 1 1)
@@ -162869,7 +162808,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "bbe0546e-ba82-43fc-acc9-131047f5d998")
+			(uuid "6dc658e6-36bf-40f2-90db-5d2bbc727220")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -162882,7 +162821,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "58b29eaa-17be-4017-b77c-af2d639851ff")
+			(uuid "25bf7bc0-e380-4fd0-a867-2312aee4a1eb")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -162895,7 +162834,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "ab75ffa5-64a7-42fa-8bae-6a136465b846")
+			(uuid "7ce2f621-86fb-494f-84a5-e4d6300ce873")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -162909,7 +162848,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "2ec91250-bd01-4f5f-9138-da5c21bcef7d")
+			(uuid "ef8d6e5f-f729-495f-a912-4282f476d822")
 			(effects
 				(font
 					(size 1 1)
@@ -162923,7 +162862,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "50be26cb-d964-41e2-a4d3-2715bcceabef")
+			(uuid "7c898a4d-ebfa-46c8-a053-fe884b95f7d4")
 			(effects
 				(font
 					(size 1 1)
@@ -162937,7 +162876,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "76ff8d4f-ae2e-46cd-bc01-533c3d6668f3")
+			(uuid "f920d8a9-52ef-4b58-945a-55a80cdab64b")
 			(effects
 				(font
 					(size 1 1)
@@ -162951,7 +162890,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "5a736506-f8fd-47f2-bf3d-fe9580477a9d")
+			(uuid "24eb0579-1e83-4a26-a674-db433e85a11a")
 			(effects
 				(font
 					(size 1 1)
@@ -162973,7 +162912,7 @@
 				(type solid)
 			)
 			(layer "B.SilkS")
-			(uuid "5bff09b7-8413-4c0e-9968-c253024e6a69")
+			(uuid "5b2aa783-1357-42e7-8145-2dc3e2464e5a")
 		)
 		(fp_line
 			(start 2.2 -3.45)
@@ -162983,7 +162922,7 @@
 				(type solid)
 			)
 			(layer "B.SilkS")
-			(uuid "4fb99079-22f5-47ab-8706-d7c5f89d7c52")
+			(uuid "db7e564b-35df-4231-a5c5-b2221b095055")
 		)
 		(fp_circle
 			(center -4.19 2.925)
@@ -162994,7 +162933,7 @@
 			)
 			(fill none)
 			(layer "B.SilkS")
-			(uuid "fb9d181a-e191-4670-91cb-873efe1d55bc")
+			(uuid "38871e50-b3df-4baa-8259-d89c54578aa1")
 		)
 		(fp_line
 			(start 3.91 3.55)
@@ -163004,7 +162943,7 @@
 				(type solid)
 			)
 			(layer "B.CrtYd")
-			(uuid "4ee41d3f-d34c-4b15-8756-a7d7183b6f2d")
+			(uuid "fa6714a7-247a-4336-9cde-d66686e38712")
 		)
 		(fp_line
 			(start 3.91 -3.55)
@@ -163014,7 +162953,7 @@
 				(type solid)
 			)
 			(layer "B.CrtYd")
-			(uuid "13c10449-640b-45a5-95ad-be0fd704e52b")
+			(uuid "f97d7495-c9a0-4c10-8e89-0f044f26c1b4")
 		)
 		(fp_line
 			(start 3.91 -3.55)
@@ -163024,7 +162963,7 @@
 				(type solid)
 			)
 			(layer "B.CrtYd")
-			(uuid "aaf3fe42-f590-4a06-9fbe-62f0bd5d9a01")
+			(uuid "24bca909-8414-463c-a8c7-4415d97c9100")
 		)
 		(fp_line
 			(start -3.91 -3.55)
@@ -163034,7 +162973,7 @@
 				(type solid)
 			)
 			(layer "B.CrtYd")
-			(uuid "b35ee0b8-b669-4aa8-aae6-48396052bbfa")
+			(uuid "92b8112c-bfc1-42c6-950d-d7297e16f6d0")
 		)
 		(fp_line
 			(start 2.2 3.25)
@@ -163044,7 +162983,7 @@
 				(type solid)
 			)
 			(layer "B.Fab")
-			(uuid "6d770285-3d59-4e1f-8323-9f55efd045b8")
+			(uuid "3378fc26-1050-4945-a215-f53db61a90f5")
 		)
 		(fp_line
 			(start 2.2 -3.25)
@@ -163054,7 +162993,7 @@
 				(type solid)
 			)
 			(layer "B.Fab")
-			(uuid "8db9487e-f049-4635-8666-822721910718")
+			(uuid "0f6eb0a5-ed0f-49eb-b545-222e0811b153")
 		)
 		(fp_line
 			(start 2.2 -3.25)
@@ -163064,7 +163003,7 @@
 				(type solid)
 			)
 			(layer "B.Fab")
-			(uuid "b2a7fbfd-0263-4396-b7f4-0e7e20377cf4")
+			(uuid "888946fa-dd19-4159-bc0e-3a34bbf9f7bd")
 		)
 		(fp_line
 			(start -2.2 -3.25)
@@ -163074,7 +163013,7 @@
 				(type solid)
 			)
 			(layer "B.Fab")
-			(uuid "02838eaf-da1a-4bae-91ed-1084df06cbea")
+			(uuid "ef1d712b-ff23-4551-87e6-96125a689ed6")
 		)
 		(fp_circle
 			(center -4.19 2.925)
@@ -163085,7 +163024,7 @@
 			)
 			(fill none)
 			(layer "B.Fab")
-			(uuid "427e6dd9-0e2b-401b-807c-ecee04b980ba")
+			(uuid "8629a97f-97d3-4e73-bd42-cba24128ca30")
 		)
 		(pad "1" smd roundrect
 			(at -2.87 2.925 180)
@@ -163095,7 +163034,7 @@
 			(net 99 "/modem/LTE_TO_MCU_1V8")
 			(pinfunction "A1")
 			(pintype "bidirectional")
-			(uuid "825c5d17-c442-40d8-8040-53097712addf")
+			(uuid "77bda6bc-a8ec-426b-8869-b65c2a4b0e51")
 		)
 		(pad "2" smd roundrect
 			(at -2.87 2.275 180)
@@ -163105,7 +163044,7 @@
 			(net 4 "LTE_INT_1v8")
 			(pinfunction "VCCA")
 			(pintype "power_in")
-			(uuid "ca59c1da-3736-4208-b850-8961c0099205")
+			(uuid "385cd6e6-7c7a-4b8f-aa10-ead16bcf06da")
 		)
 		(pad "3" smd roundrect
 			(at -2.87 1.625 180)
@@ -163115,7 +163054,7 @@
 			(net 98 "/modem/MCU_TO_LTE_1V8")
 			(pinfunction "A2")
 			(pintype "bidirectional")
-			(uuid "69fb09dd-090e-45d7-99a5-361a4e0b9edf")
+			(uuid "930793ce-8e2c-4f56-af0f-2354aa1895ec")
 		)
 		(pad "4" smd roundrect
 			(at -2.87 0.975 180)
@@ -163125,7 +163064,7 @@
 			(net 261 "/modem/LTE_CTS_1V8")
 			(pinfunction "A3")
 			(pintype "bidirectional")
-			(uuid "e3720bf5-490d-4983-ae98-e4cbf768ff20")
+			(uuid "869c535c-1f7d-4d56-b5c1-714da125d22d")
 		)
 		(pad "5" smd roundrect
 			(at -2.87 0.325 180)
@@ -163135,7 +163074,7 @@
 			(net 260 "/modem/LTE_RTS_1V8")
 			(pinfunction "A4")
 			(pintype "bidirectional")
-			(uuid "120c929e-e5ae-46aa-8c54-e49b489ee2fb")
+			(uuid "ff8de6e3-0dbf-4bb0-95ac-d4d1326f55bc")
 		)
 		(pad "6" smd roundrect
 			(at -2.87 -0.325 180)
@@ -163145,7 +163084,7 @@
 			(net 264 "/modem/LTE_DTR_1V8")
 			(pinfunction "A5")
 			(pintype "bidirectional")
-			(uuid "a029d8c4-d101-4aac-b921-c2dee054ddc2")
+			(uuid "2cb97bee-42a1-459d-a074-9f8073ced859")
 		)
 		(pad "7" smd roundrect
 			(at -2.87 -0.975 180)
@@ -163155,7 +163094,7 @@
 			(net 263 "/modem/LTE_DCD_1V8")
 			(pinfunction "A6")
 			(pintype "bidirectional")
-			(uuid "85e262ef-a314-41ce-9440-49791b752d22")
+			(uuid "d177c691-d7f8-4d18-9b1c-6035e106e3b3")
 		)
 		(pad "8" smd roundrect
 			(at -2.87 -1.625 180)
@@ -163165,7 +163104,7 @@
 			(net 262 "/modem/LTE_RI_1V8")
 			(pinfunction "A7")
 			(pintype "bidirectional")
-			(uuid "c6f0c646-2430-426d-9562-90c2ddb1b3e7")
+			(uuid "dae6d2db-819b-42f3-b2da-a970c7eea91a")
 		)
 		(pad "9" smd roundrect
 			(at -2.87 -2.275 180)
@@ -163175,7 +163114,7 @@
 			(net 258 "/modem/LTE_DSR_1V8")
 			(pinfunction "A8")
 			(pintype "bidirectional")
-			(uuid "a8899e7b-4078-4658-a498-3f8c76b2180e")
+			(uuid "03e484ee-51c7-46ce-b65d-db235eabe62a")
 		)
 		(pad "10" smd roundrect
 			(at -2.87 -2.925 180)
@@ -163185,7 +163124,7 @@
 			(net 320 "Net-(U22-OE)")
 			(pinfunction "OE")
 			(pintype "input")
-			(uuid "c33aca4c-20eb-4a5a-aebd-d42ffab1d212")
+			(uuid "f70c73cd-a1d2-412e-a606-c92c06b4b2d3")
 		)
 		(pad "11" smd roundrect
 			(at 2.87 -2.925 180)
@@ -163195,7 +163134,7 @@
 			(net 2 "GND")
 			(pinfunction "GND")
 			(pintype "power_in")
-			(uuid "a3f5b4db-8797-445e-b23b-742525e9ce1c")
+			(uuid "b6f71e88-6a95-49f1-9751-76d59df1e966")
 		)
 		(pad "12" smd roundrect
 			(at 2.87 -2.275 180)
@@ -163205,7 +163144,7 @@
 			(net 309 "/MCU/LTE_UART.LTE_DSR")
 			(pinfunction "B8")
 			(pintype "bidirectional")
-			(uuid "1140d467-25a7-45a4-af3b-0105d1bf4d5c")
+			(uuid "d6406cd1-82b5-4c31-9590-373ca3833f33")
 		)
 		(pad "13" smd roundrect
 			(at 2.87 -1.625 180)
@@ -163215,7 +163154,7 @@
 			(net 306 "/MCU/LTE_UART.LTE_RI")
 			(pinfunction "B7")
 			(pintype "bidirectional")
-			(uuid "4f6bbef4-1dc6-4551-8841-cab3d80e9a1e")
+			(uuid "6841e897-b27d-42eb-a506-0c5d740f54f6")
 		)
 		(pad "14" smd roundrect
 			(at 2.87 -0.975 180)
@@ -163225,7 +163164,7 @@
 			(net 310 "/MCU/LTE_UART.LTE_DCD")
 			(pinfunction "B6")
 			(pintype "bidirectional")
-			(uuid "5822763f-85a1-417c-92ce-5a66c2a67e32")
+			(uuid "9553e45d-7dc0-4961-8544-d86751e4af3d")
 		)
 		(pad "15" smd roundrect
 			(at 2.87 -0.325 180)
@@ -163235,7 +163174,7 @@
 			(net 311 "/MCU/LTE_UART.LTE_DTR")
 			(pinfunction "B5")
 			(pintype "bidirectional")
-			(uuid "71e12d90-8f8c-48c5-aa06-d762d6d593bf")
+			(uuid "a428668e-d419-4913-b3c5-6e19baa4364f")
 		)
 		(pad "16" smd roundrect
 			(at 2.87 0.325 180)
@@ -163245,7 +163184,7 @@
 			(net 132 "/MCU/LTE_UART.LTE_RTS")
 			(pinfunction "B4")
 			(pintype "bidirectional")
-			(uuid "6a8006ac-b25c-4ee7-ac84-d8be3e6e77f1")
+			(uuid "0bbb9fcf-dc0f-400a-ad80-92987ec4e3f0")
 		)
 		(pad "17" smd roundrect
 			(at 2.87 0.975 180)
@@ -163255,7 +163194,7 @@
 			(net 416 "Net-(U22-B3)")
 			(pinfunction "B3")
 			(pintype "bidirectional")
-			(uuid "ffe10f39-3e2d-444a-b894-ea617a246a91")
+			(uuid "a5fafbaa-6220-4ffa-974a-4b62e1443d9e")
 		)
 		(pad "18" smd roundrect
 			(at 2.87 1.625 180)
@@ -163265,7 +163204,7 @@
 			(net 565 "Net-(U22-B2)")
 			(pinfunction "B2")
 			(pintype "bidirectional")
-			(uuid "d7c255f3-22f8-426d-b0ed-6fd148bcbca2")
+			(uuid "433dbf0a-5afc-436d-8f9b-4100b3b695fe")
 		)
 		(pad "19" smd roundrect
 			(at 2.87 2.275 180)
@@ -163275,7 +163214,7 @@
 			(net 14 "Vsys_base")
 			(pinfunction "VCCB")
 			(pintype "power_in")
-			(uuid "5bb0ad8e-f3b4-4be6-b2f0-8f5a5e3c2d1a")
+			(uuid "1764e62f-363c-49f2-ba52-3b06df7b49c2")
 		)
 		(pad "20" smd roundrect
 			(at 2.87 2.925 180)
@@ -163285,7 +163224,7 @@
 			(net 166 "/MCU/LTE_UART.LTE_TO_MCU")
 			(pinfunction "B1")
 			(pintype "bidirectional")
-			(uuid "8b594625-dc38-4041-9920-86342670a02d")
+			(uuid "b5a5e3ce-811b-4bf4-8220-47a130c3fb5b")
 		)
 	)
 	(footprint "0sts-bfp:BEL_CAP_0201"
