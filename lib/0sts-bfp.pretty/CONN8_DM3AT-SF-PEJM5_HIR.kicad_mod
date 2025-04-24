@@ -311,7 +311,7 @@
 		(layers "F.Cu" "F.Paste" "F.Mask")
 		(uuid "48e70f4d-40a5-4191-a15c-7e46521e324d")
 	)
-	(model "${KIPRJMOD}/0sts-bfp.pretty/DM3AT-SF-PEJM5.stp"
+	(model "DM3AT-SF-PEJM5.stp"
 		(offset
 			(xyz -164.7 -153.7 0)
 		)

@@ -308,7 +308,7 @@
 			)
 		)
 	)
-	(model "${KIPRJMOD}/0sts-bfp.pretty/0ZCJ_BEL.step"
+	(model "0ZCJ_BEL.step"
 		(offset
 			(xyz 0 0 0)
 		)

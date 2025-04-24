@@ -554,7 +554,7 @@
 		(layers "F.Cu" "F.Paste" "F.Mask")
 		(uuid "3715522c-65f9-4d91-be9c-59cda022344e")
 	)
-	(model "${KIPRJMOD}/0sts-bfp.pretty/SOT25_DIO.step"
+	(model "SOT25_DIO.step"
 		(offset
 			(xyz 0 0 0)
 		)

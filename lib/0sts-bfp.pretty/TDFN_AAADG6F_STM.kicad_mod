@@ -338,7 +338,7 @@
 		(layers "F.Cu" "F.Paste" "F.Mask")
 		(uuid "e71a402e-6352-44fd-a797-c28fab6246fc")
 	)
-	(model "${KIPRJMOD}/0sts-bfp.pretty/TDFN_AAADG6F_STM.step"
+	(model "TDFN_AAADG6F_STM.step"
 		(offset
 			(xyz 0 0 0)
 		)

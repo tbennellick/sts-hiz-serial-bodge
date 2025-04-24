@@ -288,7 +288,7 @@
 			)
 		)
 	)
-	(model "${KIPRJMOD}/0sts-bfp.pretty/IND_BLM18_0603_MUR.step"
+	(model "IND_BLM18_0603_MUR.step"
 		(offset
 			(xyz 0 0 0)
 		)

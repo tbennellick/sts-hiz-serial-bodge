@@ -395,7 +395,7 @@
 			)
 		)
 	)
-	(model "${KIPRJMOD}/0sts-bfp.pretty/w3796_221118.stp"
+	(model "w3796_221118.stp"
 		(offset
 			(xyz 20 -98.5 0)
 		)

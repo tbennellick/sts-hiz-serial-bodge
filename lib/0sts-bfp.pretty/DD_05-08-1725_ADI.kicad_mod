@@ -368,7 +368,7 @@
 		(layers "F.Cu" "F.Paste" "F.Mask")
 		(uuid "536c4794-b96f-4acf-957c-4e9810afe9d7")
 	)
-	(model "${KIPRJMOD}/0sts-bfp.pretty/DD_05-08-1725_ADI.step"
+	(model "DD_05-08-1725_ADI.step"
 		(offset
 			(xyz 0 0 0)
 		)

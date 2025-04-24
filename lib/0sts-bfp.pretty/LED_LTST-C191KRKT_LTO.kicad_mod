@@ -418,7 +418,7 @@
 			)
 		)
 	)
-	(model "${KIPRJMOD}/0sts-bfp.pretty/LTST-C191KRKT.step"
+	(model "LTST-C191KRKT.step"
 		(offset
 			(xyz 0 0 0)
 		)

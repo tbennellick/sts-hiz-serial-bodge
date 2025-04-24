@@ -319,7 +319,7 @@
 			)
 		)
 	)
-	(model "${KIPRJMOD}/0sts-bfp.pretty/IND_1608_TDK.step"
+	(model "IND_1608_TDK.step"
 		(offset
 			(xyz 0 0 0)
 		)

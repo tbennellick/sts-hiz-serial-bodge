@@ -1676,7 +1676,7 @@
 		(solder_paste_margin -0.025)
 		(uuid "25af639c-72be-4dbb-9569-d503942ded17")
 	)
-	(model "${KIPRJMOD}/0sts-bfp.pretty/LARA.STEP"
+	(model "LARA.STEP"
 		(offset
 			(xyz -11.1749 -6.30007 -23.3)
 		)

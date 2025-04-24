@@ -2408,7 +2408,7 @@
 		(layers "F.Cu" "F.Mask")
 		(uuid "6d57ce90-b499-4af0-af47-6bcd1bab6194")
 	)
-	(model "${KIPRJMOD}/0sts-bfp.pretty/TPS630242YFFT.step"
+	(model "TPS630242YFFT.step"
 		(offset
 			(xyz 0 0 0)
 		)

@@ -513,7 +513,7 @@
 		(layers "F.Cu" "F.Paste" "F.Mask")
 		(uuid "ebca1e61-d80b-4bfd-a341-c9c891764bf8")
 	)
-	(model "${KIPRJMOD}/0sts-bfp.pretty/CUI_DEVICES_SJ1-42534-SMT-TR.step"
+	(model "CUI_DEVICES_SJ1-42534-SMT-TR.step"
 		(offset
 			(xyz 0 6 2.54)
 		)

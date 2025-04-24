@@ -272,7 +272,7 @@
 		(solder_mask_margin 0.102)
 		(uuid "622a24ec-4424-41f8-bf48-dce3541d6db7")
 	)
-	(model "${KIPRJMOD}/0sts-bfp.pretty/TL3300DF160Q.step"
+	(model "TL3300DF160Q.step"
 		(offset
 			(xyz 0 0 0)
 		)

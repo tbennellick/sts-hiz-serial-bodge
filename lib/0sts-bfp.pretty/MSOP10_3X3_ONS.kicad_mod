@@ -797,7 +797,7 @@
 		(layers "F.Cu" "F.Paste" "F.Mask")
 		(uuid "43e75eb0-0392-404f-b590-cba124f6aa5a")
 	)
-	(model "${KIPRJMOD}/0sts-bfp.pretty/MSOP10_3X3_ONS.step"
+	(model "MSOP10_3X3_ONS.step"
 		(offset
 			(xyz 0 0 0)
 		)

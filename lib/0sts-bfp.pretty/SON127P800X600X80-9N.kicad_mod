@@ -342,7 +342,7 @@
 		(solder_mask_margin 0.102)
 		(uuid "fc2c9ecd-406a-462e-bee6-bf79dc1fc389")
 	)
-	(model "${KIPRJMOD}/0sts-bfp.pretty/W25N01GVZEIG_TR.step"
+	(model "W25N01GVZEIG_TR.step"
 		(offset
 			(xyz 0 0 0)
 		)

@@ -377,7 +377,7 @@
 		(solder_mask_margin 0.102)
 		(uuid "42e291d1-46da-4fa9-8450-8bb1150b72a4")
 	)
-	(model "${KIPRJMOD}/0sts-bfp.pretty/1042P.step"
+	(model "1042P.step"
 		(offset
 			(xyz 0 0 0)
 		)

@@ -370,7 +370,7 @@
 			)
 		)
 	)
-	(model "${KIPRJMOD}/0sts-bfp.pretty/verified_NHD-2.4-240320AF-CSXP-T_Rev2A.STEP"
+	(model "verified_NHD-2.4-240320AF-CSXP-T_Rev2A.STEP"
 		(offset
 			(xyz -21 1 0.5)
 		)

@@ -281,7 +281,7 @@
 		(layers "F.Cu" "F.Paste" "F.Mask")
 		(uuid "f8f6f935-1253-4f9a-b990-3221713005c6")
 	)
-	(model "${KIPRJMOD}/0sts-bfp.pretty/DLW21HN900SQ2L.step"
+	(model "DLW21HN900SQ2L.step"
 		(offset
 			(xyz 0 0 0)
 		)

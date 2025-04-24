@@ -346,7 +346,7 @@
 		(remove_unused_layers no)
 		(uuid "047b32e5-44c6-4137-853a-c44bf74cf03c")
 	)
-	(model "${KIPRJMOD}/0sts-bfp.pretty/32351539-wet_sw.a.step"
+	(model "32351539-wet_sw.a.step"
 		(offset
 			(xyz -10 -3.7 3.8)
 		)

@@ -342,7 +342,7 @@
 		(layers "F.Cu" "F.Mask")
 		(uuid "fbe5d00e-302e-4194-afa7-0001779aef9a")
 	)
-	(model "${KIPRJMOD}/0sts-bfp.pretty/RTE0016C.stp"
+	(model "RTE0016C.stp"
 		(offset
 			(xyz 0 0 0)
 		)

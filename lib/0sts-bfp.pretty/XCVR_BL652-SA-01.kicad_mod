@@ -541,7 +541,7 @@
 			)
 		)
 	)
-	(model "${KIPRJMOD}/0sts-bfp.pretty/BL652-SA-01.step"
+	(model "BL652-SA-01.step"
 		(offset
 			(xyz 0 0 0)
 		)

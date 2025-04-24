@@ -168,7 +168,7 @@
 		(solder_mask_margin 0.102)
 		(uuid "3a960476-2c72-41dd-901a-e85341a9a4e1")
 	)
-	(model "${KIPRJMOD}/0sts-bfp.pretty/Same_Sky_CMEJ-0415-42-LP.step"
+	(model "Same_Sky_CMEJ-0415-42-LP.step"
 		(offset
 			(xyz 0 -0.7 -1.5)
 		)

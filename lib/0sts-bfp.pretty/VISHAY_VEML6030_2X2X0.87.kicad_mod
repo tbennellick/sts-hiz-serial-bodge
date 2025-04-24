@@ -195,7 +195,7 @@
 		(solder_mask_margin 0.102)
 		(uuid "026d673b-b2af-42c7-95f7-82ab0b608e7c")
 	)
-	(model "${KIPRJMOD}/0sts-bfp.pretty/VEML6030.step"
+	(model "VEML6030.step"
 		(offset
 			(xyz 0 0 0)
 		)

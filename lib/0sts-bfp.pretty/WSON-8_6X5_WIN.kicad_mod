@@ -426,7 +426,7 @@
 		(layers "F.Cu" "F.Paste" "F.Mask")
 		(uuid "cc417a4c-aa5a-482a-b474-d9baf6011d33")
 	)
-	(model "${KIPRJMOD}/0sts-bfp.pretty/WSON-8_6X5_WIN.step"
+	(model "WSON-8_6X5_WIN.step"
 		(offset
 			(xyz 0 0 0)
 		)

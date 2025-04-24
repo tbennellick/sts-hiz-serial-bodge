@@ -373,7 +373,7 @@
 		(layers "F.Cu" "F.Paste" "F.Mask")
 		(uuid "89ab7d76-a906-4fcb-a529-73472626f522")
 	)
-	(model "${KIPRJMOD}/0sts-bfp.pretty/c-2-84952-0-a-3d.stp"
+	(model "c-2-84952-0-a-3d.stp"
 		(offset
 			(xyz 0 2.5 1.5)
 		)

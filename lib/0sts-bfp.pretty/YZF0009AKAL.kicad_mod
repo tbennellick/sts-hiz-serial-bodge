@@ -874,7 +874,7 @@
 		(layers "F.Cu" "F.Mask")
 		(uuid "49f15cd4-8d94-4e2c-a7d1-75d8613102ea")
 	)
-	(model "${KIPRJMOD}/0sts-bfp.pretty/BQ27421YZFR-G1A.step"
+	(model "BQ27421YZFR-G1A.step"
 		(offset
 			(xyz 0 0 0)
 		)

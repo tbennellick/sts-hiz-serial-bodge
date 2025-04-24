@@ -2031,7 +2031,7 @@
 		(layers "F.Cu" "F.Paste" "F.Mask")
 		(uuid "6c9a7f1e-1bec-455d-954e-5b7fa8db6d42")
 	)
-	(model "${KIPRJMOD}/0sts-bfp.pretty/21-0140L_T3255-4_MXM.step"
+	(model "21-0140L_T3255-4_MXM.step"
 		(offset
 			(xyz 0 0 0)
 		)

@@ -235,7 +235,7 @@
 			)
 		)
 	)
-	(model "${KIPRJMOD}/0sts-bfp.pretty/20279-001E-01C RECEPTACLE R9 STEP ALL.STEP"
+	(model "20279-001E-01C RECEPTACLE R9 STEP ALL.STEP"
 		(offset
 			(xyz 0 0 0)
 		)

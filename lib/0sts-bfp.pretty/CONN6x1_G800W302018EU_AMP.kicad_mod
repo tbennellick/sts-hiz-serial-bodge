@@ -348,7 +348,7 @@
 		(remove_unused_layers no)
 		(uuid "67d267b7-30b0-47f1-b069-c1c7fafe23fd")
 	)
-	(model "${KIPRJMOD}/0sts-bfp.pretty/G800W302018EU.STEP"
+	(model "G800W302018EU.STEP"
 		(offset
 			(xyz 0 0 2.6)
 		)

@@ -377,7 +377,7 @@
 		(roundrect_rratio 0.25)
 		(uuid "af278eb6-9913-43dd-848d-e97a4a4f7998")
 	)
-	(model "${KIPRJMOD}/0sts-bfp.pretty/EXB-Q16P104J.step"
+	(model "EXB-Q16P104J.step"
 		(offset
 			(xyz 0 0 0.5)
 		)

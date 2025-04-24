@@ -554,7 +554,7 @@
 		(layers "F.Cu" "F.Paste" "F.Mask")
 		(uuid "e58acf7c-fe4e-4390-ac68-a5269e4e93ae")
 	)
-	(model "${KIPRJMOD}/0sts-bfp.pretty/KS_5_ADI.stp"
+	(model "KS_5_ADI.stp"
 		(offset
 			(xyz 0 0 0)
 		)

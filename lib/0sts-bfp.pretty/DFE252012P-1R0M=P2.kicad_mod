@@ -308,7 +308,7 @@
 			)
 		)
 	)
-	(model "${KIPRJMOD}/0sts-bfp.pretty/DFE252012P-1R0MP2.step"
+	(model "DFE252012P-1R0MP2.step"
 		(offset
 			(xyz 0 0 0)
 		)

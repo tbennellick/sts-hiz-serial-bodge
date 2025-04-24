@@ -79,7 +79,7 @@
 			)
 		)
 	)
-	(model "${KIPRJMOD}/0sts-bfp.pretty/NHD-2.4-240320CF-Cxxx#-F.STEP"
+	(model "NHD-2.4-240320CF-Cxxx#-F.STEP"
 		(offset
 			(xyz 22 35 -162)
 		)

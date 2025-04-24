@@ -481,7 +481,7 @@
 		(layers "F.Cu" "F.Paste" "F.Mask")
 		(uuid "caf9e15f-5d2d-4a82-a336-578ac224a518")
 	)
-	(model "${KIPRJMOD}/0sts-bfp.pretty/SMT_TJR-07100KL_YAG.step"
+	(model "SMT_TJR-07100KL_YAG.step"
 		(offset
 			(xyz 0 0 0)
 		)

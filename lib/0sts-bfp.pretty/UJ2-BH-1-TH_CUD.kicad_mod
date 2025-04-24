@@ -298,7 +298,7 @@
 		(remove_unused_layers no)
 		(uuid "d6df1584-d119-4677-bead-84d87f0de80a")
 	)
-	(model "${KIPRJMOD}/0sts-bfp.pretty/Same_Sky_UJ2-BH-1-TH.step"
+	(model "Same_Sky_UJ2-BH-1-TH.step"
 		(offset
 			(xyz 1.27 -14.45 0)
 		)

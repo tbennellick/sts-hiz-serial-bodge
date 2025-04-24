@@ -554,7 +554,7 @@
 		(layers "F.Cu" "F.Paste" "F.Mask")
 		(uuid "aa492446-91df-4a82-932b-2cd4405d328c")
 	)
-	(model "${KIPRJMOD}/0sts-bfp.pretty/DBV0005A.stp"
+	(model "DBV0005A.stp"
 		(offset
 			(xyz 0 0 0)
 		)

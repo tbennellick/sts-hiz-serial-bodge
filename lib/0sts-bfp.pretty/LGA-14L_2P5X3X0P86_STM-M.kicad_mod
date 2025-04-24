@@ -1110,7 +1110,7 @@
 		(layers "F.Cu" "F.Paste" "F.Mask")
 		(uuid "5160caae-364e-4490-a44d-b1d81851c618")
 	)
-	(model "${KIPRJMOD}/0sts-bfp.pretty/LGA-14L_2P5X3X0P86_STM.step"
+	(model "LGA-14L_2P5X3X0P86_STM.step"
 		(offset
 			(xyz 0 0 0)
 		)

@@ -261,7 +261,7 @@
 		(layers "F.Cu" "F.Paste" "F.Mask")
 		(uuid "07e5257f-eab8-481f-8524-e5c8950b3ba1")
 	)
-	(model "${KIPRJMOD}/0sts-bfp.pretty/ESD5B5.0ST1G.step"
+	(model "ESD5B5.0ST1G.step"
 		(offset
 			(xyz 0 0 0)
 		)

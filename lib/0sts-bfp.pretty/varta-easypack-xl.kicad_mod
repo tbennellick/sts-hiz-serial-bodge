@@ -225,7 +225,7 @@
 		(layers "F&B.Cu" "*.Mask")
 		(uuid "c4b0c48a-3a83-45da-a65b-ac66d3b93097")
 	)
-	(model "${KIPRJMOD}/0sts-bfp.pretty/56456702099_EasyPack XL.stp"
+	(model "56456702099_EasyPack XL.stp"
 		(offset
 			(xyz 0 29 3)
 		)

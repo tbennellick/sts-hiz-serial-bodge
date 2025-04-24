@@ -264,7 +264,7 @@
 		(solder_mask_margin 0.102)
 		(uuid "5aec1333-ce02-48dd-94aa-969bdd35fc65")
 	)
-	(model "${KIPRJMOD}/0sts-bfp.pretty/FSUSB42MUX.step"
+	(model "FSUSB42MUX.step"
 		(offset
 			(xyz 0 0 0)
 		)

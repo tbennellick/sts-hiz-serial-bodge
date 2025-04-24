@@ -233,7 +233,7 @@
 		(remove_unused_layers no)
 		(uuid "c5edb6a9-f453-4475-8208-640a416bb6cd")
 	)
-	(model "${KIPRJMOD}/0sts-bfp.pretty/105-0752-001.STEP"
+	(model "105-0752-001.STEP"
 		(offset
 			(xyz 5 0 3)
 		)

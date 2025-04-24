@@ -330,7 +330,7 @@
 		(layers "F.Cu" "F.Paste" "F.Mask")
 		(uuid "a23d48ae-d19d-4b62-a18d-a3c28304ff26")
 	)
-	(model "${KIPRJMOD}/0sts-bfp.pretty/DFN2510A-10_SOT1176-1_NEX.step"
+	(model "DFN2510A-10_SOT1176-1_NEX.step"
 		(offset
 			(xyz 0 0 0)
 		)

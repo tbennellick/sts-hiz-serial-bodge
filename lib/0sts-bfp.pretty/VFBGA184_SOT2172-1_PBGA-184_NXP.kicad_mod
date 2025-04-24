@@ -1331,7 +1331,7 @@
 		(layers "F.Cu" "F.Paste" "F.Mask")
 		(uuid "67aabab6-93fe-4877-9b06-3646fc0412ff")
 	)
-	(model "${KIPRJMOD}/0sts-bfp.pretty/VFBGA184_SOT2172-1_PBGA-184_NXP.step"
+	(model "VFBGA184_SOT2172-1_PBGA-184_NXP.step"
 		(offset
 			(xyz 0 0 0)
 		)

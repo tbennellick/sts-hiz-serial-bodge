@@ -290,7 +290,7 @@
 		(layers "F.Cu" "F.Paste" "F.Mask")
 		(uuid "ea316487-f313-462c-a16c-ef37b6d1e820")
 	)
-	(model "${KIPRJMOD}/0sts-bfp.pretty/MM8130-2600RA2--3DModel-STEP-56544.STEP"
+	(model "MM8130-2600RA2--3DModel-STEP-56544.STEP"
 		(offset
 			(xyz 0 0 0)
 		)
