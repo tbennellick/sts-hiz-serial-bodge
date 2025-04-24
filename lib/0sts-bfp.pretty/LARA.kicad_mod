@@ -1678,7 +1678,7 @@
 	)
 	(model "LARA.STEP"
 		(offset
-			(xyz -11.1749 -6.30007 -23.3)
+			(xyz 0 0.75 -23.3)
 		)
 		(scale
 			(xyz 1 1 1)
