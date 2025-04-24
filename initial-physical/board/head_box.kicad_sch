@@ -2773,199 +2773,6 @@
 				)
 			)
 		)
-		(symbol "sts-bfp:OPTION-SOLDER-2-SHORT"
-			(pin_numbers hide)
-			(pin_names
-				(offset 0) hide)
-			(exclude_from_sim yes)
-			(in_bom no)
-			(on_board yes)
-			(property "Reference" "JP"
-				(at 0 2.032 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "OPTION-SOLDER-2-SHORT"
-				(at 0 -2.54 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Footprint" "0sts-bfp:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "~"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Solder Jumper, 2-pole, short"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "solder jumper SPST"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "SolderJumper*Open*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "OPTION-SOLDER-2-SHORT_0_1"
-				(arc
-					(start -0.254 1.016)
-					(mid -1.2656 0)
-					(end -0.254 -1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -0.254 1.016)
-					(mid -1.2656 0)
-					(end -0.254 -1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.254 1.016) (xy -0.254 -1.016)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.254 1.016) (xy 0.254 -1.016)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0.254 -1.016)
-					(mid 1.2656 0)
-					(end 0.254 1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0.254 -1.016)
-					(mid 1.2656 0)
-					(end 0.254 1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-			)
-			(symbol "OPTION-SOLDER-2-SHORT_1_1"
-				(rectangle
-					(start -0.635 0.635)
-					(end 0.635 -0.635)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-		)
 		(symbol "sts-bfp:R-TC-0402"
 			(pin_numbers hide)
 			(pin_names
@@ -3168,6 +2975,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "37ea3adf-e809-4521-8014-122bd9385d10")
+	)
+	(junction
+		(at 213.36 81.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4cb2e270-a6bb-4bd3-b1f0-2b2534385cf1")
 	)
 	(junction
 		(at 176.53 138.43)
@@ -3385,7 +3198,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 81.28) (xy 220.98 81.28)
+			(xy 213.36 81.28) (xy 220.98 81.28)
 		)
 		(stroke
 			(width 0)
@@ -5743,7 +5556,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 223.52 81.28 90)
+		(at 213.36 81.28 90)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -5753,7 +5566,7 @@
 		(fields_autoplaced yes)
 		(uuid "6c9f0503-09db-4529-ab00-803e4d2e30e7")
 		(property "Reference" "#PWR0316"
-			(at 229.87 81.28 0)
+			(at 219.71 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5762,7 +5575,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 227.33 81.2799 90)
+			(at 217.17 81.2799 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5771,7 +5584,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 223.52 81.28 0)
+			(at 213.36 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5780,7 +5593,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 223.52 81.28 0)
+			(at 213.36 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5789,7 +5602,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 223.52 81.28 0)
+			(at 213.36 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6895,84 +6708,6 @@
 			(project "bfp2"
 				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/e8de8051-7743-4e31-a09e-ab167bf17fba"
 					(reference "C115")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "sts-bfp:OPTION-SOLDER-2-SHORT")
-		(at 217.17 81.28 0)
-		(unit 1)
-		(exclude_from_sim yes)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b47ac55f-c06f-467e-895e-d26de7d447d9")
-		(property "Reference" "JP10"
-			(at 217.17 77.47 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "OPTION-SOLDER-2-SHORT"
-			(at 217.17 83.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "0sts-bfp:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm"
-			(at 217.17 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 217.17 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Solder Jumper, 2-pole, short"
-			(at 217.17 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AltOK" ""
-			(at 217.17 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "3a97cf4d-fb93-4ec1-8610-507bacd388c6")
-		)
-		(pin "1"
-			(uuid "0f140b82-0b53-42a5-a7fd-5a35b3c20e86")
-		)
-		(instances
-			(project "bfp2"
-				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/e8de8051-7743-4e31-a09e-ab167bf17fba"
-					(reference "JP10")
 					(unit 1)
 				)
 			)

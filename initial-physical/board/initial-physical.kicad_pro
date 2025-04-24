@@ -69,9 +69,7 @@
         }
       ],
       "drc_exclusions": [
-        "lib_footprint_mismatch|280275000|210650000|e87dd5d9-ae51-4bce-ae70-578ca616ad52|00000000-0000-0000-0000-000000000000",
-        "lib_footprint_mismatch|328999096|121699990|e8e10ce1-6e23-4ce7-9229-821f362d2e3e|00000000-0000-0000-0000-000000000000",
-        "lib_footprint_mismatch|328999096|177000000|8465edf1-8981-4f0c-9987-4ba591a15a88|00000000-0000-0000-0000-000000000000"
+        "lib_footprint_mismatch|280275000|210650000|e87dd5d9-ae51-4bce-ae70-578ca616ad52|00000000-0000-0000-0000-000000000000"
       ],
       "meta": {
         "version": 2
@@ -749,6 +747,10 @@
       "Net-(U23A-USB_D-)": "USB",
       "Net-(U8-Pin_5)": "USB",
       "Net-(U8-Pin_6)": "USB",
+      "unconnected-(L3-Pad1)": "RF50r",
+      "unconnected-(L5-Pad1)": "RF50r",
+      "unconnected-(U23A-ANT1-Pad56)": "RF50r",
+      "unconnected-(U23A-ANT2-Pad62)": "RF50r",
       "unconnected-(U47-D+-Pad3)": "USB",
       "unconnected-(U6A-P0_12-PadD11)": "NO-ACCESS",
       "unconnected-(U6H-P5_6-PadK13)": "NO-ACCESS",

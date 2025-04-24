@@ -5416,416 +5416,6 @@
 				)
 			)
 		)
-		(symbol "sts-bfp:MM8130-2600RB8"
-			(pin_names
-				(offset 0.254) hide)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "J"
-				(at 1.778 7.874 0)
-				(do_not_autoplace)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(property "Value" "SWF"
-				(at 3.302 5.334 0)
-				(do_not_autoplace)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(property "Footprint" "0sts-bfp:MM8130-2600RA2_MUR"
-				(at 38.481 -14.859 90)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" ""
-				(at 40.513 -22.733 90)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "CONN SWF RCPT STR 50 OHM SMD"
-				(at 7.62 -16.51 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "DK_SPN" "490-8450-1-ND"
-				(at 14.478 -13.462 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Manufacturer" "Murata Electronics"
-				(at 14.478 -13.462 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "MPN" "MM8130-2600RB8"
-				(at 14.478 -13.462 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "MM8130-2600RB8"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "LGA-14L_2P5X3X0P86_STM LGA-14L_2P5X3X0P86_STM-M LGA-14L_2P5X3X0P86_STM-L"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "MM8130-2600RB8_0_1"
-				(polyline
-					(pts
-						(xy -6.35 -1.27) (xy 6.35 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 2.54) (xy -1.27 6.35)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-						(color 0 1 255 1)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -5.08 0) (xy -3.81 0) (xy -3.81 2.54) (xy 1.27 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 2.54) (xy 0 3.81) (xy 2.54 3.81) (xy 1.27 2.54) (xy 1.27 3.81) (xy 5.08 3.81) (xy 5.08 0)
-						(xy 6.35 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "MM8130-2600RB8_1_0"
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "G"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -7.62 0 0)
-					(length 2.54)
-					(name "IN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "I"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 0 180)
-					(length 2.54)
-					(name "OUT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "O"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "MM8130-2600RB8_1_1"
-				(text "Probe"
-					(at -2.032 4.826 900)
-					(effects
-						(font
-							(size 0.508 0.508)
-							(color 0 1 255 1)
-						)
-					)
-				)
-			)
-		)
-		(symbol "sts-bfp:OPTION-SOLDER-2-SHORT"
-			(pin_numbers hide)
-			(pin_names
-				(offset 0) hide)
-			(exclude_from_sim yes)
-			(in_bom no)
-			(on_board yes)
-			(property "Reference" "JP"
-				(at 0 2.032 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "OPTION-SOLDER-2-SHORT"
-				(at 0 -2.54 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Footprint" "0sts-bfp:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "~"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Solder Jumper, 2-pole, short"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "solder jumper SPST"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "SolderJumper*Open*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "OPTION-SOLDER-2-SHORT_0_1"
-				(arc
-					(start -0.254 1.016)
-					(mid -1.2656 0)
-					(end -0.254 -1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -0.254 1.016)
-					(mid -1.2656 0)
-					(end -0.254 -1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.254 1.016) (xy -0.254 -1.016)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.254 1.016) (xy 0.254 -1.016)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0.254 -1.016)
-					(mid 1.2656 0)
-					(end 0.254 1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0.254 -1.016)
-					(mid 1.2656 0)
-					(end 0.254 1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-			)
-			(symbol "OPTION-SOLDER-2-SHORT_1_1"
-				(rectangle
-					(start -0.635 0.635)
-					(end 0.635 -0.635)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-		)
 		(symbol "sts-bfp:TP_1mm"
 			(pin_numbers hide)
 			(pin_names
@@ -6554,6 +6144,12 @@
 		(uuid "3309be4f-5140-4634-8c43-c9dde4161f4f")
 	)
 	(junction
+		(at 365.76 193.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "331ce7d2-ac76-4a7b-bb06-63a9bc6591c2")
+	)
+	(junction
 		(at 313.69 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6564,6 +6160,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "448959b7-5333-4fe3-9b20-8ddf9f7f664f")
+	)
+	(junction
+		(at 309.88 195.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5533634d-b558-4658-805f-9b8843f48fa1")
 	)
 	(junction
 		(at 378.46 96.52)
@@ -6618,12 +6220,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7711e557-36ab-4dc0-943a-2c042be03fd6")
-	)
-	(junction
-		(at 309.88 195.58)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7787a52c-9c0d-4166-b1e0-8efedd28f47b")
 	)
 	(junction
 		(at 107.95 57.15)
@@ -6702,12 +6298,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "debfd5e5-725c-4df6-803d-7881907a78f4")
-	)
-	(junction
-		(at 365.76 193.04)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e7de8c05-fac4-401b-ba7d-84fbccc35efe")
 	)
 	(junction
 		(at 375.92 200.66)
@@ -8321,9 +7911,28 @@
 		)
 		(uuid "52a2319d-a975-4cb8-a5f8-b09caa51ef56")
 	)
+	(text_box "TODO:multi resistors in package"
+		(exclude_from_sim no)
+		(at 200.66 48.26 0)
+		(size 13.97 8.89)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "61e3e1e6-4cde-4e34-9b3d-0dd3b53f8330")
+	)
 	(text_box "DTR, DSR, DCD and RI pins can be mutually exclusively configured as auxiliary secondary UART interface"
 		(exclude_from_sim no)
-		(at 186.69 82.55 0)
+		(at 172.72 83.82 0)
 		(size 30.48 10.16)
 		(stroke
 			(width 0)
@@ -9300,141 +8909,6 @@
 			(project "bfp2"
 				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/c0940d55-6a6c-4308-b3da-05b93ac7c233"
 					(reference "#PWR0201")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "bel_resistor_yageo_0402:RES_0402_33")
-		(at 210.82 78.74 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "06df4e47-2f45-4079-9480-1d966b060477")
-		(property "Reference" "R43"
-			(at 213.614 80.01 90)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "33"
-			(at 208.28 77.724 90)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "bel_components:BEL_CAP_0402"
-			(at 243.586 37.338 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 233.553 38.227 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "RES SMD 33 OHM 1% 1/16W 0402"
-			(at 241.3 37.592 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "DK_SPN" "311-33.0LRCT-ND"
-			(at 245.872 37.084 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Yageo"
-			(at 245.872 37.084 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" "RC0402FR-0733RL"
-			(at 245.872 37.084 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PKG" "0402"
-			(at 214.884 77.978 90)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 0.508 0.508)
-				)
-			)
-		)
-		(property "SYM" "BEL_RES"
-			(at 210.82 78.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Keywords" "Resistor 0402"
-			(at 210.82 78.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AltOK" ""
-			(at 210.82 78.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "cfa1a78a-3017-4941-8953-77d8859b67ab")
-		)
-		(pin "1"
-			(uuid "1d7c71ef-38ec-40ae-b105-c298d990a6ce")
-		)
-		(instances
-			(project "bfp2"
-				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/c0940d55-6a6c-4308-b3da-05b93ac7c233"
-					(reference "R43")
 					(unit 1)
 				)
 			)
@@ -11803,83 +11277,6 @@
 		)
 	)
 	(symbol
-		(lib_id "sts-bfp:TP_1mm")
-		(at 194.31 139.7 0)
-		(mirror y)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "3cf87f0e-a786-4c07-9331-dacb1d727779")
-		(property "Reference" "TP39"
-			(at 198.882 139.7 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "TP_1mm"
-			(at 194.31 134.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "0sts-bfp:TP_1mm"
-			(at 187.706 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 187.706 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "test point (alternative shape)"
-			(at 192.786 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AltOK" ""
-			(at 194.31 139.7 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "107f36e9-1fa7-4bd6-a3af-eec2b5239adc")
-		)
-		(instances
-			(project "bfp2"
-				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/c0940d55-6a6c-4308-b3da-05b93ac7c233"
-					(reference "TP39")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 161.29 210.82 270)
 		(unit 1)
@@ -13528,83 +12925,6 @@
 			(project "bfp2"
 				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/c0940d55-6a6c-4308-b3da-05b93ac7c233"
 					(reference "#PWR0231")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "sts-bfp:TP_2mm")
-		(at 388.62 68.58 0)
-		(mirror y)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "595b23fb-289b-4579-b948-bc6d8230c18b")
-		(property "Reference" "TP25"
-			(at 393.192 68.58 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "TP_2mm"
-			(at 388.62 63.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "0sts-bfp:TP_2mm"
-			(at 382.016 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 382.016 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "test point (alternative shape)"
-			(at 387.096 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AltOK" ""
-			(at 388.62 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "fbdc0e02-6967-4cca-87fa-a56840922386")
-		)
-		(instances
-			(project "bfp2"
-				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/c0940d55-6a6c-4308-b3da-05b93ac7c233"
-					(reference "TP25")
 					(unit 1)
 				)
 			)
@@ -16010,218 +15330,6 @@
 		)
 	)
 	(symbol
-		(lib_id "sts-bfp:TP_2mm")
-		(at 309.88 195.58 0)
-		(mirror y)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "863ced41-265a-4cd7-9331-7d182c70e6da")
-		(property "Reference" "TP41"
-			(at 314.452 195.58 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "TP_2mm"
-			(at 309.88 190.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "0sts-bfp:TP_2mm"
-			(at 303.276 184.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 303.276 184.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "test point (alternative shape)"
-			(at 308.356 184.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AltOK" ""
-			(at 309.88 195.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "1bf907c7-abd0-4ab5-bfc9-57a5610a265d")
-		)
-		(instances
-			(project "bfp2"
-				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/c0940d55-6a6c-4308-b3da-05b93ac7c233"
-					(reference "TP41")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "bel_resistor_yageo_0402:RES_0402_33")
-		(at 210.82 73.66 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "86526ebd-c185-4a2a-a97e-921464e8fc87")
-		(property "Reference" "R41"
-			(at 213.614 74.93 90)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "33"
-			(at 208.28 72.644 90)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "bel_components:BEL_CAP_0402"
-			(at 243.586 32.258 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 233.553 33.147 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "RES SMD 33 OHM 1% 1/16W 0402"
-			(at 241.3 32.512 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "DK_SPN" "311-33.0LRCT-ND"
-			(at 245.872 32.004 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Yageo"
-			(at 245.872 32.004 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" "RC0402FR-0733RL"
-			(at 245.872 32.004 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PKG" "0402"
-			(at 214.884 72.898 90)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 0.508 0.508)
-				)
-			)
-		)
-		(property "SYM" "BEL_RES"
-			(at 210.82 73.66 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Keywords" "Resistor 0402"
-			(at 210.82 73.66 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AltOK" ""
-			(at 210.82 73.66 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "e74f191a-567a-4a10-9002-54b73e2045ce")
-		)
-		(pin "1"
-			(uuid "4aa76e60-fa1d-4fb6-bcf0-3d3e7e242cf2")
-		)
-		(instances
-			(project "bfp2"
-				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/c0940d55-6a6c-4308-b3da-05b93ac7c233"
-					(reference "R41")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 161.29 231.14 270)
 		(unit 1)
@@ -16760,83 +15868,6 @@
 			(project "bfp2"
 				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/c0940d55-6a6c-4308-b3da-05b93ac7c233"
 					(reference "TP45")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "sts-bfp:TP_2mm")
-		(at 365.76 193.04 0)
-		(mirror y)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "8c4d7a46-9fb2-41a2-b14d-d21fb9178ce1")
-		(property "Reference" "TP42"
-			(at 370.332 193.04 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "TP_2mm"
-			(at 365.76 187.96 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "0sts-bfp:TP_2mm"
-			(at 359.156 181.61 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 359.156 181.61 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "test point (alternative shape)"
-			(at 364.236 181.61 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AltOK" ""
-			(at 365.76 193.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "856f247a-0d2f-4259-bbb8-548810c98b71")
-		)
-		(instances
-			(project "bfp2"
-				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/c0940d55-6a6c-4308-b3da-05b93ac7c233"
-					(reference "TP42")
 					(unit 1)
 				)
 			)
@@ -17465,6 +16496,83 @@
 		)
 	)
 	(symbol
+		(lib_id "sts-bfp:TP_1mm")
+		(at 309.88 195.58 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "93638e76-c411-477d-83f8-78d71511f923")
+		(property "Reference" "TP26"
+			(at 314.452 195.58 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "TP_1mm"
+			(at 309.88 200.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "0sts-bfp:TP_1mm"
+			(at 303.276 207.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 303.276 207.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point (alternative shape)"
+			(at 308.356 207.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "AltOK" ""
+			(at 309.88 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "febcd145-66fd-498a-a0e9-500d2dc86dd6")
+		)
+		(instances
+			(project "initial-physical"
+				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/c0940d55-6a6c-4308-b3da-05b93ac7c233"
+					(reference "TP26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "sts-bfp:BLM18EG221SN1D")
 		(at 279.4 218.44 0)
 		(unit 1)
@@ -17745,16 +16853,17 @@
 		)
 	)
 	(symbol
-		(lib_id "bel_resistor_yageo_0402:RES_0402_33")
-		(at 210.82 76.2 90)
+		(lib_id "sts-bfp:TP_1mm")
+		(at 365.76 193.04 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "9ce08398-e772-458f-ab1f-5995cfbfe7ca")
-		(property "Reference" "R42"
-			(at 213.614 77.47 90)
+		(fields_autoplaced yes)
+		(uuid "9a9abf1c-1980-40ba-88d3-eab6747a3c3e")
+		(property "Reference" "TP25"
+			(at 370.332 193.04 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
@@ -17763,28 +16872,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "33"
-			(at 208.28 75.184 90)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "bel_components:BEL_CAP_0402"
-			(at 243.586 34.798 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 233.553 35.687 90)
+		(property "Value" "TP_1mm"
+			(at 365.76 198.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17792,8 +16881,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "RES SMD 33 OHM 1% 1/16W 0402"
-			(at 241.3 35.052 0)
+		(property "Footprint" "0sts-bfp:TP_1mm"
+			(at 359.156 204.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17801,8 +16890,8 @@
 				(hide yes)
 			)
 		)
-		(property "DK_SPN" "311-33.0LRCT-ND"
-			(at 245.872 34.544 0)
+		(property "Datasheet" "~"
+			(at 359.156 204.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17810,44 +16899,8 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
-			(at 245.872 34.544 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" "RC0402FR-0733RL"
-			(at 245.872 34.544 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PKG" "0402"
-			(at 214.884 75.438 90)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 0.508 0.508)
-				)
-			)
-		)
-		(property "SYM" "BEL_RES"
-			(at 210.82 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Keywords" "Resistor 0402"
-			(at 210.82 76.2 0)
+		(property "Description" "test point (alternative shape)"
+			(at 364.236 204.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17856,7 +16909,7 @@
 			)
 		)
 		(property "AltOK" ""
-			(at 210.82 76.2 0)
+			(at 365.76 193.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17864,16 +16917,13 @@
 				(hide yes)
 			)
 		)
-		(pin "2"
-			(uuid "540613c5-b005-4a8f-89eb-bde41eedede3")
-		)
 		(pin "1"
-			(uuid "0626c328-b26d-4fab-b1d6-1bd42d1542f9")
+			(uuid "7c56f474-6062-4d9e-a40f-698b1ec84d0e")
 		)
 		(instances
-			(project "bfp2"
+			(project "initial-physical"
 				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/c0940d55-6a6c-4308-b3da-05b93ac7c233"
-					(reference "R42")
+					(reference "TP25")
 					(unit 1)
 				)
 			)
@@ -20151,117 +19201,6 @@
 		)
 	)
 	(symbol
-		(lib_id "sts-bfp:MM8130-2600RB8")
-		(at 298.45 147.32 0)
-		(mirror y)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c305adc5-1c0f-4d44-a90f-c035c3fbe64a")
-		(property "Reference" "J14"
-			(at 296.672 139.446 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Value" "SWF"
-			(at 295.148 141.986 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Footprint" "0sts-bfp:MM8130-2600RA2_MUR"
-			(at 259.969 162.179 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 257.937 170.053 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "CONN SWF RCPT STR 50 OHM SMD"
-			(at 290.83 163.83 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "DK_SPN" "490-8450-1-ND"
-			(at 283.972 160.782 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Murata Electronics"
-			(at 283.972 160.782 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" "MM8130-2600RB8"
-			(at 283.972 160.782 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AltOK" ""
-			(at 298.45 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "I"
-			(uuid "0b91d62f-4a7b-4c81-a27c-27f606297f7a")
-		)
-		(pin "O"
-			(uuid "5034a1e2-dd44-4cb8-9b68-c03812518edb")
-		)
-		(pin "G"
-			(uuid "935d688b-0a35-4750-a97f-ac28ae9df402")
-		)
-		(instances
-			(project "bfp2"
-				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/c0940d55-6a6c-4308-b3da-05b93ac7c233"
-					(reference "J14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 233.68 269.24 0)
 		(unit 1)
@@ -20323,141 +19262,6 @@
 			(project "bfp2"
 				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/c0940d55-6a6c-4308-b3da-05b93ac7c233"
 					(reference "#PWR0604")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "bel_resistor_yageo_0402:RES_0402_33")
-		(at 210.82 81.28 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "c69ffb78-d7c0-44fd-a166-3792a551491f")
-		(property "Reference" "R44"
-			(at 213.614 82.55 90)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "33"
-			(at 208.28 80.264 90)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "bel_components:BEL_CAP_0402"
-			(at 243.586 39.878 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 233.553 40.767 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "RES SMD 33 OHM 1% 1/16W 0402"
-			(at 241.3 40.132 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "DK_SPN" "311-33.0LRCT-ND"
-			(at 245.872 39.624 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Yageo"
-			(at 245.872 39.624 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" "RC0402FR-0733RL"
-			(at 245.872 39.624 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PKG" "0402"
-			(at 214.884 80.518 90)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 0.508 0.508)
-				)
-			)
-		)
-		(property "SYM" "BEL_RES"
-			(at 210.82 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Keywords" "Resistor 0402"
-			(at 210.82 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AltOK" ""
-			(at 210.82 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "ca634056-27c6-4f8a-b6b7-dca5b3a9525e")
-		)
-		(pin "1"
-			(uuid "79539635-6bcb-4157-bc61-21f58eb1f7e8")
-		)
-		(instances
-			(project "bfp2"
-				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/c0940d55-6a6c-4308-b3da-05b93ac7c233"
-					(reference "R44")
 					(unit 1)
 				)
 			)
@@ -20592,116 +19396,6 @@
 			(project "bfp2"
 				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/c0940d55-6a6c-4308-b3da-05b93ac7c233"
 					(reference "#PWR0200")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "sts-bfp:MM8130-2600RB8")
-		(at 298.45 96.52 0)
-		(mirror y)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "ccb24fbe-eb64-40ca-8094-c733b7f9deab")
-		(property "Reference" "J9"
-			(at 294.64 88.9 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Value" "SWF"
-			(at 295.148 91.186 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Footprint" "0sts-bfp:MM8130-2600RA2_MUR"
-			(at 259.969 111.379 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 257.937 119.253 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "CONN SWF RCPT STR 50 OHM SMD"
-			(at 290.83 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "DK_SPN" "490-8450-1-ND"
-			(at 283.972 109.982 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Murata Electronics"
-			(at 283.972 109.982 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" "MM8130-2600RB8"
-			(at 283.972 109.982 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AltOK" ""
-			(at 298.45 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "I"
-			(uuid "166f6185-3a13-48eb-a707-d1430823a3b3")
-		)
-		(pin "O"
-			(uuid "4b49a0b7-c3cb-4027-9f25-2526918a1023")
-		)
-		(pin "G"
-			(uuid "88b9abc8-3cfe-410b-8b6a-7a9818f40418")
-		)
-		(instances
-			(project ""
-				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/c0940d55-6a6c-4308-b3da-05b93ac7c233"
-					(reference "J9")
 					(unit 1)
 				)
 			)
@@ -21212,84 +19906,6 @@
 			(project "bfp2"
 				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/c0940d55-6a6c-4308-b3da-05b93ac7c233"
 					(reference "C231")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "sts-bfp:OPTION-SOLDER-2-SHORT")
-		(at 116.84 57.15 0)
-		(unit 1)
-		(exclude_from_sim yes)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d8fd4bab-6f66-48ef-a065-bfbed86f61ba")
-		(property "Reference" "JP9"
-			(at 116.84 53.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "OPTION-SOLDER-2-SHORT"
-			(at 116.84 59.69 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "0sts-bfp:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm"
-			(at 116.84 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 116.84 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Solder Jumper, 2-pole, short"
-			(at 116.84 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AltOK" ""
-			(at 116.84 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "c4de5dff-b1e5-4525-9465-3cf93c9a8184")
-		)
-		(pin "1"
-			(uuid "6c1d7dd8-415b-45c8-9cb7-7f3d0934ab89")
-		)
-		(instances
-			(project ""
-				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/c0940d55-6a6c-4308-b3da-05b93ac7c233"
-					(reference "JP9")
 					(unit 1)
 				)
 			)
