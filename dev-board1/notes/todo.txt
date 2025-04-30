@@ -1,0 +1,12 @@
+﻿HW Todo
+
+Verify what happens if Vaudio is off (IO pins)
+Update Simulation of audio input filter
+Verify Fco
+
+Modem antenna ESD?
+
+Via under L4 pad - why no DRC? Also warnings for elsewhere. - removed via but DRC not sorted
+
+
+
