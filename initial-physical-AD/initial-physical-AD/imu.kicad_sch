@@ -1312,6 +1312,7 @@
 	)
 	(label "V_IMU"
 		(at 140.97 60.96 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1322,6 +1323,7 @@
 	)
 	(label "V_IMU"
 		(at 154.94 60.96 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1332,6 +1334,7 @@
 	)
 	(label "IMU_INT"
 		(at 90.17 97.79 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1342,6 +1345,7 @@
 	)
 	(label "IMU.DAT_FROM_MCU-SDA"
 		(at 90.17 113.03 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1352,6 +1356,7 @@
 	)
 	(label "IMU{SCK-SCL DAT_FROM_MCU-SDA DAT_TO_MCU CS}"
 		(at 127 147.32 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1362,6 +1367,7 @@
 	)
 	(label "IMU.SCK-SCL"
 		(at 90.17 110.49 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1372,6 +1378,7 @@
 	)
 	(label "IMU.CS"
 		(at 41.91 96.52 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1382,6 +1389,7 @@
 	)
 	(label "IMU_INT"
 		(at 72.39 139.7 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1392,6 +1400,7 @@
 	)
 	(label "V_IMU"
 		(at 54.61 31.75 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1402,6 +1411,7 @@
 	)
 	(label "IMU.DAT_TO_MCU"
 		(at 90.17 105.41 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1412,6 +1422,7 @@
 	)
 	(label "V_IMU"
 		(at 72.39 96.52 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1423,6 +1434,7 @@
 	(hierarchical_label "V_IMU"
 		(shape input)
 		(at 52.07 31.75 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1434,6 +1446,7 @@
 	(hierarchical_label "IMU{SCK-SCL DAT_FROM_MCU-SDA DAT_TO_MCU CS}"
 		(shape input)
 		(at 72.39 147.32 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1445,6 +1458,7 @@
 	(hierarchical_label "IMU_INT"
 		(shape input)
 		(at 72.39 139.7 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1464,7 +1478,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1d79d162-8d72-43fe-9d19-e0d37f3dbe19")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR0483"
 			(at 157.48 78.74 0)
 			(effects
 				(font
@@ -1530,7 +1544,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1e8017dc-abb0-439c-a546-6b90c722e511")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR0485"
 			(at 120.65 88.9 0)
 			(effects
 				(font
@@ -1597,7 +1611,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "31441350-b413-46f6-88b7-f7321c0b56a9")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR0487"
 			(at 149.86 133.35 0)
 			(effects
 				(font
@@ -1662,7 +1676,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "3c062731-2d0c-486f-b687-867540fdabb8")
-		(property "Reference" "R1"
+		(property "Reference" "R211"
 			(at 125.73 106.426 90)
 			(do_not_autoplace yes)
 			(effects
@@ -1799,7 +1813,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "3c520989-1cdc-4f91-9e73-18b2ce1c254e")
-		(property "Reference" "C1"
+		(property "Reference" "C176"
 			(at 141.732 67.564 0)
 			(do_not_autoplace yes)
 			(effects
@@ -1953,7 +1967,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "56f16ca5-b100-4d07-b760-414b09ee5cb4")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR0484"
 			(at 120.65 86.36 0)
 			(effects
 				(font
@@ -2020,7 +2034,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "61f556a3-979e-4910-bee9-755c70332caa")
-		(property "Reference" "U1"
+		(property "Reference" "U13"
 			(at 156.972 81.28 0)
 			(do_not_autoplace yes)
 			(effects
@@ -2163,7 +2177,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6e0346f5-b291-45c8-8a32-6f6693f44c7a")
-		(property "Reference" "TP1"
+		(property "Reference" "TP69"
 			(at 122.428 100.33 0)
 			(do_not_autoplace yes)
 			(effects
@@ -2240,7 +2254,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7d146e3a-d4b0-4288-919e-dcbd1d6533d0")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR0482"
 			(at 144.78 78.74 0)
 			(effects
 				(font
@@ -2307,7 +2321,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b09fa931-5f9d-4a0d-80fd-b2bf4b9fb015")
-		(property "Reference" "C2"
+		(property "Reference" "C177"
 			(at 160.528 67.564 0)
 			(do_not_autoplace yes)
 			(effects

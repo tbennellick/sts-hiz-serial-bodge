@@ -4,4 +4,5 @@
   (lib (name "bel_capacitor_murata")(type "KiCad")(uri "${KIPRJMOD}/../../lib/bel_lib/bel_capacitor_murata.kicad_sym")(options "")(descr ""))
   (lib (name "bel_resistor_yageo_0402")(type "KiCad")(uri "${KIPRJMOD}/../../lib/bel_lib/bel_resistor_yageo_0402.kicad_sym")(options "")(descr ""))
   (lib (name "bel_resistor_yageo_0603")(type "KiCad")(uri "${KIPRJMOD}/../../lib/bel_lib/bel_resistor_yageo_0603.kicad_sym")(options "")(descr ""))
+  (lib (name "6871XX149022_687108149022")(type "KiCad")(uri "/home/tom/Downloads/687108149022/6871XX149022_687108149022.kicad_sym")(options "")(descr ""))
 )

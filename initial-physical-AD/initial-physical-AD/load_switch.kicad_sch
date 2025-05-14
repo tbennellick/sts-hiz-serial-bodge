@@ -1203,6 +1203,7 @@
 	(hierarchical_label "OUT"
 		(shape output)
 		(at 151.13 81.28 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1214,6 +1215,7 @@
 	(hierarchical_label "IN"
 		(shape input)
 		(at 88.9 81.28 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1225,6 +1227,7 @@
 	(hierarchical_label "EN"
 		(shape input)
 		(at 88.9 91.44 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1243,7 +1246,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "34cd05dc-47b6-4c5b-b668-5afed2a1a78c")
-		(property "Reference" "C203"
+		(property "Reference" "C202"
 			(at 110.998 100.584 0)
 			(do_not_autoplace yes)
 			(effects
@@ -1398,7 +1401,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "393c31f3-55a3-4752-ae19-3a380687865e")
-		(property "Reference" "#PWR0553"
+		(property "Reference" "#PWR0550"
 			(at 107.95 111.76 0)
 			(effects
 				(font
@@ -1465,7 +1468,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3c4acfde-e77c-4dfc-9a99-38112a72b3fb")
-		(property "Reference" "#PWR0552"
+		(property "Reference" "#PWR0549"
 			(at 96.52 111.76 0)
 			(effects
 				(font
@@ -1531,7 +1534,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9b2ba300-7a1a-4ac2-a463-9dba3be29b75")
-		(property "Reference" "R249"
+		(property "Reference" "R248"
 			(at 98.298 100.838 0)
 			(do_not_autoplace yes)
 			(effects
@@ -1666,7 +1669,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "9c05036e-9b9b-4766-aad7-0b62238f901a")
-		(property "Reference" "U68"
+		(property "Reference" "U67"
 			(at 124.206 74.676 0)
 			(do_not_autoplace yes)
 			(effects
@@ -1792,7 +1795,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b898ed30-164d-491b-8070-84f8e25af908")
-		(property "Reference" "#PWR0551"
+		(property "Reference" "#PWR0548"
 			(at 130.81 105.41 0)
 			(effects
 				(font

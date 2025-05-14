@@ -973,6 +973,7 @@
 	)
 	(label "I2C.SCL"
 		(at 115.57 77.47 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -983,6 +984,7 @@
 	)
 	(label "I2C{SCL SDA}"
 		(at 100.33 80.01 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -993,6 +995,7 @@
 	)
 	(label "I2C.SDA"
 		(at 115.57 80.01 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1004,6 +1007,7 @@
 	(hierarchical_label "BATT"
 		(shape input)
 		(at 215.9 71.12 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1015,6 +1019,7 @@
 	(hierarchical_label "SYS"
 		(shape input)
 		(at 105.41 71.12 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1026,6 +1031,7 @@
 	(hierarchical_label "BATT_PRES"
 		(shape input)
 		(at 182.88 77.47 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1037,6 +1043,7 @@
 	(hierarchical_label "I2C{SCL SDA}"
 		(shape bidirectional)
 		(at 85.09 80.01 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
