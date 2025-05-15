@@ -4656,6 +4656,7 @@
 	)
 	(label "P_MID"
 		(at 110.49 91.44 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4666,6 +4667,7 @@
 	)
 	(label "CH_SW"
 		(at 204.47 102.87 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4676,6 +4678,7 @@
 	)
 	(label "REGN"
 		(at 130.81 95.25 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4686,6 +4689,7 @@
 	)
 	(label "REGN"
 		(at 218.44 124.46 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4696,6 +4700,7 @@
 	)
 	(label "CHG_STAT"
 		(at 124.46 118.11 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4707,6 +4712,7 @@
 	(hierarchical_label "V_CHG_IN"
 		(shape input)
 		(at 60.96 87.63 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4718,6 +4724,7 @@
 	(hierarchical_label "BATT"
 		(shape output)
 		(at 270.51 110.49 270)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4729,6 +4736,7 @@
 	(hierarchical_label "NTC"
 		(shape output)
 		(at 255.27 133.35 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4740,6 +4748,7 @@
 	(hierarchical_label "CHG_STAT"
 		(shape input)
 		(at 119.38 118.11 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4751,6 +4760,7 @@
 	(hierarchical_label "BATT_OR_EXT_OUT"
 		(shape output)
 		(at 331.47 43.18 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)

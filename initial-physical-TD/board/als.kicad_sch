@@ -2047,6 +2047,7 @@
 	)
 	(label "I2C_SW.SCL"
 		(at 146.05 82.55 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2057,6 +2058,7 @@
 	)
 	(label "I2C_SW{SCL SDA}"
 		(at 203.2 72.39 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2067,6 +2069,7 @@
 	)
 	(label "I2C_SW.SDA"
 		(at 146.05 80.01 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2078,6 +2081,7 @@
 	(hierarchical_label "I2C_SW{SCL SDA}"
 		(shape bidirectional)
 		(at 222.25 72.39 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2089,6 +2093,7 @@
 	(hierarchical_label "ALS_INT"
 		(shape output)
 		(at 158.75 77.47 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)

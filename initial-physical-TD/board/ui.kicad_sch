@@ -2876,6 +2876,7 @@
 	)
 	(label "UI.DOCK_LED_0"
 		(at 36.83 66.04 90)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2886,6 +2887,7 @@
 	)
 	(label "UI_RGB.USER_LED_G"
 		(at 68.58 92.71 90)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2896,6 +2898,7 @@
 	)
 	(label "UI{DOCK_LED_0 DOCK_LED_1 BTN_0 BTN_1}"
 		(at 134.62 171.45 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2906,6 +2909,7 @@
 	)
 	(label "UI.BTN_0"
 		(at 195.58 80.01 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2916,6 +2920,7 @@
 	)
 	(label "UI_RGB.USER_LED_B"
 		(at 74.93 92.71 90)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2926,6 +2931,7 @@
 	)
 	(label "UI_RGB{USER_LED_R USER_LED_G USER_LED_B}"
 		(at 134.62 160.02 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2936,6 +2942,7 @@
 	)
 	(label "UI.BTN_1"
 		(at 195.58 82.55 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2946,6 +2953,7 @@
 	)
 	(label "UI.DOCK_LED_1"
 		(at 46.99 66.04 90)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2956,6 +2964,7 @@
 	)
 	(label "UI_RGB.USER_LED_R"
 		(at 62.23 92.71 90)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2967,6 +2976,7 @@
 	(hierarchical_label "UI_RGB{USER_LED_R USER_LED_G USER_LED_B}"
 		(shape input)
 		(at 72.39 160.02 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2978,6 +2988,7 @@
 	(hierarchical_label "UI{DOCK_LED_0 DOCK_LED_1 BTN_0 BTN_1}"
 		(shape input)
 		(at 72.39 171.45 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2989,6 +3000,7 @@
 	(hierarchical_label "nRESET"
 		(shape input)
 		(at 243.84 80.01 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)

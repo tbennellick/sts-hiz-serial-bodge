@@ -2237,6 +2237,7 @@
 	(hierarchical_label "inside"
 		(shape passive)
 		(at 248.92 74.93 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2248,6 +2249,7 @@
 	(hierarchical_label "outside"
 		(shape passive)
 		(at 46.99 74.93 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)

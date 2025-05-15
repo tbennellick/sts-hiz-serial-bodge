@@ -8915,6 +8915,7 @@
 	)
 	(label "HEADBOX.D_P"
 		(at 232.41 107.95 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8925,6 +8926,7 @@
 	)
 	(label "EXT_PC_USB_D_N"
 		(at 91.44 72.39 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8935,6 +8937,7 @@
 	)
 	(label "MODEM.D_N"
 		(at 160.02 78.74 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8945,6 +8948,7 @@
 	)
 	(label "HS_USB_D_P"
 		(at 207.01 72.39 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8955,6 +8959,7 @@
 	)
 	(label "HS_USB_SEL"
 		(at 55.88 154.94 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8965,6 +8970,7 @@
 	)
 	(label "HEADBOX.D_N"
 		(at 232.41 110.49 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8975,6 +8981,7 @@
 	)
 	(label "HS_USB_D_N"
 		(at 207.01 74.93 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8985,6 +8992,7 @@
 	)
 	(label "MODEM{D_P D_N}"
 		(at 69.85 139.7 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8995,6 +9003,7 @@
 	)
 	(label "MODEM.D_P"
 		(at 160.02 76.2 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9005,6 +9014,7 @@
 	)
 	(label "USB_VBUS"
 		(at 229.87 95.25 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9015,6 +9025,7 @@
 	)
 	(label "PC_USB_D_P"
 		(at 156.21 69.85 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9025,6 +9036,7 @@
 	)
 	(label "EXT_PC_USB_D_P"
 		(at 91.44 69.85 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9035,6 +9047,7 @@
 	)
 	(label "USB_VBUS"
 		(at 189.23 31.75 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9045,6 +9058,7 @@
 	)
 	(label "HS_USB_SEL"
 		(at 205.74 81.28 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9055,6 +9069,7 @@
 	)
 	(label "USB_VBUS_RAW"
 		(at 198.12 22.86 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9065,6 +9080,7 @@
 	)
 	(label "HEADBOX{D_P D_N}"
 		(at 71.12 149.86 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9075,6 +9091,7 @@
 	)
 	(label "PC_USB_D_N"
 		(at 156.21 72.39 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9086,6 +9103,7 @@
 	(hierarchical_label "HS_USB_SEL"
 		(shape input)
 		(at 53.34 154.94 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9097,6 +9115,7 @@
 	(hierarchical_label "MODEM{D_P D_N}"
 		(shape input)
 		(at 54.61 139.7 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9108,6 +9127,7 @@
 	(hierarchical_label "HEADBOX{D_P D_N}"
 		(shape input)
 		(at 53.34 149.86 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9119,6 +9139,7 @@
 	(hierarchical_label "USB_VBUS_RAW"
 		(shape output)
 		(at 217.17 22.86 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)

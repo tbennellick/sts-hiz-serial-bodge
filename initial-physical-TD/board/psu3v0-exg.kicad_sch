@@ -2151,7 +2151,7 @@
 				)
 			)
 		)
-		(symbol "sts-bfp:TP_2mm"
+		(symbol "sts-bfp:TP_1mm"
 			(pin_numbers hide)
 			(pin_names
 				(offset 0.762) hide)
@@ -2168,7 +2168,7 @@
 					(justify right)
 				)
 			)
-			(property "Value" "TP_2mm"
+			(property "Value" "TP_1mm"
 				(at 0 5.08 0)
 				(effects
 					(font
@@ -2177,7 +2177,7 @@
 					(hide yes)
 				)
 			)
-			(property "Footprint" "0sts-bfp:TP_2mm"
+			(property "Footprint" "0sts-bfp:TP_1mm"
 				(at 6.604 11.43 0)
 				(effects
 					(font
@@ -2222,11 +2222,10 @@
 					(hide yes)
 				)
 			)
-			(symbol "TP_2mm_0_1"
-				(polyline
-					(pts
-						(xy -2.54 0) (xy -3.302 -0.762) (xy -4.064 0) (xy -3.302 0.762) (xy -2.54 0)
-					)
+			(symbol "TP_1mm_1_1"
+				(rectangle
+					(start -3.556 0.508)
+					(end -2.54 -0.508)
 					(stroke
 						(width 0)
 						(type default)
@@ -2236,9 +2235,7 @@
 						(type none)
 					)
 				)
-			)
-			(symbol "TP_2mm_1_1"
-				(text "2mm"
+				(text "1mm"
 					(at -1.524 0.508 0)
 					(effects
 						(font
@@ -3139,6 +3136,7 @@
 	)
 	(label "3406_OUTS"
 		(at 223.52 194.31 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3149,6 +3147,7 @@
 	)
 	(label "EN_3V0_NEW"
 		(at 58.42 58.42 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3159,6 +3158,7 @@
 	)
 	(label "3406_SET"
 		(at 209.55 199.39 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3169,6 +3169,7 @@
 	)
 	(label "3406_PG"
 		(at 167.64 219.71 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3179,6 +3180,7 @@
 	)
 	(label "EN_3V0_OLD"
 		(at 58.42 53.34 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3189,6 +3191,7 @@
 	)
 	(label "3406_OUT"
 		(at 223.52 185.42 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3199,6 +3202,7 @@
 	)
 	(label "3406_ILIM"
 		(at 170.18 224.79 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3209,6 +3213,7 @@
 	)
 	(label "3406_PGFB"
 		(at 211.9475 222.25 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3219,6 +3224,7 @@
 	)
 	(label "3406_EN"
 		(at 172.72 199.39 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3229,6 +3235,7 @@
 	)
 	(label "3406_IN"
 		(at 133.35 185.42 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3239,6 +3246,7 @@
 	)
 	(label "3406_SET_GND"
 		(at 226.06 217.17 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3249,6 +3257,7 @@
 	)
 	(label "EN"
 		(at 39.37 55.88 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3259,6 +3268,7 @@
 	)
 	(label "EN_3V0_NEW"
 		(at 157.48 189.23 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3270,6 +3280,7 @@
 	(hierarchical_label "VOUT"
 		(shape output)
 		(at 382.27 147.32 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3281,6 +3292,7 @@
 	(hierarchical_label "EN"
 		(shape input)
 		(at 33.02 55.88 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3292,6 +3304,7 @@
 	(hierarchical_label "VIN"
 		(shape input)
 		(at 55.88 135.89 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3663,82 +3676,6 @@
 			(project "bfp2"
 				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/f62551aa-5a2c-4f82-91f5-b571eef3762d/d69ad6c1-99bd-427f-ac24-28537de0aed6"
 					(reference "#PWR0526")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "sts-bfp:TP_2mm")
-		(at 167.64 224.79 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "194d6c0b-2467-44bd-95ab-f9ac87aee5b5")
-		(property "Reference" "TP94"
-			(at 163.068 224.79 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "TP_2mm"
-			(at 167.64 219.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "0sts-bfp:TP_2mm"
-			(at 174.244 213.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 174.244 213.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "test point (alternative shape)"
-			(at 169.164 213.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AltOK" ""
-			(at 167.64 224.79 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "c3cb2398-16fc-4cdb-aed0-dbb0cbedfcf3")
-		)
-		(instances
-			(project "bfp2"
-				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/f62551aa-5a2c-4f82-91f5-b571eef3762d/d69ad6c1-99bd-427f-ac24-28537de0aed6"
-					(reference "TP94")
 					(unit 1)
 				)
 			)
@@ -5018,6 +4955,74 @@
 			(project "bfp2"
 				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/f62551aa-5a2c-4f82-91f5-b571eef3762d/d69ad6c1-99bd-427f-ac24-28537de0aed6"
 					(reference "R223")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "sts-bfp:TP_1mm")
+		(at 167.64 224.79 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b67b3abf-da4c-470c-8ccf-e70c573e17f4")
+		(property "Reference" "TP2701"
+			(at 163.068 224.79 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "TP_1mm"
+			(at 167.64 219.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "0sts-bfp:TP_1mm"
+			(at 174.244 213.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 174.244 213.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point (alternative shape)"
+			(at 169.164 213.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1c11919e-0fbc-4360-9a9f-6a6e341a58a6")
+		)
+		(instances
+			(project "initial-physical"
+				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/f62551aa-5a2c-4f82-91f5-b571eef3762d/d69ad6c1-99bd-427f-ac24-28537de0aed6"
+					(reference "TP2701")
 					(unit 1)
 				)
 			)

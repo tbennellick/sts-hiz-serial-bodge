@@ -1191,6 +1191,7 @@
 	)
 	(label "NASAL.DAT_FROM_MCU"
 		(at 135.89 91.44 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1201,6 +1202,7 @@
 	)
 	(label "NASAL.DAT_TO_MCU"
 		(at 135.89 93.98 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1211,6 +1213,7 @@
 	)
 	(label "NASAL{SCK DAT_FROM_MCU DAT_TO_MCU CS}"
 		(at 118.11 92.71 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1221,6 +1224,7 @@
 	)
 	(label "NASAL.SCK"
 		(at 135.89 88.9 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1231,6 +1235,7 @@
 	)
 	(label "NASAL.CS"
 		(at 135.89 96.52 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1242,6 +1247,7 @@
 	(hierarchical_label "NASAL{SCK DAT_FROM_MCU DAT_TO_MCU CS}"
 		(shape input)
 		(at 63.5 92.71 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)

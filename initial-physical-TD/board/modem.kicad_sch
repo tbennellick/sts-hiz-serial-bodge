@@ -8051,6 +8051,7 @@
 	)
 	(label "LTE_DTR_1V8"
 		(at 184.15 73.66 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8061,6 +8062,7 @@
 	)
 	(label "LTE_UART.MCU_TO_LTE"
 		(at 45.72 64.77 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8071,6 +8073,7 @@
 	)
 	(label "LTE_DCD_1V8"
 		(at 127 77.47 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8081,6 +8084,7 @@
 	)
 	(label "LTE_DSR_1V8"
 		(at 127 82.55 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8091,6 +8095,7 @@
 	)
 	(label "LTE_TO_MCU_1V8"
 		(at 184.15 66.04 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8101,6 +8106,7 @@
 	)
 	(label "LTE_TO_MCU_1V8"
 		(at 125.73 62.23 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8111,6 +8117,7 @@
 	)
 	(label "LTE_GPIO{VBUS RESET nPWR_ON}"
 		(at 93.98 109.22 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8121,6 +8128,7 @@
 	)
 	(label "SIM_DET"
 		(at 204.47 152.4 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8131,6 +8139,7 @@
 	)
 	(label "LTE_USB_N"
 		(at 204.47 109.22 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8141,6 +8150,7 @@
 	)
 	(label "LTE_GPIO.RESET"
 		(at 382.27 200.66 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8151,6 +8161,7 @@
 	)
 	(label "LTE_UART.LTE_TO_MCU"
 		(at 45.72 62.23 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8161,6 +8172,7 @@
 	)
 	(label "LTE_CTS_1V8"
 		(at 184.15 68.58 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8171,6 +8183,7 @@
 	)
 	(label "LTE_RI_1V8"
 		(at 127 80.01 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8181,6 +8194,7 @@
 	)
 	(label "LTE_RTS_1V8"
 		(at 127 69.85 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8191,6 +8205,7 @@
 	)
 	(label "LTE_CTS_1V8"
 		(at 127 67.31 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8201,6 +8216,7 @@
 	)
 	(label "LTE_RTS_1V8"
 		(at 184.15 71.12 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8211,6 +8227,7 @@
 	)
 	(label "MCU_TO_LTE_1V8"
 		(at 125.73 64.77 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8221,6 +8238,7 @@
 	)
 	(label "LTE_UART.LTE_RTS"
 		(at 45.72 69.85 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8231,6 +8249,7 @@
 	)
 	(label "LTE_DSR_1V8"
 		(at 184.15 81.28 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8241,6 +8260,7 @@
 	)
 	(label "LTE_DCD_1V8"
 		(at 184.15 76.2 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8251,6 +8271,7 @@
 	)
 	(label "LTE_GPIO.VBUS"
 		(at 119.38 106.68 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8261,6 +8282,7 @@
 	)
 	(label "LTE_PWR_ON"
 		(at 267.97 210.82 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8271,6 +8293,7 @@
 	)
 	(label "MODEM{D_P D_N}"
 		(at 68.58 135.89 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8281,6 +8304,7 @@
 	)
 	(label "LTE_UART{MCU_TO_LTE LTE_TO_MCU LTE_CTS LTE_RTS LTE_DTR LTE_DCD LTE_RI LTE_DSR}"
 		(at 116.84 127 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8291,6 +8315,7 @@
 	)
 	(label "LTE_VCC"
 		(at 260.35 218.44 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8301,6 +8326,7 @@
 	)
 	(label "LTE_UART.LTE_DSR"
 		(at 45.72 82.55 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8311,6 +8337,7 @@
 	)
 	(label "LTE_UART.LTE_DCD"
 		(at 45.72 77.47 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8321,6 +8348,7 @@
 	)
 	(label "LTE_UART.LTE_RI"
 		(at 45.72 80.01 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8331,6 +8359,7 @@
 	)
 	(label "MODEM.D_N"
 		(at 119.38 109.22 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8341,6 +8370,7 @@
 	)
 	(label "LTE_USB_P"
 		(at 204.47 111.76 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8351,6 +8381,7 @@
 	)
 	(label "MODEM.D_P"
 		(at 119.38 111.76 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8361,6 +8392,7 @@
 	)
 	(label "LTE_UART.LTE_CTS"
 		(at 45.72 67.31 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8371,6 +8403,7 @@
 	)
 	(label "LTE_DTR_1V8"
 		(at 127 74.93 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8381,6 +8414,7 @@
 	)
 	(label "LTE_nRESET"
 		(at 267.97 208.28 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8391,6 +8425,7 @@
 	)
 	(label "LTE_UART.LTE_DTR"
 		(at 45.72 74.93 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8401,6 +8436,7 @@
 	)
 	(label "LTE_RI_1V8"
 		(at 184.15 78.74 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8411,6 +8447,7 @@
 	)
 	(label "MCU_TO_LTE_1V8"
 		(at 184.15 63.5 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8421,6 +8458,7 @@
 	)
 	(label "LTE_GPIO.nPWR_ON"
 		(at 323.85 201.93 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8432,6 +8470,7 @@
 	(hierarchical_label "LTE_GPIO{VBUS RESET nPWR_ON}"
 		(shape input)
 		(at 53.34 109.22 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8443,6 +8482,7 @@
 	(hierarchical_label "MODEM{D_P D_N}"
 		(shape input)
 		(at 53.34 135.89 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8454,6 +8494,7 @@
 	(hierarchical_label "LTE_UART{MCU_TO_LTE LTE_TO_MCU LTE_CTS LTE_RTS LTE_DTR LTE_DCD LTE_RI LTE_DSR}"
 		(shape input)
 		(at 114.3 121.92 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)

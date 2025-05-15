@@ -6216,6 +6216,7 @@
 	)
 	(label "nRESET"
 		(at 143.51 133.35 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6226,6 +6227,7 @@
 	)
 	(label "SWDIO{slash}TMS"
 		(at 143.51 140.97 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6236,6 +6238,7 @@
 	)
 	(label "TDI"
 		(at 198.12 38.1 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6246,6 +6249,7 @@
 	)
 	(label "SWCLK{slash}TCK"
 		(at 198.12 35.56 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6256,6 +6260,7 @@
 	)
 	(label "DBG_FROM_MCU"
 		(at 43.18 156.21 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6266,6 +6271,7 @@
 	)
 	(label "SWO{slash}TDO"
 		(at 143.51 143.51 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6276,6 +6282,7 @@
 	)
 	(label "XTAL32"
 		(at 191.77 57.15 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6286,6 +6293,7 @@
 	)
 	(label "TDI"
 		(at 143.51 146.05 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6296,6 +6304,7 @@
 	)
 	(label "EXTAL"
 		(at 194.31 67.31 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6306,6 +6315,7 @@
 	)
 	(label "SWO{slash}TDO"
 		(at 198.12 40.64 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6316,6 +6326,7 @@
 	)
 	(label "nRESET"
 		(at 201.93 49.53 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6326,6 +6337,7 @@
 	)
 	(label "VBAT_WAKEUP"
 		(at 190.5 52.07 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6336,6 +6348,7 @@
 	)
 	(label "SWDIO{slash}TMS"
 		(at 198.12 43.18 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6346,6 +6359,7 @@
 	)
 	(label "SWCLK{slash}TCK"
 		(at 143.51 138.43 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6356,6 +6370,7 @@
 	)
 	(label "EXTAL32"
 		(at 191.77 59.69 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6366,6 +6381,7 @@
 	)
 	(label "XTAL"
 		(at 194.31 64.77 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6376,6 +6392,7 @@
 	)
 	(label "CLKOUT"
 		(at 200.66 72.39 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6387,6 +6404,7 @@
 	(hierarchical_label "DBG_FROM_MCU"
 		(shape input)
 		(at 39.37 156.21 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6398,6 +6416,7 @@
 	(hierarchical_label "nRESET"
 		(shape input)
 		(at 93.98 49.53 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)

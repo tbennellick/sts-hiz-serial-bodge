@@ -2188,6 +2188,7 @@
 	(hierarchical_label "TEMP"
 		(shape output)
 		(at 262.89 85.09 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)

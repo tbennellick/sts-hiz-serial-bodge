@@ -7690,6 +7690,7 @@
 	)
 	(label "Vmcu_vdd_p3"
 		(at 105.41 100.33 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7700,6 +7701,7 @@
 	)
 	(label "Vmcu_vdd_bat"
 		(at 105.41 144.78 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7710,6 +7712,7 @@
 	)
 	(label "VDD_SYS"
 		(at 132.08 222.25 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7720,6 +7723,7 @@
 	)
 	(label "Vmcu_vdd_ana_vrefh"
 		(at 140.97 181.61 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7730,6 +7734,7 @@
 	)
 	(label "Vmcu_vdd_p2"
 		(at 106.68 74.93 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7740,6 +7745,7 @@
 	)
 	(label "DCDC_LX"
 		(at 143.51 261.62 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7750,6 +7756,7 @@
 	)
 	(label "VDD_LDO_SYS_IN"
 		(at 125.73 199.39 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7760,6 +7767,7 @@
 	)
 	(label "Vmcu_vdd"
 		(at 106.68 50.8 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7770,6 +7778,7 @@
 	)
 	(label "Vmcu_vdd_ana"
 		(at 114.3 177.8 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7780,6 +7789,7 @@
 	)
 	(label "Vmcu_vdd_p4"
 		(at 106.68 125.73 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7790,6 +7800,7 @@
 	)
 	(label "DCDC_VDD_CORE"
 		(at 105.41 261.62 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7800,6 +7811,7 @@
 	)
 	(label "VDD_LDO_CORE_IN"
 		(at 125.73 293.37 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7810,6 +7822,7 @@
 	)
 	(label "VDD_DCDC"
 		(at 107.95 243.84 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7820,6 +7833,7 @@
 	)
 	(label "VDD_CORE"
 		(at 102.87 320.04 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)

@@ -1203,6 +1203,7 @@
 	(hierarchical_label "OUT"
 		(shape output)
 		(at 151.13 81.28 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1214,6 +1215,7 @@
 	(hierarchical_label "IN"
 		(shape input)
 		(at 88.9 81.28 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1225,6 +1227,7 @@
 	(hierarchical_label "EN"
 		(shape input)
 		(at 88.9 91.44 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)

@@ -7199,6 +7199,7 @@
 	)
 	(label "ECG.nPWDN"
 		(at 274.32 115.57 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7209,6 +7210,7 @@
 	)
 	(label "ECG.DRDY"
 		(at 205.74 101.6 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7219,6 +7221,7 @@
 	)
 	(label "ECG.SCK"
 		(at 205.74 87.63 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7229,6 +7232,7 @@
 	)
 	(label "EXG_VREFP"
 		(at 107.95 205.74 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7239,6 +7243,7 @@
 	)
 	(label "ECG.nRESET"
 		(at 274.32 113.03 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7249,6 +7254,7 @@
 	)
 	(label "WCT"
 		(at 118.11 66.04 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7259,6 +7265,7 @@
 	)
 	(label "ECG.CLKSEL"
 		(at 205.74 106.68 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7269,6 +7276,7 @@
 	)
 	(label "ECG.CLK"
 		(at 205.74 109.22 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7279,6 +7287,7 @@
 	)
 	(label "EXG_AVDD"
 		(at 195.58 135.89 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7289,6 +7298,7 @@
 	)
 	(label "ECG.CS"
 		(at 205.74 95.25 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7299,6 +7309,7 @@
 	)
 	(label "ECG.DAT_TO_MCU"
 		(at 205.74 92.71 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7309,6 +7320,7 @@
 	)
 	(label "ECG{CLK CLKSEL START_CONV nRESET nPWDN DRDY}"
 		(at 336.55 64.77 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7319,6 +7331,7 @@
 	)
 	(label "ECG.DAT_FROM_MCU"
 		(at 205.74 90.17 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7329,6 +7342,7 @@
 	)
 	(label "ECG.START_CONV"
 		(at 274.32 99.06 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7339,6 +7353,7 @@
 	)
 	(label "ECG{SCK DAT_FROM_MCU DAT_TO_MCU CS}"
 		(at 336.55 60.96 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7349,6 +7364,7 @@
 	)
 	(label "EXG_AVDD1"
 		(at 195.58 148.59 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7360,6 +7376,7 @@
 	(hierarchical_label "ECG{CLK CLKSEL START_CONV nRESET nPWDN DRDY}"
 		(shape input)
 		(at 281.94 64.77 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7371,6 +7388,7 @@
 	(hierarchical_label "ECG{SCK DAT_FROM_MCU DAT_TO_MCU CS}"
 		(shape input)
 		(at 281.94 60.96 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12507,83 +12525,6 @@
 		)
 	)
 	(symbol
-		(lib_id "sts-bfp:TP_1mm")
-		(at 177.8 121.92 0)
-		(mirror y)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "8824bf96-a7d2-443d-a7ce-92a50b32cc1f")
-		(property "Reference" "TP12"
-			(at 182.372 121.92 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "TP_1mm"
-			(at 177.8 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "0sts-bfp:TP_1mm"
-			(at 171.196 110.49 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 171.196 110.49 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "test point (alternative shape)"
-			(at 176.276 110.49 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AltOK" ""
-			(at 177.8 121.92 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "084be1cf-8095-4ed3-a5c9-87c05fb4c032")
-		)
-		(instances
-			(project "bfp2"
-				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/62b95395-dce3-4ded-96b5-2cfb6a4bdb4f"
-					(reference "TP12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3.3V")
 		(at 59.69 181.61 0)
 		(unit 1)
@@ -14356,83 +14297,6 @@
 		)
 	)
 	(symbol
-		(lib_id "sts-bfp:TP_1mm")
-		(at 177.8 124.46 0)
-		(mirror y)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "b80881db-a10b-4738-9022-4bc352f85197")
-		(property "Reference" "TP13"
-			(at 182.372 124.46 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "TP_1mm"
-			(at 177.8 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "0sts-bfp:TP_1mm"
-			(at 171.196 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 171.196 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "test point (alternative shape)"
-			(at 176.276 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AltOK" ""
-			(at 177.8 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "7b85dade-6e48-453f-a370-f9f32bef47db")
-		)
-		(instances
-			(project "bfp2"
-				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/62b95395-dce3-4ded-96b5-2cfb6a4bdb4f"
-					(reference "TP13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 222.25 165.1 0)
 		(mirror y)
@@ -15099,83 +14963,6 @@
 		)
 	)
 	(symbol
-		(lib_id "sts-bfp:TP_1mm")
-		(at 177.8 129.54 0)
-		(mirror y)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "cf76d46a-95a2-49ca-8b19-fb78ec5ef0f5")
-		(property "Reference" "TP15"
-			(at 182.372 129.54 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "TP_1mm"
-			(at 177.8 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "0sts-bfp:TP_1mm"
-			(at 171.196 118.11 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 171.196 118.11 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "test point (alternative shape)"
-			(at 176.276 118.11 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AltOK" ""
-			(at 177.8 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "b1743282-bb1c-4a9d-b66c-57f9ee0729b2")
-		)
-		(instances
-			(project "bfp2"
-				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/62b95395-dce3-4ded-96b5-2cfb6a4bdb4f"
-					(reference "TP15")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 245.11 138.43 0)
 		(mirror y)
@@ -15801,83 +15588,6 @@
 			(project "bfp2"
 				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/62b95395-dce3-4ded-96b5-2cfb6a4bdb4f"
 					(reference "#PWR0291")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "sts-bfp:TP_1mm")
-		(at 177.8 127 0)
-		(mirror y)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "e061d523-1b18-4e0f-b6b6-59ce685565d2")
-		(property "Reference" "TP14"
-			(at 182.372 127 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "TP_1mm"
-			(at 177.8 121.92 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "0sts-bfp:TP_1mm"
-			(at 171.196 115.57 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 171.196 115.57 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "test point (alternative shape)"
-			(at 176.276 115.57 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AltOK" ""
-			(at 177.8 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "8f835d85-020c-4298-b3e7-a73910b3a238")
-		)
-		(instances
-			(project "bfp2"
-				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/62b95395-dce3-4ded-96b5-2cfb6a4bdb4f"
-					(reference "TP14")
 					(unit 1)
 				)
 			)

@@ -2495,6 +2495,7 @@
 	)
 	(label "DISP{D{slash}C RES}"
 		(at 77.47 55.88 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2505,6 +2506,7 @@
 	)
 	(label "DISP.MOSI"
 		(at 105.41 74.93 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2515,6 +2517,7 @@
 	)
 	(label "DISP.RES"
 		(at 105.41 86.36 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2525,6 +2528,7 @@
 	)
 	(label "DISP.CS"
 		(at 105.41 80.01 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2535,6 +2539,7 @@
 	)
 	(label "DISP{SCK MOSI CS}"
 		(at 77.47 50.8 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2545,6 +2550,7 @@
 	)
 	(label "DISP_PWM"
 		(at 58.42 60.96 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2555,6 +2561,7 @@
 	)
 	(label "DISP.SCK"
 		(at 105.41 72.39 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2565,6 +2572,7 @@
 	)
 	(label "DISP.D{slash}C"
 		(at 105.41 83.82 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2575,6 +2583,7 @@
 	)
 	(label "DISP_PWM"
 		(at 184.15 101.6 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2586,6 +2595,7 @@
 	(hierarchical_label "DISP{D{slash}C RES}"
 		(shape input)
 		(at 49.53 55.88 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2597,6 +2607,7 @@
 	(hierarchical_label "DISP{SCK MOSI CS}"
 		(shape input)
 		(at 49.53 50.8 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2608,6 +2619,7 @@
 	(hierarchical_label "DISP_PWM"
 		(shape input)
 		(at 49.53 60.96 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)

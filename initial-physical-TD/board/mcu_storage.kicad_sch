@@ -9065,121 +9065,6 @@
 				)
 			)
 		)
-		(symbol "sts-bfp:TP_2mm"
-			(pin_numbers hide)
-			(pin_names
-				(offset 0.762) hide)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "TP"
-				(at -4.572 0 0)
-				(do_not_autoplace)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-			)
-			(property "Value" "TP_2mm"
-				(at 0 5.08 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Footprint" "0sts-bfp:TP_2mm"
-				(at 6.604 11.43 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "~"
-				(at 6.604 11.43 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "test point (alternative shape)"
-				(at 1.524 11.43 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "test point tp"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "Pin* Test*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "TP_2mm_0_1"
-				(polyline
-					(pts
-						(xy -2.54 0) (xy -3.302 -0.762) (xy -4.064 0) (xy -3.302 0.762) (xy -2.54 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-						(color 0 0 255 1)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "TP_2mm_1_1"
-				(text "2mm"
-					(at -1.524 0.508 0)
-					(effects
-						(font
-							(size 0.508 0.508)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 0 180)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-		)
 		(symbol "sts-bfp:W25N01GVZEIG"
 			(pin_names
 				(offset 0.254)
@@ -9570,12 +9455,6 @@
 		(uuid "5d4813ef-8804-4896-b49e-6c4111e46592")
 	)
 	(junction
-		(at 118.11 257.81)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6d4413f5-cea9-4897-8eda-cab417bccea3")
-	)
-	(junction
 		(at 246.38 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -9640,6 +9519,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "959e00ee-47eb-4eeb-a667-724802d0b95a")
+	)
+	(junction
+		(at 118.11 257.81)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9712cb4e-9a4a-4dc2-a1fd-d54068190d79")
 	)
 	(junction
 		(at 223.52 106.68)
@@ -11077,6 +10962,7 @@
 	)
 	(label "NOR_D1"
 		(at 271.78 90.17 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11087,6 +10973,7 @@
 	)
 	(label "USDHC_D2"
 		(at 306.07 121.92 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11097,6 +10984,7 @@
 	)
 	(label "NOR_D3"
 		(at 271.78 95.25 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11107,6 +10995,7 @@
 	)
 	(label "NOR_SCLK_Z"
 		(at 306.07 100.33 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11117,6 +11006,7 @@
 	)
 	(label "NOR_D3_Z"
 		(at 306.07 95.25 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11127,6 +11017,7 @@
 	)
 	(label "NOR_D2"
 		(at 271.78 92.71 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11137,6 +11028,7 @@
 	)
 	(label "NOR_D3"
 		(at 236.22 48.26 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11147,6 +11039,7 @@
 	)
 	(label "USDHC_CMD"
 		(at 306.07 114.3 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11157,6 +11050,7 @@
 	)
 	(label "NOR_D0_Z"
 		(at 306.07 87.63 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11167,6 +11061,7 @@
 	)
 	(label "USDHC_D7"
 		(at 306.07 134.62 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11177,6 +11072,7 @@
 	)
 	(label "NOR_D0"
 		(at 271.78 87.63 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11187,6 +11083,7 @@
 	)
 	(label "USDHC_D5"
 		(at 306.07 129.54 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11197,6 +11094,7 @@
 	)
 	(label "STORAGE_GPIO.EMMC_RST"
 		(at 171.45 106.68 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11207,6 +11105,7 @@
 	)
 	(label "USDHC_D1"
 		(at 306.07 119.38 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11217,6 +11116,7 @@
 	)
 	(label "STORAGE_GPIO{EMMC_RST SD_DET}"
 		(at 344.17 179.07 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11227,6 +11127,7 @@
 	)
 	(label "USDHC_D4"
 		(at 306.07 127 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11237,6 +11138,7 @@
 	)
 	(label "STORAGE_GPIO.SD_DET"
 		(at 104.14 90.17 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11247,6 +11149,7 @@
 	)
 	(label "USDHC_D6"
 		(at 306.07 132.08 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11257,6 +11160,7 @@
 	)
 	(label "NOR_SCLK"
 		(at 236.22 38.1 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11267,6 +11171,7 @@
 	)
 	(label "NOR_SCLK"
 		(at 271.78 100.33 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11277,6 +11182,7 @@
 	)
 	(label "NOR_SS"
 		(at 271.78 97.79 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11287,6 +11193,7 @@
 	)
 	(label "NOR_D2"
 		(at 236.22 45.72 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11297,6 +11204,7 @@
 	)
 	(label "USDHC_D0"
 		(at 306.07 116.84 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11307,6 +11215,7 @@
 	)
 	(label "NOR_SS_Z"
 		(at 306.07 97.79 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11317,6 +11226,7 @@
 	)
 	(label "USDHC_D3"
 		(at 306.07 124.46 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11327,6 +11237,7 @@
 	)
 	(label "NOR_D1_Z"
 		(at 306.07 90.17 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11337,6 +11248,7 @@
 	)
 	(label "NOR_D1"
 		(at 236.22 43.18 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11347,6 +11259,7 @@
 	)
 	(label "NOR_D0"
 		(at 236.22 40.64 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11357,6 +11270,7 @@
 	)
 	(label "NOR_SS"
 		(at 236.22 35.56 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11367,6 +11281,7 @@
 	)
 	(label "NOR_D2_Z"
 		(at 306.07 92.71 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11377,6 +11292,7 @@
 	)
 	(label "USDHC_CLK"
 		(at 306.07 111.76 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11388,6 +11304,7 @@
 	(hierarchical_label "STORAGE_GPIO{EMMC_RST SD_DET}"
 		(shape bidirectional)
 		(at 340.36 179.07 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11978,6 +11895,74 @@
 			(project "bfp2"
 				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/54c3bc89-457b-486d-b6fd-c6e397a544c2"
 					(reference "#PWR0615")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "sts-bfp:TP_1mm")
+		(at 118.11 257.81 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0b0feb66-d6a9-4e3e-824d-3fbb501b0eae")
+		(property "Reference" "TP1002"
+			(at 122.682 257.81 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "TP_1mm"
+			(at 118.11 262.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "0sts-bfp:TP_1mm"
+			(at 111.506 269.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 111.506 269.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point (alternative shape)"
+			(at 116.586 269.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1d10c3be-d228-417f-9b40-82d33a2a631a")
+		)
+		(instances
+			(project ""
+				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/54c3bc89-457b-486d-b6fd-c6e397a544c2"
+					(reference "TP1002")
 					(unit 1)
 				)
 			)
@@ -15907,17 +15892,17 @@
 		)
 	)
 	(symbol
-		(lib_id "sts-bfp:TP_2mm")
-		(at 118.11 257.81 0)
-		(mirror y)
+		(lib_id "sts-bfp:TP_1mm")
+		(at 161.29 104.14 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "abc3dc0a-6a60-46ca-a6ff-4d54b4f5b54d")
-		(property "Reference" "TP9"
-			(at 122.682 257.81 0)
+		(fields_autoplaced yes)
+		(uuid "af54d664-48a2-4234-a5dc-c3534f3e4b40")
+		(property "Reference" "TP1001"
+			(at 165.862 104.14 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
@@ -15926,8 +15911,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "TP_2mm"
-			(at 118.11 252.73 0)
+		(property "Value" "TP_1mm"
+			(at 161.29 109.22 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15935,8 +15920,8 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "0sts-bfp:TP_2mm"
-			(at 111.506 246.38 0)
+		(property "Footprint" "0sts-bfp:TP_1mm"
+			(at 154.686 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15945,7 +15930,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 111.506 246.38 0)
+			(at 154.686 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15954,16 +15939,7 @@
 			)
 		)
 		(property "Description" "test point (alternative shape)"
-			(at 116.586 246.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AltOK" ""
-			(at 118.11 257.81 0)
+			(at 159.766 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15972,12 +15948,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "8c3d64db-ad7a-4cff-a76d-e4342c1dc903")
+			(uuid "944e60b9-e05f-4ff4-8596-a982766be070")
 		)
 		(instances
-			(project "bfp2"
+			(project ""
 				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/54c3bc89-457b-486d-b6fd-c6e397a544c2"
-					(reference "TP9")
+					(reference "TP1001")
 					(unit 1)
 				)
 			)
@@ -17122,83 +17098,6 @@
 			(project "bfp2"
 				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/54c3bc89-457b-486d-b6fd-c6e397a544c2"
 					(reference "#PWR0614")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "sts-bfp:TP_2mm")
-		(at 161.29 104.14 0)
-		(mirror y)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "c71f9a3d-5d7e-4dc9-88ee-6d1dcbc57861")
-		(property "Reference" "TP7"
-			(at 165.862 104.14 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "TP_2mm"
-			(at 161.29 99.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "0sts-bfp:TP_2mm"
-			(at 154.686 92.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 154.686 92.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "test point (alternative shape)"
-			(at 159.766 92.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AltOK" ""
-			(at 161.29 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "7e9b763b-3c25-463c-aaa9-5fdef08fffb6")
-		)
-		(instances
-			(project "bfp2"
-				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/54c3bc89-457b-486d-b6fd-c6e397a544c2"
-					(reference "TP7")
 					(unit 1)
 				)
 			)

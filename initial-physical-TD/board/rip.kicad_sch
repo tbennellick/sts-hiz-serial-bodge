@@ -3357,6 +3357,7 @@
 	)
 	(label "OSC_EN"
 		(at 172.72 45.72 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3367,6 +3368,7 @@
 	)
 	(label "OUT"
 		(at 143.51 88.9 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3377,6 +3379,7 @@
 	)
 	(label "RIP.BELT_PRESENT"
 		(at 242.57 49.53 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3387,6 +3390,7 @@
 	)
 	(label "RIP_OUT"
 		(at 201.93 73.66 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3397,6 +3401,7 @@
 	)
 	(label "OSC_EN"
 		(at 143.51 101.6 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3407,6 +3412,7 @@
 	)
 	(label "BELT_PRESENT"
 		(at 172.72 49.53 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3417,6 +3423,7 @@
 	)
 	(label "BELT_PRESENT"
 		(at 217.17 133.35 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3427,6 +3434,7 @@
 	)
 	(label "BLE_RIP{OUT OSC_EN BELT_PRESENT}"
 		(at 200.66 83.82 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3437,6 +3445,7 @@
 	)
 	(label "RIP_OUT"
 		(at 242.57 41.91 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3447,6 +3456,7 @@
 	)
 	(label "OUT"
 		(at 172.72 41.91 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3457,6 +3467,7 @@
 	)
 	(label "RIP{OSC_EN BELT_PRESENT}"
 		(at 200.66 77.47 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3467,6 +3478,7 @@
 	)
 	(label "RIP.OSC_EN"
 		(at 242.57 45.72 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3478,6 +3490,7 @@
 	(hierarchical_label "BLE_RIP{OUT OSC_EN BELT_PRESENT}"
 		(shape bidirectional)
 		(at 241.3 83.82 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3489,6 +3502,7 @@
 	(hierarchical_label "RIP_OUT"
 		(shape input)
 		(at 242.57 73.66 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3500,6 +3514,7 @@
 	(hierarchical_label "RIP{OSC_EN BELT_PRESENT}"
 		(shape bidirectional)
 		(at 242.57 77.47 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
