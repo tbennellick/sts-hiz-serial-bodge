@@ -819,10 +819,6 @@
 		)
 		(instances
 			(project "bfp2"
-				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/9932ba72-88ad-4901-b4ab-9ecb49e70da9/5185b450-26ec-4720-88d9-e74dbaaaf34e"
-					(reference "#PWR0480")
-					(unit 1)
-				)
 				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/9932ba72-88ad-4901-b4ab-9ecb49e70da9/d026616a-2bf7-4085-a506-ec62660b0ac5"
 					(reference "#PWR0622")
 					(unit 1)
@@ -889,10 +885,6 @@
 		)
 		(instances
 			(project "bfp2"
-				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/9932ba72-88ad-4901-b4ab-9ecb49e70da9/5185b450-26ec-4720-88d9-e74dbaaaf34e"
-					(reference "#PWR07")
-					(unit 1)
-				)
 				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/9932ba72-88ad-4901-b4ab-9ecb49e70da9/d026616a-2bf7-4085-a506-ec62660b0ac5"
 					(reference "#PWR0621")
 					(unit 1)
@@ -959,10 +951,6 @@
 		)
 		(instances
 			(project "bfp2"
-				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/9932ba72-88ad-4901-b4ab-9ecb49e70da9/5185b450-26ec-4720-88d9-e74dbaaaf34e"
-					(reference "#PWR0481")
-					(unit 1)
-				)
 				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/9932ba72-88ad-4901-b4ab-9ecb49e70da9/d026616a-2bf7-4085-a506-ec62660b0ac5"
 					(reference "#PWR0623")
 					(unit 1)
@@ -1041,10 +1029,6 @@
 		)
 		(instances
 			(project "bfp2"
-				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/9932ba72-88ad-4901-b4ab-9ecb49e70da9/5185b450-26ec-4720-88d9-e74dbaaaf34e"
-					(reference "TC12")
-					(unit 1)
-				)
 				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/9932ba72-88ad-4901-b4ab-9ecb49e70da9/d026616a-2bf7-4085-a506-ec62660b0ac5"
 					(reference "TC14")
 					(unit 1)
@@ -1124,10 +1108,6 @@
 		)
 		(instances
 			(project "bfp2"
-				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/9932ba72-88ad-4901-b4ab-9ecb49e70da9/5185b450-26ec-4720-88d9-e74dbaaaf34e"
-					(reference "R123")
-					(unit 1)
-				)
 				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/9932ba72-88ad-4901-b4ab-9ecb49e70da9/d026616a-2bf7-4085-a506-ec62660b0ac5"
 					(reference "R127")
 					(unit 1)
@@ -1207,10 +1187,6 @@
 		)
 		(instances
 			(project "bfp2"
-				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/9932ba72-88ad-4901-b4ab-9ecb49e70da9/5185b450-26ec-4720-88d9-e74dbaaaf34e"
-					(reference "R124")
-					(unit 1)
-				)
 				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/9932ba72-88ad-4901-b4ab-9ecb49e70da9/d026616a-2bf7-4085-a506-ec62660b0ac5"
 					(reference "R162")
 					(unit 1)
@@ -1318,10 +1294,6 @@
 		)
 		(instances
 			(project "bfp2"
-				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/9932ba72-88ad-4901-b4ab-9ecb49e70da9/5185b450-26ec-4720-88d9-e74dbaaaf34e"
-					(reference "D49")
-					(unit 1)
-				)
 				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/9932ba72-88ad-4901-b4ab-9ecb49e70da9/d026616a-2bf7-4085-a506-ec62660b0ac5"
 					(reference "D48")
 					(unit 1)

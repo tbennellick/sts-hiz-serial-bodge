@@ -4257,121 +4257,6 @@
 				)
 			)
 		)
-		(symbol "sts-bfp:TP_2mm"
-			(pin_numbers hide)
-			(pin_names
-				(offset 0.762) hide)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "TP"
-				(at -4.572 0 0)
-				(do_not_autoplace)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-			)
-			(property "Value" "TP_2mm"
-				(at 0 5.08 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Footprint" "0sts-bfp:TP_2mm"
-				(at 6.604 11.43 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "~"
-				(at 6.604 11.43 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "test point (alternative shape)"
-				(at 1.524 11.43 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "test point tp"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "Pin* Test*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "TP_2mm_0_1"
-				(polyline
-					(pts
-						(xy -2.54 0) (xy -3.302 -0.762) (xy -4.064 0) (xy -3.302 0.762) (xy -2.54 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-						(color 0 0 255 1)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "TP_2mm_1_1"
-				(text "2mm"
-					(at -1.524 0.508 0)
-					(effects
-						(font
-							(size 0.508 0.508)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 0 180)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-		)
 	)
 	(junction
 		(at 210.82 115.57)
@@ -7534,84 +7419,6 @@
 		)
 	)
 	(symbol
-		(lib_id "sts-bfp:C-DNP")
-		(at 280.67 193.04 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(uuid "00e3610f-c657-4f91-83da-74dbe51d4d39")
-		(property "Reference" "C83"
-			(at 284.226 191.262 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "C"
-			(at 283.21 192.405 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "0sts-bfp:BEL_CAP_DNP_0402_NO_PASTE"
-			(at 284.48 192.0748 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 280.67 193.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 280.67 193.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AltOK" ""
-			(at 280.67 193.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "8fb6d37f-16a3-465d-ae47-a4c24fa775dc")
-		)
-		(pin "2"
-			(uuid "f384e1cb-f370-46cb-a3f2-38cc57083001")
-		)
-		(instances
-			(project "bfp2"
-				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/62b95395-dce3-4ded-96b5-2cfb6a4bdb4f"
-					(reference "C83")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "sts-bfp:R-DNP-NOPASTE-0402")
 		(at 59.69 195.58 90)
 		(unit 1)
@@ -7917,73 +7724,6 @@
 			(project "bfp2"
 				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/62b95395-dce3-4ded-96b5-2cfb6a4bdb4f"
 					(reference "C103")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 284.48 199.39 90)
-		(mirror x)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "0d46d25f-d49b-4faf-a722-75d300ecef10")
-		(property "Reference" "#PWR0656"
-			(at 290.83 199.39 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 288.29 199.3899 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 284.48 199.39 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 284.48 199.39 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 284.48 199.39 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "eb4482a8-34e5-42d4-880d-47f4ae638ad7")
-		)
-		(instances
-			(project "bfp2"
-				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/62b95395-dce3-4ded-96b5-2cfb6a4bdb4f"
-					(reference "#PWR0656")
 					(unit 1)
 				)
 			)
@@ -8813,72 +8553,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 276.86 205.74 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "25fe3519-1436-461c-8013-ddcbf2ba8e0e")
-		(property "Reference" "#PWR0657"
-			(at 270.51 205.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GNDecg"
-			(at 273.05 205.7399 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 276.86 205.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 276.86 205.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 276.86 205.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "fab42901-58ff-4478-a340-8ad39f1d1d22")
-		)
-		(instances
-			(project "bfp2"
-				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/62b95395-dce3-4ded-96b5-2cfb6a4bdb4f"
-					(reference "#PWR0657")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_name "CAP_0402_X5R_50V_0.1µF_1")
 		(lib_id "bel_capacitor_murata:CAP_0402_X5R_50V_0.1µF")
 		(at 245.11 134.62 0)
@@ -9395,73 +9069,6 @@
 			(project "bfp2"
 				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/62b95395-dce3-4ded-96b5-2cfb6a4bdb4f"
 					(reference "#PWR0284")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 284.48 186.69 90)
-		(mirror x)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "34ca02f7-bcb9-461c-8e40-2d94aea7c349")
-		(property "Reference" "#PWR0651"
-			(at 290.83 186.69 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 288.29 186.6899 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 284.48 186.69 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 284.48 186.69 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 284.48 186.69 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "570343ff-981c-4717-bc5e-a7a1b7808921")
-		)
-		(instances
-			(project "bfp2"
-				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/62b95395-dce3-4ded-96b5-2cfb6a4bdb4f"
-					(reference "#PWR0651")
 					(unit 1)
 				)
 			)
@@ -10067,73 +9674,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 284.48 193.04 90)
-		(mirror x)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "48c81780-caf2-48b3-97e0-1c89331e89e6")
-		(property "Reference" "#PWR0654"
-			(at 290.83 193.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 288.29 193.0399 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 284.48 193.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 284.48 193.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 284.48 193.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "847e2fc2-43f9-421a-94ea-9bda5a760269")
-		)
-		(instances
-			(project "bfp2"
-				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/62b95395-dce3-4ded-96b5-2cfb6a4bdb4f"
-					(reference "#PWR0654")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 118.11 212.09 0)
 		(mirror y)
 		(unit 1)
@@ -10194,73 +9734,6 @@
 			(project "bfp2"
 				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/62b95395-dce3-4ded-96b5-2cfb6a4bdb4f"
 					(reference "#PWR0307")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 283.21 265.43 0)
-		(mirror y)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4b0736d1-3cfd-4959-85ed-dac20453ac63")
-		(property "Reference" "#PWR0421"
-			(at 283.21 271.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GNDecgpsu"
-			(at 283.21 270.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 283.21 265.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 283.21 265.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 283.21 265.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "690a434f-d0a7-453a-aa54-7888907d8f34")
-		)
-		(instances
-			(project "bfp2"
-				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/62b95395-dce3-4ded-96b5-2cfb6a4bdb4f"
-					(reference "#PWR0421")
 					(unit 1)
 				)
 			)
@@ -10416,82 +9889,6 @@
 			(project "bfp2"
 				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/62b95395-dce3-4ded-96b5-2cfb6a4bdb4f"
 					(reference "C102")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "sts-bfp:TP_2mm")
-		(at 283.21 265.43 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "515f9f13-1293-4e90-afbd-4c64bd412990")
-		(property "Reference" "TP63"
-			(at 283.21 260.858 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "TP_2mm"
-			(at 288.29 265.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "0sts-bfp:TP_2mm"
-			(at 294.64 272.034 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 294.64 272.034 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "test point (alternative shape)"
-			(at 294.64 266.954 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AltOK" ""
-			(at 283.21 265.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "52062248-7b12-450b-accc-1d1f3bee2ac8")
-		)
-		(instances
-			(project "bfp2"
-				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/62b95395-dce3-4ded-96b5-2cfb6a4bdb4f"
-					(reference "TP63")
 					(unit 1)
 				)
 			)
@@ -11137,6 +10534,74 @@
 	)
 	(symbol
 		(lib_id "sts-bfp:TP_1mm")
+		(at 274.32 265.43 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5f148141-b568-4f9f-b882-4fb1fef6eac3")
+		(property "Reference" "TP1701"
+			(at 269.748 265.43 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "TP_1mm"
+			(at 274.32 260.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "0sts-bfp:TP_1mm"
+			(at 280.924 254 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 280.924 254 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point (alternative shape)"
+			(at 275.844 254 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "55e1b774-ed92-433a-98ec-9e99315e6bc9")
+		)
+		(instances
+			(project ""
+				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/62b95395-dce3-4ded-96b5-2cfb6a4bdb4f"
+					(reference "TP1701")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "sts-bfp:TP_1mm")
 		(at 77.47 199.39 0)
 		(mirror y)
 		(unit 1)
@@ -11290,83 +10755,6 @@
 			(project ""
 				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/62b95395-dce3-4ded-96b5-2cfb6a4bdb4f"
 					(reference "NT1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "sts-bfp:R-TC-0402")
-		(at 104.14 181.61 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(uuid "67a7341a-cfe8-4a2c-89e5-e6f849c3aeb2")
-		(property "Reference" "TC2"
-			(at 109.22 182.626 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "R"
-			(at 104.14 181.61 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "0sts-bfp:BEL_TC_NOPASTE_0402"
-			(at 104.14 183.388 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 104.14 181.61 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 104.14 181.61 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AltOK" ""
-			(at 104.14 181.61 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "810bac0d-b6ea-4873-b4a9-862afe3b5f00")
-		)
-		(pin "1"
-			(uuid "07a4052d-27d2-4a00-a73c-b1b0ee6bea47")
-		)
-		(instances
-			(project "bfp2"
-				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/62b95395-dce3-4ded-96b5-2cfb6a4bdb4f"
-					(reference "TC2")
 					(unit 1)
 				)
 			)
@@ -12374,84 +11762,6 @@
 			(project "bfp2"
 				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/62b95395-dce3-4ded-96b5-2cfb6a4bdb4f"
 					(reference "#PWR0300")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "sts-bfp:C-DNP")
-		(at 280.67 186.69 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(uuid "7d97999e-327e-4677-bc2c-4f351c989def")
-		(property "Reference" "C64"
-			(at 284.226 184.912 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "C"
-			(at 283.21 186.055 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "0sts-bfp:BEL_CAP_DNP_0402_NO_PASTE"
-			(at 284.48 185.7248 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 280.67 186.69 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 280.67 186.69 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AltOK" ""
-			(at 280.67 186.69 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "ec362760-5fb0-4d5f-871d-cfceaf0e31e7")
-		)
-		(pin "2"
-			(uuid "cb6d6f1f-201c-4e91-87ec-765ce972f070")
-		)
-		(instances
-			(project ""
-				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/62b95395-dce3-4ded-96b5-2cfb6a4bdb4f"
-					(reference "C64")
 					(unit 1)
 				)
 			)
@@ -13510,73 +12820,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 284.48 205.74 90)
-		(mirror x)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "93a27674-d211-4236-9856-baf6741613fe")
-		(property "Reference" "#PWR0658"
-			(at 290.83 205.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 288.29 205.7399 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 284.48 205.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 284.48 205.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 284.48 205.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "7e3e1824-78ea-423f-bf86-ba7cbf1f7e60")
-		)
-		(instances
-			(project "bfp2"
-				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/62b95395-dce3-4ded-96b5-2cfb6a4bdb4f"
-					(reference "#PWR0658")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 247.65 207.01 0)
 		(mirror y)
 		(unit 1)
@@ -13792,149 +13035,6 @@
 			(project "bfp2"
 				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/62b95395-dce3-4ded-96b5-2cfb6a4bdb4f"
 					(reference "C26")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 276.86 186.69 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "a352ee14-07d0-4e5c-ba42-df60698d8b07")
-		(property "Reference" "#PWR0652"
-			(at 270.51 186.69 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GNDecg"
-			(at 273.05 186.6899 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 276.86 186.69 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 276.86 186.69 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 276.86 186.69 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "90f4354a-57f8-48f1-802e-84a1e1bf670f")
-		)
-		(instances
-			(project "bfp2"
-				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/62b95395-dce3-4ded-96b5-2cfb6a4bdb4f"
-					(reference "#PWR0652")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "sts-bfp:R-TC-0402")
-		(at 90.17 171.45 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(uuid "a68446cc-e0ac-4c16-b478-9ca186841989")
-		(property "Reference" "TC118"
-			(at 95.25 172.466 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "R"
-			(at 90.17 171.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "0sts-bfp:BEL_TC_NOPASTE_0402"
-			(at 90.17 173.228 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 90.17 171.45 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 90.17 171.45 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AltOK" ""
-			(at 90.17 171.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "8003103f-da25-419a-a7ff-1b9475c8382d")
-		)
-		(pin "1"
-			(uuid "131718b1-f046-4df5-936c-9ce06f977735")
-		)
-		(instances
-			(project "bfp2"
-				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/62b95395-dce3-4ded-96b5-2cfb6a4bdb4f"
-					(reference "TC118")
 					(unit 1)
 				)
 			)
@@ -14158,72 +13258,6 @@
 			(project "bfp2"
 				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/62b95395-dce3-4ded-96b5-2cfb6a4bdb4f"
 					(reference "#PWR0295")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 276.86 199.39 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "afd21b2b-f246-435d-a15e-d5fc3ed60318")
-		(property "Reference" "#PWR0655"
-			(at 270.51 199.39 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GNDecg"
-			(at 273.05 199.3899 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 276.86 199.39 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 276.86 199.39 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 276.86 199.39 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "106d9f58-b700-48a0-ba4b-11ba3972d2cf")
-		)
-		(instances
-			(project "bfp2"
-				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/62b95395-dce3-4ded-96b5-2cfb6a4bdb4f"
-					(reference "#PWR0655")
 					(unit 1)
 				)
 			)
@@ -15178,148 +14212,6 @@
 			(project "bfp2"
 				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/62b95395-dce3-4ded-96b5-2cfb6a4bdb4f"
 					(reference "C235")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "sts-bfp:TP_2mm")
-		(at 274.32 265.43 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "d6055b14-fdf0-4546-991c-86c8763146dc")
-		(property "Reference" "TP62"
-			(at 274.32 260.858 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "TP_2mm"
-			(at 279.4 265.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "0sts-bfp:TP_2mm"
-			(at 285.75 272.034 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 285.75 272.034 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "test point (alternative shape)"
-			(at 285.75 266.954 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AltOK" ""
-			(at 274.32 265.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "1fea156a-a4c1-4c1e-8464-33702b7b8749")
-		)
-		(instances
-			(project "bfp2"
-				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/62b95395-dce3-4ded-96b5-2cfb6a4bdb4f"
-					(reference "TP62")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 276.86 193.04 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "d8fbbe1c-1040-4ffd-800b-a0c23fc96300")
-		(property "Reference" "#PWR0653"
-			(at 270.51 193.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GNDecg"
-			(at 273.05 193.0399 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 276.86 193.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 276.86 193.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 276.86 193.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "eb818130-281e-49cb-844b-e4900000f6ed")
-		)
-		(instances
-			(project "bfp2"
-				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/62b95395-dce3-4ded-96b5-2cfb6a4bdb4f"
-					(reference "#PWR0653")
 					(unit 1)
 				)
 			)
@@ -16365,162 +15257,6 @@
 			(project "bfp2"
 				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/62b95395-dce3-4ded-96b5-2cfb6a4bdb4f"
 					(reference "C104")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "sts-bfp:C-DNP")
-		(at 280.67 199.39 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(uuid "f0792011-5da2-4f15-a2c1-dfde7fc443ff")
-		(property "Reference" "C90"
-			(at 284.226 197.612 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "C"
-			(at 283.21 198.755 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "0sts-bfp:BEL_CAP_DNP_0402_NO_PASTE"
-			(at 284.48 198.4248 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 280.67 199.39 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 280.67 199.39 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AltOK" ""
-			(at 280.67 199.39 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "bd407517-f40c-4f7b-a071-da833d1787a6")
-		)
-		(pin "2"
-			(uuid "e67c8fa1-c7ed-4997-9428-c8e29133b2b9")
-		)
-		(instances
-			(project "bfp2"
-				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/62b95395-dce3-4ded-96b5-2cfb6a4bdb4f"
-					(reference "C90")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "sts-bfp:C-DNP")
-		(at 280.67 205.74 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(uuid "f42272f3-183a-497e-809b-41515565b7b3")
-		(property "Reference" "C106"
-			(at 284.226 203.962 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "C"
-			(at 283.21 205.105 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "0sts-bfp:BEL_CAP_DNP_0402_NO_PASTE"
-			(at 284.48 204.7748 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 280.67 205.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 280.67 205.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AltOK" ""
-			(at 280.67 205.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "2b878235-a98a-42c9-b7ef-2e78279dcc79")
-		)
-		(pin "2"
-			(uuid "81e2109e-6416-4c32-9ec3-990e0a72b132")
-		)
-		(instances
-			(project "bfp2"
-				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/62b95395-dce3-4ded-96b5-2cfb6a4bdb4f"
-					(reference "C106")
 					(unit 1)
 				)
 			)

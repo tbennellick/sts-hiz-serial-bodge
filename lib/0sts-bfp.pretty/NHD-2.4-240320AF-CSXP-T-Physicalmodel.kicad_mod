@@ -172,7 +172,7 @@
 	)
 	(model "verified_NHD-2.4-240320AF-CSXP-T_Rev2A.STEP"
 		(offset
-			(xyz -21 1 0.5)
+			(xyz -21 1 4.5)
 		)
 		(scale
 			(xyz 1 1 1)

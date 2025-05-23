@@ -334,7 +334,7 @@
 				)
 			)
 		)
-		(symbol "sts-bfp:HOLE_M4"
+		(symbol "sts-bfp:HOLE_M2"
 			(pin_numbers hide)
 			(pin_names
 				(offset 1.016) hide)
@@ -349,7 +349,7 @@
 					)
 				)
 			)
-			(property "Value" "M4"
+			(property "Value" "M2"
 				(at 1.524 -1.778 0)
 				(effects
 					(font
@@ -357,7 +357,7 @@
 					)
 				)
 			)
-			(property "Footprint" "0sts-bfp:MountingHole_4.3mm_M4_ISO7380_Pad"
+			(property "Footprint" "0sts-bfp:MountingHole_2.2mm_M2_ISO7380_Pad"
 				(at 0 0 0)
 				(effects
 					(font
@@ -402,7 +402,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "HOLE_M4_0_1"
+			(symbol "HOLE_M2_0_1"
 				(circle
 					(center 0 1.27)
 					(radius 1.27)
@@ -415,9 +415,121 @@
 					)
 				)
 			)
-			(symbol "HOLE_M4_1_1"
+			(symbol "HOLE_M2_1_1"
 				(pin input line
 					(at 0 -2.54 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "sts-bfp:TP_1mm"
+			(pin_numbers hide)
+			(pin_names
+				(offset 0.762) hide)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "TP"
+				(at -4.572 0 0)
+				(do_not_autoplace)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+			)
+			(property "Value" "TP_1mm"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Footprint" "0sts-bfp:TP_1mm"
+				(at 6.604 11.43 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 6.604 11.43 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "test point (alternative shape)"
+				(at 1.524 11.43 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "TP_1mm_1_1"
+				(rectangle
+					(start -3.556 0.508)
+					(end -2.54 -0.508)
+					(stroke
+						(width 0)
+						(type default)
+						(color 0 0 255 1)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(text "1mm"
+					(at -1.524 0.508 0)
+					(effects
+						(font
+							(size 0.508 0.508)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 0 180)
 					(length 2.54)
 					(name "1"
 						(effects
@@ -557,10 +669,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "72159a78-4447-4474-8fe7-3c21d3460dc6")
-	)
-	(no_connect
-		(at 96.52 274.32)
-		(uuid "6b5495ec-811d-4717-856a-f209b61b7580")
 	)
 	(wire
 		(pts
@@ -1070,36 +1178,6 @@
 		)
 		(uuid "00efb542-610d-43d3-a4d4-6c9bc0f50c0a")
 	)
-	(text "Charger"
-		(exclude_from_sim no)
-		(at 75.692 264.414 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "0a390c74-e8ed-4ffe-8699-ae0ed94ecc07")
-	)
-	(text "eMMC"
-		(exclude_from_sim no)
-		(at 63.754 264.414 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "90b12536-caec-4def-a593-e348116876bd")
-	)
-	(text "MCU"
-		(exclude_from_sim no)
-		(at 50.292 264.414 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "ca29cc7d-b1a7-4db1-a7b8-482b93dc160b")
-	)
 	(text "Top"
 		(exclude_from_sim no)
 		(at 312.674 259.588 0)
@@ -1115,7 +1193,74 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 121.92 275.59 0)
+		(at 109.22 274.32 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "062355b2-0829-49e0-af29-3a95a1b9eae2")
+		(property "Reference" "#PWR0116"
+			(at 109.22 280.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 109.22 279.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 109.22 274.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 109.22 274.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 109.22 274.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "087a691d-d113-4774-901b-2058e9e82a5a")
+		)
+		(instances
+			(project "initial-physical"
+				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6"
+					(reference "#PWR0116")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 133.35 275.59 0)
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
@@ -1125,7 +1270,7 @@
 		(fields_autoplaced yes)
 		(uuid "1272031a-27c5-44a1-a420-8486de2dad98")
 		(property "Reference" "#PWR0574"
-			(at 121.92 281.94 0)
+			(at 133.35 281.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1134,7 +1279,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 121.92 280.67 0)
+			(at 133.35 280.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1142,7 +1287,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 121.92 275.59 0)
+			(at 133.35 275.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1151,7 +1296,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 121.92 275.59 0)
+			(at 133.35 275.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1160,7 +1305,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 121.92 275.59 0)
+			(at 133.35 275.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1247,17 +1392,17 @@
 		)
 	)
 	(symbol
-		(lib_id "sts-bfp:HOLE_M4")
-		(at 88.9 271.78 0)
+		(lib_id "sts-bfp:HOLE_M2")
+		(at 99.06 271.78 0)
 		(unit 1)
 		(exclude_from_sim yes)
 		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "21bbe7d0-dee8-4b5b-943e-2c340dac874a")
-		(property "Reference" "H1"
-			(at 91.44 269.2399 0)
+		(uuid "23fd8971-f74f-456b-b6d9-779cc456ac81")
+		(property "Reference" "H102"
+			(at 101.6 269.2399 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1265,8 +1410,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "M4"
-			(at 91.44 271.7799 0)
+		(property "Value" "M2"
+			(at 101.6 271.7799 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1274,8 +1419,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "0sts-bfp:MountingHole_4.3mm_M4_ISO7380_Pad"
-			(at 88.9 271.78 0)
+		(property "Footprint" "0sts-bfp:MountingHole_2.2mm_M2_ISO7380_Pad"
+			(at 99.06 271.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1284,7 +1429,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 88.9 271.78 0)
+			(at 99.06 271.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1293,16 +1438,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole with connection"
-			(at 88.9 271.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AltOK" ""
-			(at 88.9 271.78 0)
+			(at 99.06 271.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1311,12 +1447,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "c5cbcfb4-accd-4e18-b457-5216a9ae4ece")
+			(uuid "d7c37d48-8f41-402d-a09a-e1ef01c51927")
 		)
 		(instances
-			(project ""
+			(project "initial-physical"
 				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6"
-					(reference "H1")
+					(reference "H102")
 					(unit 1)
 				)
 			)
@@ -1396,7 +1532,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 105.41 274.32 0)
+		(at 119.38 274.32 0)
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
@@ -1404,9 +1540,9 @@
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "30736222-0e66-4fcd-a522-9ffeac2c21a8")
-		(property "Reference" "#PWR0452"
-			(at 105.41 280.67 0)
+		(uuid "300bdb4e-f0cb-4f80-85ec-6bca57cb3f8a")
+		(property "Reference" "#PWR0117"
+			(at 119.38 280.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1415,7 +1551,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 105.41 279.4 0)
+			(at 119.38 279.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1423,7 +1559,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 105.41 274.32 0)
+			(at 119.38 274.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1432,7 +1568,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 105.41 274.32 0)
+			(at 119.38 274.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1441,7 +1577,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 105.41 274.32 0)
+			(at 119.38 274.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1450,37 +1586,39 @@
 			)
 		)
 		(pin "1"
-			(uuid "19446437-211f-42fb-b0bc-e02359bc23ab")
+			(uuid "1fd28721-834a-44f9-96c9-048376dda837")
 		)
 		(instances
-			(project "bfp2"
+			(project "initial-physical"
 				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6"
-					(reference "#PWR0452")
+					(reference "#PWR0117")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "sts-bfp:Fiducial_1mm")
-		(at 46.99 269.24 0)
+		(lib_id "sts-bfp:TP_1mm")
+		(at 144.78 275.59 270)
 		(unit 1)
-		(exclude_from_sim yes)
-		(in_bom no)
+		(exclude_from_sim no)
+		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "380f8c45-9848-4fa8-8a7b-ac119005a6c9")
-		(property "Reference" "FID7"
-			(at 47.244 266.954 0)
+		(fields_autoplaced yes)
+		(uuid "33320a96-a94e-43da-9b1f-cc15ef9a54d4")
+		(property "Reference" "TP104"
+			(at 144.78 271.018 0)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "Fiducial"
-			(at 46.99 266.065 0)
+		(property "Value" "TP_1mm"
+			(at 149.86 275.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1488,8 +1626,8 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "0sts-bfp:Fiducial_1mm_Mask2mm"
-			(at 47.752 273.558 0)
+		(property "Footprint" "0sts-bfp:TP_1mm"
+			(at 156.21 282.194 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1498,7 +1636,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 47.244 273.812 0)
+			(at 156.21 282.194 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1506,8 +1644,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Fiducial Marker"
-			(at 47.244 273.812 0)
+		(property "Description" "test point (alternative shape)"
+			(at 156.21 277.114 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1515,19 +1653,13 @@
 				(hide yes)
 			)
 		)
-		(property "AltOK" ""
-			(at 46.99 269.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
+		(pin "1"
+			(uuid "2d699e23-3719-4ef3-a283-190b590c302a")
 		)
 		(instances
-			(project "bfp2"
+			(project "initial-physical"
 				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6"
-					(reference "FID7")
+					(reference "TP104")
 					(unit 1)
 				)
 			)
@@ -1607,7 +1739,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 129.54 275.59 0)
+		(at 140.97 275.59 0)
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
@@ -1617,7 +1749,7 @@
 		(fields_autoplaced yes)
 		(uuid "3f610c02-af49-44cb-8a45-232a054bd56c")
 		(property "Reference" "#PWR0576"
-			(at 129.54 281.94 0)
+			(at 140.97 281.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1626,7 +1758,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 129.54 280.67 0)
+			(at 140.97 280.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1634,7 +1766,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 129.54 275.59 0)
+			(at 140.97 275.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1643,7 +1775,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 129.54 275.59 0)
+			(at 140.97 275.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1652,7 +1784,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 129.54 275.59 0)
+			(at 140.97 275.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1667,78 +1799,6 @@
 			(project "bfp2"
 				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6"
 					(reference "#PWR0576")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "sts-bfp:Fiducial_1mm")
-		(at 72.39 269.24 0)
-		(unit 1)
-		(exclude_from_sim yes)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(uuid "4c6ed733-15e7-4e9d-98c9-20e3110e1d8c")
-		(property "Reference" "FID10"
-			(at 72.644 266.954 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Fiducial"
-			(at 72.39 266.065 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "0sts-bfp:Fiducial_1mm_Mask2mm"
-			(at 73.152 273.558 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 72.644 273.812 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Fiducial Marker"
-			(at 72.644 273.812 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AltOK" ""
-			(at 72.39 269.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(instances
-			(project "bfp2"
-				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6"
-					(reference "FID10")
 					(unit 1)
 				)
 			)
@@ -1884,84 +1944,8 @@
 		)
 	)
 	(symbol
-		(lib_id "sts-bfp:HOLE_M4")
-		(at 113.03 271.78 0)
-		(unit 1)
-		(exclude_from_sim yes)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "647f4917-fba6-4906-80b2-b5a5d57082fa")
-		(property "Reference" "H4"
-			(at 115.57 269.2399 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "M4"
-			(at 115.57 271.7799 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "0sts-bfp:MountingHole_4.3mm_M4_ISO7380_Pad"
-			(at 113.03 271.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 113.03 271.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Mounting Hole with connection"
-			(at 113.03 271.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AltOK" ""
-			(at 113.03 271.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "2a85d349-25e5-4444-b6ea-761f4a9e5739")
-		)
-		(instances
-			(project "bfp2"
-				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6"
-					(reference "H4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
-		(at 125.73 275.59 0)
+		(at 137.16 275.59 0)
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
@@ -1971,7 +1955,7 @@
 		(fields_autoplaced yes)
 		(uuid "64a695e8-a772-4ca5-bc0e-fbf4ff389553")
 		(property "Reference" "#PWR0575"
-			(at 125.73 281.94 0)
+			(at 137.16 281.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1980,7 +1964,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 125.73 280.67 0)
+			(at 137.16 280.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1988,7 +1972,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 125.73 275.59 0)
+			(at 137.16 275.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1997,7 +1981,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 125.73 275.59 0)
+			(at 137.16 275.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2006,7 +1990,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 125.73 275.59 0)
+			(at 137.16 275.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2028,7 +2012,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 133.35 275.59 0)
+		(at 144.78 275.59 0)
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
@@ -2038,7 +2022,7 @@
 		(fields_autoplaced yes)
 		(uuid "66e4e423-18c8-4aa1-8be6-4cedbdb45e32")
 		(property "Reference" "#PWR0577"
-			(at 133.35 281.94 0)
+			(at 144.78 281.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2047,7 +2031,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 133.35 280.67 0)
+			(at 144.78 280.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2055,7 +2039,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 133.35 275.59 0)
+			(at 144.78 275.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2064,7 +2048,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 133.35 275.59 0)
+			(at 144.78 275.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2073,7 +2057,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 133.35 275.59 0)
+			(at 144.78 275.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2094,35 +2078,35 @@
 		)
 	)
 	(symbol
-		(lib_id "sts-bfp:TP_2mm")
-		(at 129.54 275.59 270)
+		(lib_id "sts-bfp:HOLE_M2")
+		(at 88.9 271.78 0)
 		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
+		(exclude_from_sim yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
-		(uuid "6930af55-ba25-47fc-b55a-16b8bffc138d")
-		(property "Reference" "TP103"
-			(at 129.54 271.018 0)
-			(do_not_autoplace yes)
+		(fields_autoplaced yes)
+		(uuid "7e7a929c-d58b-4dd5-bb9d-72cd986c6a1c")
+		(property "Reference" "H101"
+			(at 91.44 269.2399 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Value" "TP_2mm"
-			(at 134.62 275.59 0)
+		(property "Value" "M2"
+			(at 91.44 271.7799 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+				(justify left)
 			)
 		)
-		(property "Footprint" "0sts-bfp:TP_2mm"
-			(at 140.97 282.194 0)
+		(property "Footprint" "0sts-bfp:MountingHole_2.2mm_M2_ISO7380_Pad"
+			(at 88.9 271.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2131,7 +2115,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 140.97 282.194 0)
+			(at 88.9 271.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2139,17 +2123,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "test point (alternative shape)"
-			(at 140.97 277.114 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AltOK" ""
-			(at 129.54 275.59 0)
+		(property "Description" "Mounting Hole with connection"
+			(at 88.9 271.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2158,84 +2133,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "9d3bef98-d4f1-402c-9005-21ba13453ffd")
+			(uuid "06e881dc-ba97-4089-be28-4e6a237baa25")
 		)
 		(instances
-			(project "bfp2"
+			(project ""
 				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6"
-					(reference "TP103")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "sts-bfp:Fiducial_1mm")
-		(at 53.34 269.24 0)
-		(unit 1)
-		(exclude_from_sim yes)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(uuid "870eb5af-6a5b-4727-8b31-bb186e241217")
-		(property "Reference" "FID8"
-			(at 53.594 266.954 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Fiducial"
-			(at 53.34 266.065 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "0sts-bfp:Fiducial_1mm_Mask2mm"
-			(at 54.102 273.558 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 53.594 273.812 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Fiducial Marker"
-			(at 53.594 273.812 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AltOK" ""
-			(at 53.34 269.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(instances
-			(project "bfp2"
-				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6"
-					(reference "FID8")
+					(reference "H101")
 					(unit 1)
 				)
 			)
@@ -2314,16 +2217,17 @@
 		)
 	)
 	(symbol
-		(lib_id "sts-bfp:TP_2mm")
-		(at 133.35 275.59 270)
+		(lib_id "sts-bfp:TP_1mm")
+		(at 148.59 275.59 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "9a7b7de7-665f-4eb3-8389-7cf9ea57511c")
-		(property "Reference" "TP104"
-			(at 133.35 271.018 0)
+		(fields_autoplaced yes)
+		(uuid "9554f61d-ab69-4c17-b251-844d485e4157")
+		(property "Reference" "TP105"
+			(at 148.59 271.018 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
@@ -2332,8 +2236,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "TP_2mm"
-			(at 138.43 275.59 0)
+		(property "Value" "TP_1mm"
+			(at 153.67 275.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2341,8 +2245,8 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "0sts-bfp:TP_2mm"
-			(at 144.78 282.194 0)
+		(property "Footprint" "0sts-bfp:TP_1mm"
+			(at 160.02 282.194 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2351,7 +2255,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 144.78 282.194 0)
+			(at 160.02 282.194 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2360,16 +2264,7 @@
 			)
 		)
 		(property "Description" "test point (alternative shape)"
-			(at 144.78 277.114 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AltOK" ""
-			(at 133.35 275.59 0)
+			(at 160.02 277.114 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2378,28 +2273,29 @@
 			)
 		)
 		(pin "1"
-			(uuid "6aed53fc-3c4a-4bf5-9c3f-e58f6751ae37")
+			(uuid "a567c22f-9f70-4b6a-aada-5be424a1dbe4")
 		)
 		(instances
-			(project "bfp2"
+			(project "initial-physical"
 				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6"
-					(reference "TP104")
+					(reference "TP105")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "sts-bfp:Fiducial_1mm")
-		(at 63.5 269.24 0)
+		(lib_id "sts-bfp:HOLE_M2")
+		(at 119.38 271.78 0)
 		(unit 1)
 		(exclude_from_sim yes)
 		(in_bom no)
 		(on_board yes)
 		(dnp no)
-		(uuid "9abfc76e-fe00-4a8e-bb7f-020a8b3849e1")
-		(property "Reference" "FID9"
-			(at 63.754 266.954 0)
+		(fields_autoplaced yes)
+		(uuid "99dea29b-d01a-475a-b29f-b7d3293720f4")
+		(property "Reference" "H104"
+			(at 121.92 269.2399 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2407,17 +2303,17 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Fiducial"
-			(at 63.5 266.065 0)
+		(property "Value" "M2"
+			(at 121.92 271.7799 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+				(justify left)
 			)
 		)
-		(property "Footprint" "0sts-bfp:Fiducial_1mm_Mask2mm"
-			(at 64.262 273.558 0)
+		(property "Footprint" "0sts-bfp:MountingHole_2.2mm_M2_ISO7380_Pad"
+			(at 119.38 271.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2426,7 +2322,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 63.754 273.812 0)
+			(at 119.38 271.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2434,8 +2330,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Fiducial Marker"
-			(at 63.754 273.812 0)
+		(property "Description" "Mounting Hole with connection"
+			(at 119.38 271.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2443,19 +2339,80 @@
 				(hide yes)
 			)
 		)
-		(property "AltOK" ""
-			(at 63.5 269.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
+		(pin "1"
+			(uuid "656c58ea-36ff-4605-a29a-9191911852ef")
 		)
 		(instances
-			(project "bfp2"
+			(project "initial-physical"
 				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6"
-					(reference "FID9")
+					(reference "H104")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 99.06 274.32 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ac57e13a-c108-4ecf-924e-0f6bc1eac982")
+		(property "Reference" "#PWR0113"
+			(at 99.06 280.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 99.06 279.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 99.06 274.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 99.06 274.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 99.06 274.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a07fad01-8faf-4355-9eb8-e157111eaf1d")
+		)
+		(instances
+			(project "initial-physical"
+				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6"
+					(reference "#PWR0113")
 					(unit 1)
 				)
 			)
@@ -2463,7 +2420,7 @@
 	)
 	(symbol
 		(lib_id "sts-bfp:TP_2mm")
-		(at 125.73 275.59 270)
+		(at 137.16 275.59 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2471,7 +2428,7 @@
 		(dnp no)
 		(uuid "af933216-40d4-44e5-9aab-4f90d2589c4c")
 		(property "Reference" "TP102"
-			(at 125.73 271.018 0)
+			(at 137.16 271.018 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
@@ -2481,7 +2438,7 @@
 			)
 		)
 		(property "Value" "TP_2mm"
-			(at 130.81 275.59 0)
+			(at 142.24 275.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2490,7 +2447,7 @@
 			)
 		)
 		(property "Footprint" "0sts-bfp:TP_2mm"
-			(at 137.16 282.194 0)
+			(at 148.59 282.194 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2499,7 +2456,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 137.16 282.194 0)
+			(at 148.59 282.194 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2508,7 +2465,7 @@
 			)
 		)
 		(property "Description" "test point (alternative shape)"
-			(at 137.16 277.114 0)
+			(at 148.59 277.114 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2517,7 +2474,7 @@
 			)
 		)
 		(property "AltOK" ""
-			(at 125.73 275.59 0)
+			(at 137.16 275.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2610,158 +2567,6 @@
 		)
 	)
 	(symbol
-		(lib_id "sts-bfp:HOLE_M4")
-		(at 105.41 271.78 0)
-		(unit 1)
-		(exclude_from_sim yes)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "baab0ddd-f30d-46e1-a8c5-0a5103e23e93")
-		(property "Reference" "H3"
-			(at 107.95 269.2399 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "M4"
-			(at 107.95 271.7799 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "0sts-bfp:MountingHole_4.3mm_M4_ISO7380_Pad"
-			(at 105.41 271.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 105.41 271.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Mounting Hole with connection"
-			(at 105.41 271.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AltOK" ""
-			(at 105.41 271.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "e80464a4-f347-4ebe-9ff5-534f9f25ee53")
-		)
-		(instances
-			(project "bfp2"
-				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6"
-					(reference "H3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "sts-bfp:HOLE_M4")
-		(at 96.52 271.78 0)
-		(unit 1)
-		(exclude_from_sim yes)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "bc4d3497-0625-48a8-9c04-d0f7ca190b14")
-		(property "Reference" "H2"
-			(at 99.06 269.2399 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "M4"
-			(at 99.06 271.7799 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "0sts-bfp:MountingHole_4.3mm_M4_ISO7380_Pad"
-			(at 96.52 271.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 96.52 271.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Mounting Hole with connection"
-			(at 96.52 271.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AltOK" ""
-			(at 96.52 271.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "493d8c5a-12b4-4d76-b64b-4a19e02f2e6c")
-		)
-		(instances
-			(project "bfp2"
-				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6"
-					(reference "H2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "sts-bfp:Fiducial_1mm")
 		(at 26.67 275.59 0)
 		(unit 1)
@@ -2835,7 +2640,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 137.16 275.59 0)
+		(at 148.59 275.59 0)
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
@@ -2845,7 +2650,7 @@
 		(fields_autoplaced yes)
 		(uuid "d7fdcbc1-e200-4459-91a8-334cfec4b481")
 		(property "Reference" "#PWR0414"
-			(at 137.16 281.94 0)
+			(at 148.59 281.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2854,7 +2659,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 137.16 280.67 0)
+			(at 148.59 280.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2862,7 +2667,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 137.16 275.59 0)
+			(at 148.59 275.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2871,7 +2676,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 137.16 275.59 0)
+			(at 148.59 275.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2880,7 +2685,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 137.16 275.59 0)
+			(at 148.59 275.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2901,102 +2706,35 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 113.03 274.32 0)
-		(mirror y)
+		(lib_id "sts-bfp:HOLE_M2")
+		(at 109.22 271.78 0)
 		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
+		(exclude_from_sim yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "de4d6824-ea79-4c6f-a387-f79858beb179")
-		(property "Reference" "#PWR0453"
-			(at 113.03 280.67 0)
+		(uuid "db6186e9-4100-4895-8a0d-e3668f736778")
+		(property "Reference" "H103"
+			(at 111.76 269.2399 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+				(justify left)
 			)
 		)
-		(property "Value" "GND"
-			(at 113.03 279.4 0)
+		(property "Value" "M2"
+			(at 111.76 271.7799 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 113.03 274.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 113.03 274.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 113.03 274.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "018d3635-56c6-48b4-a8ce-b1bece8a794a")
-		)
-		(instances
-			(project "bfp2"
-				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6"
-					(reference "#PWR0453")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "sts-bfp:TP_2mm")
-		(at 137.16 275.59 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "e5fd3ea3-33df-427f-824d-a85c5bc2fe52")
-		(property "Reference" "TP61"
-			(at 137.16 271.018 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "TP_2mm"
-			(at 142.24 275.59 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "0sts-bfp:TP_2mm"
-			(at 148.59 282.194 0)
+		(property "Footprint" "0sts-bfp:MountingHole_2.2mm_M2_ISO7380_Pad"
+			(at 109.22 271.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3005,7 +2743,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 148.59 282.194 0)
+			(at 109.22 271.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3013,17 +2751,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "test point (alternative shape)"
-			(at 148.59 277.114 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AltOK" ""
-			(at 137.16 275.59 0)
+		(property "Description" "Mounting Hole with connection"
+			(at 109.22 271.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3032,12 +2761,80 @@
 			)
 		)
 		(pin "1"
-			(uuid "fd30bcf7-6352-449c-9e32-571414bf1d8f")
+			(uuid "998e51eb-b2ff-4bc1-aa03-4af854a5dd41")
 		)
 		(instances
-			(project "bfp2"
+			(project "initial-physical"
 				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6"
-					(reference "TP61")
+					(reference "H103")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "sts-bfp:TP_1mm")
+		(at 140.97 275.59 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f249001b-ebd6-45bf-addb-ceb0708435ab")
+		(property "Reference" "TP103"
+			(at 140.97 271.018 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "TP_1mm"
+			(at 146.05 275.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "0sts-bfp:TP_1mm"
+			(at 152.4 282.194 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 152.4 282.194 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point (alternative shape)"
+			(at 152.4 277.114 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "78fed86e-6212-42f2-9a4b-41fe2ccbf378")
+		)
+		(instances
+			(project ""
+				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6"
+					(reference "TP103")
 					(unit 1)
 				)
 			)
@@ -3045,7 +2842,7 @@
 	)
 	(symbol
 		(lib_id "sts-bfp:TP_2mm")
-		(at 121.92 275.59 270)
+		(at 133.35 275.59 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3053,7 +2850,7 @@
 		(dnp no)
 		(uuid "fbbd2e33-5772-4a58-95ea-bd5c268bbf45")
 		(property "Reference" "TP99"
-			(at 121.92 271.018 0)
+			(at 133.35 271.018 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
@@ -3063,7 +2860,7 @@
 			)
 		)
 		(property "Value" "TP_2mm"
-			(at 127 275.59 0)
+			(at 138.43 275.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3072,7 +2869,7 @@
 			)
 		)
 		(property "Footprint" "0sts-bfp:TP_2mm"
-			(at 133.35 282.194 0)
+			(at 144.78 282.194 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3081,7 +2878,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 133.35 282.194 0)
+			(at 144.78 282.194 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3090,7 +2887,7 @@
 			)
 		)
 		(property "Description" "test point (alternative shape)"
-			(at 133.35 277.114 0)
+			(at 144.78 277.114 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3099,7 +2896,7 @@
 			)
 		)
 		(property "AltOK" ""
-			(at 121.92 275.59 0)
+			(at 133.35 275.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3114,78 +2911,6 @@
 			(project "bfp2"
 				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6"
 					(reference "TP99")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "sts-bfp:Fiducial_1mm")
-		(at 78.74 269.24 0)
-		(unit 1)
-		(exclude_from_sim yes)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(uuid "fdb07d91-5791-4cfe-9fec-b080620e20e7")
-		(property "Reference" "FID11"
-			(at 78.994 266.954 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Fiducial"
-			(at 78.74 266.065 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "0sts-bfp:Fiducial_1mm_Mask2mm"
-			(at 79.502 273.558 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 78.994 273.812 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Fiducial Marker"
-			(at 78.994 273.812 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AltOK" ""
-			(at 78.74 269.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(instances
-			(project "bfp2"
-				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6"
-					(reference "FID11")
 					(unit 1)
 				)
 			)

@@ -1277,126 +1277,6 @@
 				)
 			)
 		)
-		(symbol "sts-bfp:NHD-2.4-240320CF-BSXV-FT"
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "D"
-				(at 1.016 4.572 0)
-				(do_not_autoplace)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(property "Value" "NHD-2.4-240320CF-BSXV-FT"
-				(at 8.636 1.524 0)
-				(do_not_autoplace)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(property "Footprint" "0sts-bfp:NHD-2.4-240320AF-CSXP-T"
-				(at 47.752 18.542 90)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" ""
-				(at 40.513 -22.733 90)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "GRAPHIC DISPLAY TFT RGB 2.4\""
-				(at 77.978 17.018 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "DK_SPN" "757-NHD-2.4-240320CF-BSXV-FT-ND"
-				(at 81.28 13.97 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Manufacturer" "Newhaven Display Intl"
-				(at 81.28 13.97 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "MPN" "NHD-2.4-240320CF-BSXV-FT"
-				(at 81.28 13.97 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "NHD-2.4-240320CF-BSXV-FT Display"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "LGA-14L_2P5X3X0P86_STM LGA-14L_2P5X3X0P86_STM-M LGA-14L_2P5X3X0P86_STM-L"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "NHD-2.4-240320CF-BSXV-FT_1_1"
-				(rectangle
-					(start 0 0)
-					(end 20.32 -17.78)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(text "Display\nModule"
-					(at 10.16 -8.382 0)
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-		)
 		(symbol "sts-bfp:NHD-2.4-240320CF-BSXV-FT-CONN"
 			(pin_names
 				(offset 0.254)
@@ -1909,6 +1789,134 @@
 				)
 				(text "Connector for\nNHD-2.4-240320CF-BSXV-FT"
 					(at 8.128 -22.352 900)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "sts-bfp:NHD-2.4-240320CF-BSXV-FT-physical-model"
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "D"
+				(at 1.016 4.572 0)
+				(do_not_autoplace)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Value" "NHD-2.4-240320CF-BSXV-FT"
+				(at 8.636 1.524 0)
+				(do_not_autoplace)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Footprint" "0sts-bfp:NHD-2.4-240320AF-CSXP-T-Physicalmodel"
+				(at 47.752 18.542 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 40.513 -22.733 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "GRAPHIC DISPLAY TFT RGB 2.4\""
+				(at 77.978 17.018 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "DK_SPN" "757-NHD-2.4-240320CF-BSXV-FT-ND"
+				(at 81.28 13.97 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer" "Newhaven Display Intl"
+				(at 81.28 13.97 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "MPN" "NHD-2.4-240320CF-BSXV-FT"
+				(at 81.28 13.97 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "NHD-2.4-240320CF-BSXV-FT Display"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "LGA-14L_2P5X3X0P86_STM LGA-14L_2P5X3X0P86_STM-M LGA-14L_2P5X3X0P86_STM-L"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "NHD-2.4-240320CF-BSXV-FT-physical-model_1_1"
+				(rectangle
+					(start 0 0)
+					(end 20.32 -17.78)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(text "Display\nModule"
+					(at 10.16 -8.382 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(text "Physical Model"
+					(at 10.922 -12.446 0)
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4121,17 +4129,17 @@
 		)
 	)
 	(symbol
-		(lib_id "sts-bfp:NHD-2.4-240320CF-BSXV-FT")
-		(at 242.57 77.47 0)
+		(lib_id "sts-bfp:NHD-2.4-240320CF-BSXV-FT-physical-model")
+		(at 231.14 104.14 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "dc65f857-f637-41d5-925e-c5addf0719a5")
-		(property "Reference" "D6"
-			(at 243.586 72.898 0)
+		(uuid "d7647b47-74ae-4986-949a-9debdf14f0b8")
+		(property "Reference" "D1601"
+			(at 232.156 99.568 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
@@ -4140,7 +4148,7 @@
 			)
 		)
 		(property "Value" "NHD-2.4-240320CF-BSXV-FT"
-			(at 251.206 75.946 0)
+			(at 239.776 102.616 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
@@ -4148,8 +4156,8 @@
 				)
 			)
 		)
-		(property "Footprint" "0sts-bfp:NHD-2.4-240320AF-CSXP-T"
-			(at 290.322 58.928 90)
+		(property "Footprint" "0sts-bfp:NHD-2.4-240320AF-CSXP-T-Physicalmodel"
+			(at 278.892 85.598 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4159,7 +4167,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 283.083 100.203 90)
+			(at 271.653 126.873 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4168,7 +4176,7 @@
 			)
 		)
 		(property "Description" "GRAPHIC DISPLAY TFT RGB 2.4\""
-			(at 320.548 60.452 0)
+			(at 309.118 87.122 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4177,7 +4185,7 @@
 			)
 		)
 		(property "DK_SPN" "757-NHD-2.4-240320CF-BSXV-FT-ND"
-			(at 323.85 63.5 0)
+			(at 312.42 90.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4186,7 +4194,7 @@
 			)
 		)
 		(property "Manufacturer" "Newhaven Display Intl"
-			(at 323.85 63.5 0)
+			(at 312.42 90.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4195,16 +4203,7 @@
 			)
 		)
 		(property "MPN" "NHD-2.4-240320CF-BSXV-FT"
-			(at 323.85 63.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AltOK" ""
-			(at 242.57 77.47 0)
+			(at 312.42 90.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4215,7 +4214,7 @@
 		(instances
 			(project ""
 				(path "/6c290ee1-cbdb-41b5-839d-4515954e71b6/8ab65fec-a2e1-4dea-bab8-6c3857799fe7"
-					(reference "D6")
+					(reference "D1601")
 					(unit 1)
 				)
 			)

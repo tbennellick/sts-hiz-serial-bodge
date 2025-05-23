@@ -68,9 +68,7 @@
           "width": 0.11
         }
       ],
-      "drc_exclusions": [
-        "lib_footprint_mismatch|280275000|210650000|e87dd5d9-ae51-4bce-ae70-578ca616ad52|00000000-0000-0000-0000-000000000000"
-      ],
+      "drc_exclusions": [],
       "meta": {
         "version": 2
       },
@@ -1009,10 +1007,6 @@
     [
       "ebfee8bf-54b7-478f-bdf0-322e8b4e07b4",
       "ALS"
-    ],
-    [
-      "5185b450-26ec-4720-88d9-e74dbaaaf34e",
-      "A_EMI1"
     ],
     [
       "9932ba72-88ad-4901-b4ab-9ecb49e70da9",
