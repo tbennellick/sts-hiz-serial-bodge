@@ -1,0 +1,95 @@
+(version 1)
+
+(rule "Base Clearance"
+	(constraint clearance (min "0.2mm"))
+)
+
+
+#(rule "No paste on DNF parts"
+#	(constraint Solderpaste_Margin_Override (min -100mm)  )
+#    (condition "A.memberOfFootprint('BEL_TC_NOPASTE_0805')")
+#)
+
+
+#Ideally this would be of the same footprint, seemingly no way to achieve this.
+(rule "Clearance between Pads"
+    (constraint clearance (min 0.15mm))
+    (condition "A.Type == 'Pad' && B.Type == 'Pad'")
+)
+
+(rule "general via size"
+	(constraint via_diameter (opt 0.4mm))	
+	(constraint hole_size (min 0.3mm))	
+)
+
+
+#(rule "Under MCU"
+#   (constraint track_width (min 0.1mm) (opt 0.1mm))
+#   (constraint clearance (min 0.1mm) (opt 0.1mm))
+#   (condition "A.intersectsCourtyard('U6')")
+#)
+
+#(rule "Antenna passives"
+#	(constraint clearance )
+#    (severity ignore)
+#    (condition "A.memberOfFootprint('Y3') && (B.memberOfFootprint('L3') || B.memberOfFootprint('C82') || B.memberOfFootprint('L4'))")
+#)
+
+#(rule "Antenna passives courtyard"
+#	(constraint courtyard_clearance  (min -100mm)  )
+#	(condition "(A.Reference == 'Y3' && (B.Reference == 'L3' || B.Reference == 'C82' || B.Reference == 'L4')) ||(A.Reference == 'Y4' && (B.Reference == 'L5' || B.Reference == 'C89' || B.Reference == 'L6'))")
+#)
+
+
+
+#(rule "Antenna segments"
+#	(constraint clearance )
+#    (severity ignore)
+#    (condition "(A.memberOfFootprint('Y3') && B.memberOfFootprint('Y3')) || (A.memberOfFootprint('Y4') && B.memberOfFootprint('Y4'))")
+#)
+
+#(rule "Display in connector"
+#	(constraint courtyard_clearance  (min -100mm)  )
+#    (condition "A.Reference == 'D6' && B.Reference == 'J17' ")
+#)
+
+
+# General diff pair rules
+# include clearance to allow testing with clearance tool
+
+#(rule "USB clearance general"
+#    (constraint clearance (min 0.4mm))
+#	(condition "A.NetClass == 'USB'")
+#)
+#
+#(rule "USB trace geometry"
+#    (constraint diff_pair_gap (min "0.127mm") (max "0.127mm"))
+#	(constraint track_width (min 0.11mm) (max 0.11mm))
+#	(constraint clearance (min "0.1mm"))
+#	(condition "A.NetClass == 'USB'")
+#)
+
+
+#(rule "USB trace geometry under U6"
+#    (constraint diff_pair_gap (min "0.1mm") (max "0.127mm"))
+#	(constraint track_width (min 0.1mm) (max 0.11mm))
+#	(constraint clearance (min "0.1mm"))
+#	(condition "A.NetClass == 'USB' && A.intersectsCourtyard('U6')")
+#)
+
+
+#(rule "50r CPWGWG"
+#	(constraint track_width (min "0.108mm") (opt "0.108mm") (max "0.108mm"))
+#	(constraint clearance (min "0.127mm") (opt "0.127mm") (max "0.127mm"))
+#	(condition "A.NetClass == 'RF50r'")
+#)
+
+(rule "remove thermal_relief"
+    (constraint zone_connection solid)
+)
+
+
+
+
+
+

@@ -9635,6 +9635,15 @@
 				)
 			)
 		)
+		(property "LCSC" "C85812"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "ki_keywords" "BLM15AG121SN1D"
 			(at 0 0 0)
 			(effects

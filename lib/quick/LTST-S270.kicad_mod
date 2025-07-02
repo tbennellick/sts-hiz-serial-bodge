@@ -1,0 +1,174 @@
+(footprint "LTST-S270"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 2.546639 -1.273321 0)
+		(layer "F.SilkS")
+		(uuid "98e13720-584c-471d-b08a-f41b674f89a7")
+		(effects
+			(font
+				(size 1.002614 1.002614)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "0603"
+		(at 1.91139 1.27426 0)
+		(layer "F.Fab")
+		(uuid "b2e616cd-acb6-4c05-a1a2-c9110b2161c7")
+		(effects
+			(font
+				(size 1.003354 1.003354)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7b91e7cf-18a4-44d8-9c60-4d6803f08c44")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "99c0616c-35f3-4793-96ad-d4cf41b324e0")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e378c0ea-2b0f-4699-b1fb-6df3c976f75e")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -0.4 -0.6)
+		(end -0.3 -0.7)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "322f9ab7-7d64-43ad-b209-240da53f5d13")
+	)
+	(fp_line
+		(start -0.3 -0.7)
+		(end 0.3 -0.7)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "9e8ad662-6fc6-4e5a-9de4-7a5907a7cf23")
+	)
+	(fp_line
+		(start -0.2 -0.39)
+		(end -0.2 0.29)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "47c7ea9a-7eb0-425b-9aa0-7dde010fa27b")
+	)
+	(fp_line
+		(start 0.3 -0.7)
+		(end 0.4 -0.6)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "3f3d3f26-9d72-4940-8033-0b4721784b51")
+	)
+	(fp_line
+		(start -0.356 -0.432)
+		(end 0.356 -0.432)
+		(stroke
+			(width 0.1016)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "835932b7-3880-41df-a570-88ffd593552e")
+	)
+	(fp_line
+		(start -0.356 0.419)
+		(end 0.356 0.419)
+		(stroke
+			(width 0.1016)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c6022f09-6ac6-45cc-9139-9757c6f80005")
+	)
+	(fp_poly
+		(pts
+			(xy -0.840074 -0.4801) (xy -0.3381 -0.4801) (xy -0.3381 0.470951) (xy -0.840074 0.470951)
+		)
+		(stroke
+			(width 0.01)
+			(type solid)
+		)
+		(fill solid)
+		(layer "F.Fab")
+		(uuid "47dc9f00-dc59-4552-8f01-00dd9c6dd37c")
+	)
+	(fp_poly
+		(pts
+			(xy 0.330581 -0.4801) (xy 0.8303 -0.4801) (xy 0.8303 0.470443) (xy 0.330581 0.470443)
+		)
+		(stroke
+			(width 0.01)
+			(type solid)
+		)
+		(fill solid)
+		(layer "F.Fab")
+		(uuid "e440ccbf-9f73-42c1-83b7-3eac3f8bc6c1")
+	)
+	(pad "A" smd rect
+		(at 0.85 0)
+		(size 1.1 1)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(solder_mask_margin 0.102)
+		(uuid "f45d04eb-261d-4460-81ea-a07624e9d3a8")
+	)
+	(pad "K" smd rect
+		(at -0.85 0)
+		(size 1.1 1)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(solder_mask_margin 0.102)
+		(uuid "f389b85d-3a57-418d-8793-1a19a8e02404")
+	)
+	(model "/home/tom/project/stowood/client-hardware/lib/quick/LTST-S270GKT.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
