@@ -9,4 +9,11 @@ Modem antenna ESD?
 Via under L4 pad - why no DRC? Also warnings for elsewhere. - removed via but DRC not sorted
 
 
+------
+USB Socket pinout is wrong
+SAI BCLK and Wclock pins are tx and maybe should be RX
+
+I2C mux - diode or from power domains so no software.
+
+Codec Data pins swapped.
 
