@@ -3563,7 +3563,7 @@
 			)
 			(exclude_from_sim yes)
 			(in_bom yes)
-			(on_board no)
+			(on_board yes)
 			(property "Reference" "JE"
 				(at -1.778 3.302 0)
 				(do_not_autoplace)
@@ -3582,7 +3582,7 @@
 					)
 				)
 			)
-			(property "Footprint" "<BASE>"
+			(property "Footprint" "quick:term-plug2"
 				(at 41.402 -32.766 0)
 				(effects
 					(font
@@ -10484,7 +10484,7 @@
 		(unit 1)
 		(exclude_from_sim yes)
 		(in_bom yes)
-		(on_board no)
+		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "89b84b21-107c-460c-a08a-564ec48befd6")
@@ -10506,7 +10506,7 @@
 				)
 			)
 		)
-		(property "Footprint" "<BASE>"
+		(property "Footprint" "quick:term-plug2"
 			(at 304.292 73.406 0)
 			(effects
 				(font
@@ -10916,7 +10916,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "TerminalBlock_MetzConnect:TerminalBlock_MetzConnect_Type086_RT03402HBLC_1x02_P3.81mm_Horizontal"
+		(property "Footprint" "PhoenixContact_MC_1,5_2-G-3.81_1x02_P3.81mm_Horizontal"
 			(at 252.73 43.18 0)
 			(effects
 				(font

@@ -1351,7 +1351,7 @@
 		)
 		(exclude_from_sim yes)
 		(in_bom yes)
-		(on_board no)
+		(on_board yes)
 		(property "Reference" "JE"
 			(at -1.778 3.302 0)
 			(do_not_autoplace)
@@ -1370,7 +1370,7 @@
 				)
 			)
 		)
-		(property "Footprint" "<BASE>"
+		(property "Footprint" "quick:term-plug2"
 			(at 41.402 -32.766 0)
 			(effects
 				(font

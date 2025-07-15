@@ -68,7 +68,9 @@
           "width": 0.11
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        "lib_footprint_mismatch|280275000|210650000|e87dd5d9-ae51-4bce-ae70-578ca616ad52|00000000-0000-0000-0000-000000000000"
+      ],
       "meta": {
         "version": 2
       },

@@ -1838,7 +1838,7 @@
 			)
 			(exclude_from_sim yes)
 			(in_bom yes)
-			(on_board no)
+			(on_board yes)
 			(property "Reference" "JE"
 				(at -1.778 3.302 0)
 				(do_not_autoplace)
@@ -1857,7 +1857,7 @@
 					)
 				)
 			)
-			(property "Footprint" "<BASE>"
+			(property "Footprint" "quick:term-plug2"
 				(at 41.402 -32.766 0)
 				(effects
 					(font
@@ -2536,7 +2536,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "TerminalBlock_MetzConnect:TerminalBlock_MetzConnect_Type086_RT03402HBLC_1x02_P3.81mm_Horizontal"
+		(property "Footprint" "PhoenixContact_MC_1,5_2-G-3.81_1x02_P3.81mm_Horizontal"
 			(at 139.7 67.31 0)
 			(effects
 				(font
@@ -2832,7 +2832,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "TerminalBlock_MetzConnect:TerminalBlock_MetzConnect_Type086_RT03402HBLC_1x02_P3.81mm_Horizontal"
+		(property "Footprint" "PhoenixContact_MC_1,5_2-G-3.81_1x02_P3.81mm_Horizontal"
 			(at 124.46 59.69 0)
 			(effects
 				(font
@@ -2893,7 +2893,7 @@
 		(unit 1)
 		(exclude_from_sim yes)
 		(in_bom yes)
-		(on_board no)
+		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b282e1cf-c90d-4d95-a766-220c292eb610")
@@ -2915,7 +2915,7 @@
 				)
 			)
 		)
-		(property "Footprint" "<BASE>"
+		(property "Footprint" "quick:term-plug2"
 			(at 174.752 134.366 0)
 			(effects
 				(font
@@ -3127,6 +3127,111 @@
 				)
 				(path "/4653bb79-dc3b-4a95-a1b3-bb4ac7fd11c7/62348f16-ee1c-4d82-a12a-c1f7ac3bb7d4"
 					(reference "R201")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "quick:Term plug2")
+		(at 147.32 101.6 0)
+		(unit 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b88ead71-9e73-4051-9fe2-a86845b04817")
+		(property "Reference" "JE202"
+			(at 145.542 98.298 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "term plug"
+			(at 147.574 100.33 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "quick:term-plug2"
+			(at 188.722 134.366 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 187.833 124.333 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "<BASE>"
+			(at 188.468 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DK_SPN" "<BASE>"
+			(at 188.976 136.652 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "<BASE>"
+			(at 188.976 136.652 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "<BASE>"
+			(at 188.976 136.652 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C8466"
+			(at 147.32 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "hiz-serial"
+				(path "/4653bb79-dc3b-4a95-a1b3-bb4ac7fd11c7/00ca8df5-945a-44d0-b693-50f115299970"
+					(reference "JE302")
+					(unit 1)
+				)
+				(path "/4653bb79-dc3b-4a95-a1b3-bb4ac7fd11c7/62348f16-ee1c-4d82-a12a-c1f7ac3bb7d4"
+					(reference "JE202")
 					(unit 1)
 				)
 			)
